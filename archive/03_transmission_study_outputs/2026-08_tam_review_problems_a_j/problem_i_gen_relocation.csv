@@ -1,0 +1,7 @@
+generator,action,from_bus,to_bus,p_nom_mw,distance_km,status,reason
+gem_178_Sheikh_Mohamed_Bin_Zayed_solar_farm,relocate,223,460,30.0,88.87,operating_mislocated,"GEM snapped Sheikh Mohamed (Blitta (8.3078, 1.0103)) onto Sokodé bus 223; nearest_original_sn0_tg_bus_no_bus_within_15km"
+gem_179_Sheikh_Mohamed_Bin_Zayed_solar_farm,relocate,223,460,20.0,88.87,operating_mislocated,"GEM snapped Sheikh Mohamed (Blitta (8.3078, 1.0103)) onto Sokodé bus 223; nearest_original_sn0_tg_bus_no_bus_within_15km"
+gem_168_Snake_Island_Integrated_Free_Zone_solar_,zero_p_nom,339,339,20.0,0.0,proposed_not_operating,Snake Island / Amuwo IPP-class solar treated as non-operating in Case 2
+restored_Ayame_I_II_hydro,restore_native_hydro,native:16 hydro @ 369 (dropped by GEM),369,50.22,3.42,operating_restored,Native elec.nc has 50.22 MW ror hydro on bus 369 (Ayamé I+II); GEM omitted it
+optional_nesco_plateau_hydro,add_optional,,303,24.0,0.0,optional_field_suggestion,NESCO Plateau hydro ~20–26 MW (midpoint 24 MW); not in GEM extract
+optional_sonichar_zone_nord,add_optional,native C49 coal 37.60 MW @ 407 (dropped by GEM),407,37.6,0.0,optional_zone_nord_only,SONICHAR / Anou Araren ~37.6 MW restored on SN13; must not connect to SN0

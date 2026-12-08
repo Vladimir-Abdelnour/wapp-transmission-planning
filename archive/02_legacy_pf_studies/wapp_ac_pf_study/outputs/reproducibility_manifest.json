@@ -1,0 +1,258 @@
+{
+  "started_at": "2026-08-12T00:42:12.221424+00:00",
+  "config": {
+    "study_name": "wapp_ac_pf_factorial_24",
+    "seed": 42,
+    "peak_snapshot": "2013-03-16 18:00:00",
+    "base_network_candidates": [
+      "../model_inputs_bundle/wapp_elec.nc",
+      "../../Transmission planning in SSA/pypsa-earth-outputs/wapp-v3/networks/elec.nc"
+    ],
+    "pypsa_earth": {
+      "repo_url": "https://github.com/pypsa-meets-earth/pypsa-earth.git",
+      "git_ref": null,
+      "clone_dir": "data/external/pypsa-earth",
+      "wapp_countries": [
+        "BJ",
+        "BF",
+        "CI",
+        "GH",
+        "GN",
+        "GW",
+        "LR",
+        "ML",
+        "NE",
+        "NG",
+        "SN",
+        "SL",
+        "TG"
+      ]
+    },
+    "generation_datasets": [
+      "pypsa",
+      "gem"
+    ],
+    "load_datasets": [
+      "pypsa",
+      "masterplan"
+    ],
+    "transmission_scenarios": [
+      "baseline",
+      "ci_ghana",
+      "ghana_togo_benin",
+      "nigeria_niger_benin_togo_burkina",
+      "clsg",
+      "all_upgrades"
+    ],
+    "paths": {
+      "projects_yaml": "data/wapp_projects.yaml",
+      "national_peaks_yaml": "data/national_peak_mw.yaml",
+      "custom_powerplants_csv": "data/custom_powerplants.csv",
+      "outputs_dir": "outputs",
+      "logs_dir": "logs",
+      "processed_dir": "outputs/processed",
+      "cases_dir": "outputs/cases",
+      "tables_dir": "outputs/tables",
+      "figures_dir": "outputs/figures"
+    },
+    "power_flow": {
+      "method": "ac",
+      "fallback_lpf": true,
+      "voltage_min_pu": 0.9,
+      "voltage_max_pu": 1.1,
+      "congestion_threshold": 0.85,
+      "overload_threshold": 1.0,
+      "balance_method": "slack_and_shedding",
+      "voll_eur_per_mwh": 8000.0,
+      "default_load_pf": 0.95,
+      "generator_q_fraction_of_p_nom": 0.3
+    },
+    "gem": {
+      "max_bus_distance_km": 150.0,
+      "marginal_cost_vre": 0.0,
+      "marginal_cost_thermal": 50.0
+    },
+    "evidence_tags": {
+      "source_data": "fact_from_source",
+      "paper_project": "paper_definition",
+      "notebook_impl": "notebook_inherited",
+      "inferred": "inferred_from_comparable",
+      "assumption": "assumption_missing_data"
+    }
+  },
+  "base_network_provenance": {
+    "evidence": [
+      {
+        "tag": "fact_from_source",
+        "statement": "Base network taken from an existing PyPSA-Earth WAPP elec.nc extract.",
+        "source": "model_inputs_bundle/wapp_elec.nc",
+        "unresolved": null
+      }
+    ],
+    "selected": {
+      "path": "model_inputs_bundle/wapp_elec.nc",
+      "sha256": "9b3f3568c92ef5be4fa1e541d2e35b77d470c8ef331b118848e77a187057fc21",
+      "bytes": 85726599
+    },
+    "candidates_checked": [
+      "model_inputs_bundle/wapp_elec.nc"
+    ]
+  },
+  "base_network_processed": {
+    "path": "wapp_ac_pf_study/outputs/processed/base_elec.nc",
+    "sha256": "9b3f3568c92ef5be4fa1e541d2e35b77d470c8ef331b118848e77a187057fc21"
+  },
+  "git": {
+    "cwd": "wapp_ac_pf_study",
+    "error": "Command '['git', 'rev-parse', 'HEAD']' returned non-zero exit status 128."
+  },
+  "pypsa_version": "0.35.2",
+  "cases": [
+    {
+      "case_id": "gen_pypsa__load_pypsa__tx_baseline",
+      "dir": "wapp_ac_pf_study/outputs/cases/gen_pypsa__load_pypsa__tx_baseline",
+      "converged": false,
+      "metric_source": "lpf_diagnostic"
+    },
+    {
+      "case_id": "gen_pypsa__load_pypsa__tx_ci_ghana",
+      "dir": "wapp_ac_pf_study/outputs/cases/gen_pypsa__load_pypsa__tx_ci_ghana",
+      "converged": false,
+      "metric_source": "lpf_diagnostic"
+    },
+    {
+      "case_id": "gen_pypsa__load_pypsa__tx_ghana_togo_benin",
+      "dir": "wapp_ac_pf_study/outputs/cases/gen_pypsa__load_pypsa__tx_ghana_togo_benin",
+      "converged": false,
+      "metric_source": "lpf_diagnostic"
+    },
+    {
+      "case_id": "gen_pypsa__load_pypsa__tx_nigeria_niger_benin_togo_burkina",
+      "dir": "wapp_ac_pf_study/outputs/cases/gen_pypsa__load_pypsa__tx_nigeria_niger_benin_togo_burkina",
+      "converged": false,
+      "metric_source": "lpf_diagnostic"
+    },
+    {
+      "case_id": "gen_pypsa__load_pypsa__tx_clsg",
+      "dir": "wapp_ac_pf_study/outputs/cases/gen_pypsa__load_pypsa__tx_clsg",
+      "converged": false,
+      "metric_source": "lpf_diagnostic"
+    },
+    {
+      "case_id": "gen_pypsa__load_pypsa__tx_all_upgrades",
+      "dir": "wapp_ac_pf_study/outputs/cases/gen_pypsa__load_pypsa__tx_all_upgrades",
+      "converged": false,
+      "metric_source": "lpf_diagnostic"
+    },
+    {
+      "case_id": "gen_pypsa__load_masterplan__tx_baseline",
+      "dir": "wapp_ac_pf_study/outputs/cases/gen_pypsa__load_masterplan__tx_baseline",
+      "converged": false,
+      "metric_source": "lpf_diagnostic"
+    },
+    {
+      "case_id": "gen_pypsa__load_masterplan__tx_ci_ghana",
+      "dir": "wapp_ac_pf_study/outputs/cases/gen_pypsa__load_masterplan__tx_ci_ghana",
+      "converged": false,
+      "metric_source": "lpf_diagnostic"
+    },
+    {
+      "case_id": "gen_pypsa__load_masterplan__tx_ghana_togo_benin",
+      "dir": "wapp_ac_pf_study/outputs/cases/gen_pypsa__load_masterplan__tx_ghana_togo_benin",
+      "converged": false,
+      "metric_source": "lpf_diagnostic"
+    },
+    {
+      "case_id": "gen_pypsa__load_masterplan__tx_nigeria_niger_benin_togo_burkina",
+      "dir": "wapp_ac_pf_study/outputs/cases/gen_pypsa__load_masterplan__tx_nigeria_niger_benin_togo_burkina",
+      "converged": false,
+      "metric_source": "lpf_diagnostic"
+    },
+    {
+      "case_id": "gen_pypsa__load_masterplan__tx_clsg",
+      "dir": "wapp_ac_pf_study/outputs/cases/gen_pypsa__load_masterplan__tx_clsg",
+      "converged": false,
+      "metric_source": "lpf_diagnostic"
+    },
+    {
+      "case_id": "gen_pypsa__load_masterplan__tx_all_upgrades",
+      "dir": "wapp_ac_pf_study/outputs/cases/gen_pypsa__load_masterplan__tx_all_upgrades",
+      "converged": false,
+      "metric_source": "lpf_diagnostic"
+    },
+    {
+      "case_id": "gen_gem__load_pypsa__tx_baseline",
+      "dir": "wapp_ac_pf_study/outputs/cases/gen_gem__load_pypsa__tx_baseline",
+      "converged": false,
+      "metric_source": "lpf_diagnostic"
+    },
+    {
+      "case_id": "gen_gem__load_pypsa__tx_ci_ghana",
+      "dir": "wapp_ac_pf_study/outputs/cases/gen_gem__load_pypsa__tx_ci_ghana",
+      "converged": false,
+      "metric_source": "lpf_diagnostic"
+    },
+    {
+      "case_id": "gen_gem__load_pypsa__tx_ghana_togo_benin",
+      "dir": "wapp_ac_pf_study/outputs/cases/gen_gem__load_pypsa__tx_ghana_togo_benin",
+      "converged": false,
+      "metric_source": "lpf_diagnostic"
+    },
+    {
+      "case_id": "gen_gem__load_pypsa__tx_nigeria_niger_benin_togo_burkina",
+      "dir": "wapp_ac_pf_study/outputs/cases/gen_gem__load_pypsa__tx_nigeria_niger_benin_togo_burkina",
+      "converged": false,
+      "metric_source": "lpf_diagnostic"
+    },
+    {
+      "case_id": "gen_gem__load_pypsa__tx_clsg",
+      "dir": "wapp_ac_pf_study/outputs/cases/gen_gem__load_pypsa__tx_clsg",
+      "converged": false,
+      "metric_source": "lpf_diagnostic"
+    },
+    {
+      "case_id": "gen_gem__load_pypsa__tx_all_upgrades",
+      "dir": "wapp_ac_pf_study/outputs/cases/gen_gem__load_pypsa__tx_all_upgrades",
+      "converged": false,
+      "metric_source": "lpf_diagnostic"
+    },
+    {
+      "case_id": "gen_gem__load_masterplan__tx_baseline",
+      "dir": "wapp_ac_pf_study/outputs/cases/gen_gem__load_masterplan__tx_baseline",
+      "converged": false,
+      "metric_source": "lpf_diagnostic"
+    },
+    {
+      "case_id": "gen_gem__load_masterplan__tx_ci_ghana",
+      "dir": "wapp_ac_pf_study/outputs/cases/gen_gem__load_masterplan__tx_ci_ghana",
+      "converged": false,
+      "metric_source": "lpf_diagnostic"
+    },
+    {
+      "case_id": "gen_gem__load_masterplan__tx_ghana_togo_benin",
+      "dir": "wapp_ac_pf_study/outputs/cases/gen_gem__load_masterplan__tx_ghana_togo_benin",
+      "converged": false,
+      "metric_source": "lpf_diagnostic"
+    },
+    {
+      "case_id": "gen_gem__load_masterplan__tx_nigeria_niger_benin_togo_burkina",
+      "dir": "wapp_ac_pf_study/outputs/cases/gen_gem__load_masterplan__tx_nigeria_niger_benin_togo_burkina",
+      "converged": false,
+      "metric_source": "lpf_diagnostic"
+    },
+    {
+      "case_id": "gen_gem__load_masterplan__tx_clsg",
+      "dir": "wapp_ac_pf_study/outputs/cases/gen_gem__load_masterplan__tx_clsg",
+      "converged": false,
+      "metric_source": "lpf_diagnostic"
+    },
+    {
+      "case_id": "gen_gem__load_masterplan__tx_all_upgrades",
+      "dir": "wapp_ac_pf_study/outputs/cases/gen_gem__load_masterplan__tx_all_upgrades",
+      "converged": false,
+      "metric_source": "lpf_diagnostic"
+    }
+  ],
+  "finished_at": "2026-08-12T02:32:56.499862+00:00",
+  "n_cases": 24
+}

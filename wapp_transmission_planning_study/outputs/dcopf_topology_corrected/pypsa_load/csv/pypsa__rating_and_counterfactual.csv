@@ -1,0 +1,5 @@
+load_dataset,case,shed_mw,delta_shed_mw,note
+pypsa,baseline_min_shed,12129.493164828877,0.0,Primary minimum-shedding objective with local demand caps. Ratings unchanged.
+pypsa,synthetic_ties_s_nom_x0.5,12287.297588437254,157.80442360837696,All 10 synthetic tie ratings scaled by 0.5. Impedance unchanged. Ratings were not taken from simulated flows.
+pypsa,synthetic_ties_s_nom_x2.0,12011.31390927466,-118.17925555421608,All 10 synthetic tie ratings scaled by 2.0. Impedance unchanged. Ratings were not taken from simulated flows.
+pypsa,plus_10_mw_183,12112.869317262175,-16.623847566701443,Controlled +10 MW rating on 183. Stage-1 marginal shedding reduction was 1.6624 MW per MW.

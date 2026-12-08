@@ -1,0 +1,11 @@
+load_dataset,case,n_bottlenecks_alleviated,n_newly_congested,n_reinforced_lines,reinforced_line_ids,countries_with_congestion_change
+pypsa,baseline,0,0,0,,
+pypsa,ci_ghana,6,6,1,552,CI;LR;ML;NE;NG;SL
+pypsa,ghana_togo_benin,1,0,5,12;474;486;487;546,GH
+pypsa,north_core,10,10,5,552;553;554;tie_BF_NE;tie_NE_BJ,BF;CI;GH;ML;NG;TG
+pypsa,all_upgrades,10,11,11,12;474;486;487;546;552;553;554;555;tie_BF_NE;tie_NE_BJ,BF;CI;GH;ML;NG;TG
+wapp_peak,baseline,0,0,0,,
+wapp_peak,ci_ghana,0,0,1,552,
+wapp_peak,ghana_togo_benin,0,0,5,12;474;486;487;546,
+wapp_peak,north_core,6,9,5,552;553;554;tie_BF_NE;tie_NE_BJ,BF;CI;GH;NE;NG;TG
+wapp_peak,all_upgrades,6,9,11,12;474;486;487;546;552;553;554;555;tie_BF_NE;tie_NE_BJ,BF;CI;GH;NE;NG;TG

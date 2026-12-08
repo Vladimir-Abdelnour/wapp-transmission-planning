@@ -1,0 +1,5 @@
+scenario,n_corridor_lines,corridor_abs_flow_mw,corridor_max_loading
+all_upgrades,11,3541.374372954206,0.3231838552932977
+ci_ghana,1,231.30609529431277,0.2091373210921192
+ghana_togo_benin,5,2881.4357229093525,0.3296491457798829
+nigeria_niger_benin_togo_burkina,5,394.6695805830033,0.111499232364858

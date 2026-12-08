@@ -1,0 +1,25 @@
+{
+  "scenario": "nigeria_niger_benin_togo_burkina",
+  "backbone": {
+    "method": "subgraph_both_endpoints_in_sn0",
+    "analysis_boundary": "sn0",
+    "n_buses_sn0": 496,
+    "n_buses_dropped": 35,
+    "n_lines_sn0": 533,
+    "n_transformers_sn0": 100,
+    "n_sub_networks_after": 1,
+    "removed_counts": {
+      "lines": 21,
+      "transformers": 1,
+      "links": 0,
+      "generators": 52,
+      "loads": 34,
+      "storageunits": 0,
+      "stores": 0,
+      "shuntimpedances": 0,
+      "buses": 35
+    }
+  },
+  "operating_point": "min_shed_opf",
+  "build": "gen_gem__load_masterplan__tx_nigeria_niger_benin_togo_burkina"
+}

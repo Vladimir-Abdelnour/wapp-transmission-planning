@@ -1,0 +1,5 @@
+network,path,sha256
+tam_elec_nc,<external>/pypsa-earth-outputs/wapp-v3/networks/elec.nc,9b3f3568c92ef5be4fa1e541d2e35b77d470c8ef331b118848e77a187057fc21
+tam_final_wapp,<external>/pypsa-earth-outputs/wapp-v3/final_wapp_network.nc,ac7ba33cdba7160b604c2188097dbb87867e9aaff07519d9e1387bd756019c35
+study_wapp_elec,model_inputs_bundle/wapp_elec.nc,9b3f3568c92ef5be4fa1e541d2e35b77d470c8ef331b118848e77a187057fc21
+tam_elec_s150,<external>/pypsa-earth-outputs/wapp-v3/networks/elec_s_150.nc,ede4e67f95215ed20e3e35300dab8247b1de18ab2bb83b0ca47c7b9050e504cc

@@ -1,0 +1,6 @@
+scenario,scenario_label,n_congested_baseline,n_congested_project,delta_n_congested,n_alleviated,n_newly_congested,sn0_min_shed_baseline,sn0_min_shed_project,delta_min_shed_mw
+ci_ghana,CI–Ghana,98,97,-1,1,0,11358.397241669543,11358.397241669543,0.0
+ghana_togo_benin,Ghana–Togo–Benin,98,98,0,0,0,11358.397241669543,11358.538634698069,0.1413930285252718
+nigeria_niger_benin_togo_burkina,Niger–Benin–Togo–Burkina Faso,98,106,8,13,21,11358.397241669543,10307.551700214255,-1050.8455414552882
+clsg,CLSG,98,95,-3,3,0,11358.397241669543,11358.397241669543,0.0
+all_upgrades,All upgrades,98,100,2,14,16,11358.397241669543,10314.824101098371,-1043.5731405711722

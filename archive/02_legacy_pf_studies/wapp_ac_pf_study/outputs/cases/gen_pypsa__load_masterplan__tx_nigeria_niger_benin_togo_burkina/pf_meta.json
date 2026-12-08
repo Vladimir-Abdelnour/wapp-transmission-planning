@@ -1,0 +1,62 @@
+{
+  "method": "ac",
+  "converged": false,
+  "n_iter": {
+    "0": 100,
+    "1": 0,
+    "2": 3,
+    "3": 0,
+    "4": 2,
+    "5": 0,
+    "6": 0,
+    "7": 2,
+    "8": 2,
+    "9": 2,
+    "10": 2,
+    "11": 3,
+    "12": 0,
+    "13": 2
+  },
+  "error": {
+    "0": 1.2640227757840225e+37,
+    "1": 0.0,
+    "2": 6.856737400084967e-13,
+    "3": 0.0,
+    "4": 1.546140993013978e-11,
+    "5": 0.0,
+    "6": 0.0,
+    "7": 8.801670503544301e-11,
+    "8": 5.6989080121638835e-11,
+    "9": 2.5081728693976402e-08,
+    "10": 1.4196643860486802e-11,
+    "11": 1.973921026632297e-12,
+    "12": 0.0,
+    "13": 3.9968028886505635e-15
+  },
+  "subnetwork_convergence": {
+    "0": false,
+    "1": true,
+    "2": true,
+    "3": true,
+    "4": true,
+    "5": true,
+    "6": true,
+    "7": true,
+    "8": true,
+    "9": true,
+    "10": true,
+    "11": true,
+    "12": true,
+    "13": true
+  },
+  "warnings": [
+    "AC PF did not converge for sub-networks: ['0']",
+    "Applied documented remedy: LPF seed then retry AC (use_seed=True).",
+    "AC PF did not converge for sub-networks: ['0']"
+  ],
+  "lpf_diagnostic": {
+    "ran": true,
+    "label": "linear_power_flow_diagnostic_only",
+    "note": "LPF is not the primary AC result; kept separate."
+  }
+}

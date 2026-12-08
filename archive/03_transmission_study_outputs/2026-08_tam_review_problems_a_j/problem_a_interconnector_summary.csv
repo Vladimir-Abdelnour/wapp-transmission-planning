@@ -1,0 +1,9 @@
+id,report_name,reported_mw,report_voltage,n_model_lines,model_mw_before_sum,model_mw_after_sum,ratio_before_to_reported,ratio_after_to_reported,verdict,notes
+GH-TG,Ghana – Togo,216.0,161 kV ×2 (Akosombo – Aflao),2,1196.1,512.6,5.54,2.37,CORRECTION_REDUCES_OVERESTIMATE,"Operational transfer capacity, not necessarily thermal MVA"
+CI-GH,Côte d'Ivoire – Ghana,280.0,225 kV (Riviera – Prestea),1,1432.8,477.6,5.12,1.71,CORRECTION_REDUCES_OVERESTIMATE,
+CI-BF,Côte d'Ivoire – Burkina Faso,113.0,225 kV (Ferké – Kodeni),1,1432.8,477.6,12.68,4.23,CORRECTION_REDUCES_OVERESTIMATE,
+CI-ML,Côte d'Ivoire – Mali,80.0,225 kV (Ferké – Sikasso),1,1432.8,477.6,17.91,5.97,CORRECTION_REDUCES_OVERESTIMATE,
+ML-SN,Mali – Senegal,250.0,225 kV (Manantali – Matam),2,1910.4,955.2,7.64,3.82,CORRECTION_REDUCES_OVERESTIMATE,
+NG-NE,Nigeria – Niger,80.0,132 kV zone,2,560.4,280.2,7.0,3.5,CORRECTION_REDUCES_OVERESTIMATE,
+NG-BJ,Nigeria – Benin,210.0,330 kV (Ikeja West – Sakété),1,3152.1,1050.7,15.01,5.0,CORRECTION_REDUCES_OVERESTIMATE,
+GH-BF,Ghana – Burkina Faso,182.0,150 kV (inaugurated Oct 2018; outlook lists existing),1,477.6,477.6,2.62,2.62,CORRECTION_REDUCES_OVERESTIMATE,Outlook table lists 150 kV / 990 km / 182 MW — model may use 225 kV proxy

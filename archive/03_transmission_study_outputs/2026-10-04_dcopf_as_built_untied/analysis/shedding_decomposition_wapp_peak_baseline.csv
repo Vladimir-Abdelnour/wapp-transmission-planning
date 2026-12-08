@@ -1,0 +1,9 @@
+metric,scope,mw,notes
+sn0_min_shed,sn0_opf,876.9741329135709,Load shedding on SN0 buses after constrained min-shed DC OPF (531 lines). Sum of shedding_by_bus = 876.97 MW.
+sn0_load,sn0_opf,14821.992260891777,Interconnected-network load inside the OPF subproblem.
+whole_system_load,whole_system,16044.21052631579,wapp_peak total from build_case before SN0 extraction. The OPF is not re-solved on satellite sub-networks.
+island_shed_fixed_dispatch,satellites_documented,775.43,Sum of shed_mw in wapp_transmission_planning_study/outputs/archive/2026-10-04_previous_runs/analysis_tam_review/problem_b_satellite_summary.csv at Master Plan load. Lines crossing into SN0: 0. Same total as wapp_transmission_planning_study/outputs/archive/2026-10-04_previous_runs/island_audit/ISLAND_AUDIT.md (775.4 MW).
+agadez_sn13,satellites_documented,25.181,"wapp_transmission_planning_study/outputs/archive/2026-10-04_previous_runs/analysis_tam_review/problem_i_shedding_delta.csv SN13 (buses 407 and 412). Remote Niger pocket, not an SN0 OPF bus."
+sn0_shed_NG,sn0_opf,853.7376846662754,Sum of baseline SN0 shedding_by_bus for this country.
+sn0_shed_CI,sn0_opf,17.041694943291233,Sum of baseline SN0 shedding_by_bus for this country.
+sn0_shed_TG,sn0_opf,6.1947533040042,Sum of baseline SN0 shedding_by_bus for this country.

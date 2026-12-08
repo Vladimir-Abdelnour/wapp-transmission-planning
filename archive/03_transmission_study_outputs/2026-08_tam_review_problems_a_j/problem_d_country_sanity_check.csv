@@ -1,0 +1,15 @@
+country,pypsa_native_mw_d0,masterplan_mw_d1,scale_factor_d1_over_d0,external_peak_mw_if_found,external_source,flag
+NG,7389.1,8250.0,1.1165,5801.84,https://www.tcnnews.ng/2025/04/tcn-records-peak-transmission-of.html,"TCN transmitted peak Mar 2025 — served grid floor, not 2030 latent"
+GN,4195.93,421.0,0.1003,829.0,https://edg.com.gn/wp-content/uploads/2025/07/2024_Rapport-Annuel-A4.pdf,EDG max peak Nov 2024; D1/D0 ~0.10; SEVERE D1/D0 scale-down 0.100
+GH,3129.83,2225.0,0.7109,,,
+ML,3063.69,568.0,0.1854,,,Supplied D1/D0 ~0.19 — review native allocation; CHECK D1/D0 scale-down 0.185
+BF,2928.39,318.0,0.1086,,,Supplied D1/D0 ~0.11 — native allocation likely high vs Master Plan; SEVERE D1/D0 scale-down 0.109
+GW,2519.31,78.0,0.031,24.0,https://documents1.worldbank.org/curated/en/099648212012363315/pdf/IDU178756441176ad143af18dbe1a2eb6ca2b3ef.pdf,Served peak ~23-25 MW; D1/D0 ~0.03 (~32× native/MP); SEVERE D1/D0 scale-down 0.031
+LR,2078.87,111.0,0.0534,100.0,https://www.lerc.gov.lr/pg_img/LERC_Annual_Report_2024_Final.pdf,LEC 94 + JEP 5.5 + TEC 0.05 MW (2024); D1/D0 ~0.05; SEVERE D1/D0 scale-down 0.053
+CI,1971.71,1420.0,0.7202,,,
+SN,901.75,656.0,0.7275,,,
+SL,621.04,362.0,0.5829,,,
+BJ,344.33,276.0,0.8016,,,
+TG,327.55,253.0,0.7724,,,
+NE,310.03,304.0,0.9805,,,
+GM,0.0,106.0,,,,

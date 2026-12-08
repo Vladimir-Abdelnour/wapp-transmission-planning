@@ -1,0 +1,14 @@
+sn,handling_class,disposition,countries,n_buses,v_nom_kV,load_mw,gen_mw,stor_mw,shed_mw,n_lines_internal,n_lines_cross_sn0,nearest_sn0_bus,nearest_sn0_km,centroid_lat,centroid_lon
+1,zero_line_orphans,"FIX or REDISTRIBUTE LOAD — orphan bus, zero lines",LR:1,1,225.0,31.87,0.0,0.0,31.87,0,0,22,105.25121548311178,6.6551,-9.3858
+2,self_sufficient,EXCLUDE — ALSCON captive smelter (NG industrial island),NG:2,2,132.0,148.95,369.0,0.0,0.0,1,0,40,61.056262898868866,4.6078,7.7459
+3,zero_line_orphans,"FIX or REDISTRIBUTE LOAD — orphan bus, zero lines",NG:1,1,132.0,295.47,0.0,0.0,295.47,0,0,480,63.31192367976199,7.9665,3.6096
+4,near_backbone_pockets,"FIX TIE or EXCLUDE — load pocket, no SN0 connection",NG:3,3,132.0,93.87,0.0,0.0,93.87,2,0,291,20.533552162246252,7.6024,4.2045
+5,self_sufficient,EXCLUDE — Badaguichiri cement captive plant (NE),NE:2,2,66.0;132.0,31.73,38.5,0.0,0.0,0,0,411,99.33677412686455,13.9629,5.5203
+6,self_sufficient,VERIFY/EXCLUDE — Sheikh Mohamed solar mini-grid (TG),TG:1,1,161.0,28.56,50.0,0.0,0.0,0,0,217,55.41516197086689,9.0334,1.1384
+7,self_sufficient,EXCLUDE — Doğan Bey PowerShip (SL floating asset),SL:5,5,161.0,156.45,214.8,49.36,0.0,4,0,13,64.01781219178184,8.7965,-12.296
+8,remote_local,"FIX TIE or EXCLUDE — load pocket, no SN0 connection",NG:5,5,132.0,33.13,0.0,0.0,33.13,4,0,290,36.91754766542256,9.5204,8.8085
+9,remote_local,"FIX TIE or EXCLUDE — load pocket, no SN0 connection",NG:4,4,132.0,82.13,0.0,0.0,82.13,3,0,477,41.96550950133554,11.2511,11.2709
+10,near_backbone_pockets,VERIFY TIE — local gen but no link to SN0,NG:4,4,132.0,188.11,20.0,0.0,168.11,3,0,51,15.775785674482506,6.4536,3.2368
+11,near_backbone_pockets,"FIX TIE or EXCLUDE — load pocket, no SN0 connection",CI:4,4,90.0,42.01,0.0,0.0,42.01,3,0,505,6.1182269600613965,5.3532,-3.4303
+12,zero_line_orphans,"FIX or REDISTRIBUTE LOAD — orphan bus, zero lines",CI:1,1,90.0,3.66,0.0,0.0,3.66,0,0,400,9.108249224185556,6.2294,-5.2033
+13,remote_local,"FIX TIE or EXCLUDE — load pocket, no SN0 connection",NE:2,2,132.0,25.18,0.0,0.0,25.18,1,0,173,441.9614709718155,18.0006,7.5976

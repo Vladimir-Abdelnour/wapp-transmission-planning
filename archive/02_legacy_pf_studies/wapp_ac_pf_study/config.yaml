@@ -1,0 +1,99 @@
+# WAPP AC power-flow factorial study configuration
+study_name: wapp_ac_pf_factorial_24
+seed: 42
+
+# Peak operational snapshot (matches reference notebook / paper study hour)
+peak_snapshot: "2013-03-16 18:00:00"
+
+# Base network resolution order (first existing path wins)
+base_network_candidates:
+  - "../model_inputs_bundle/wapp_elec.nc"
+  - "../../Transmission planning in SSA/pypsa-earth-outputs/wapp-v3/networks/elec.nc"
+
+# Optional: clone + build PyPSA-Earth for WAPP (heavy; off by default)
+pypsa_earth:
+  repo_url: "https://github.com/pypsa-meets-earth/pypsa-earth.git"
+  # Pin when regenerating; leave null to use latest main tip recorded at fetch time
+  git_ref: null
+  clone_dir: "data/external/pypsa-earth"
+  wapp_countries:
+    - BJ
+    - BF
+    - CI
+    - GH
+    - GN
+    - GW
+    - LR
+    - ML
+    - NE
+    - NG
+    - SN
+    - SL
+    - TG
+
+generation_datasets:
+  - pypsa
+  - gem
+
+load_datasets:
+  - pypsa
+  - masterplan
+
+transmission_scenarios:
+  - baseline
+  - ci_ghana
+  - ghana_togo_benin
+  - nigeria_niger_benin_togo_burkina
+  - clsg
+  - all_upgrades
+
+# Paths relative to this study root
+paths:
+  projects_yaml: data/wapp_projects.yaml
+  national_peaks_yaml: data/national_peak_mw.yaml
+  custom_powerplants_csv: data/custom_powerplants.csv
+  outputs_dir: outputs
+  logs_dir: logs
+  processed_dir: outputs/processed
+  cases_dir: outputs/cases
+  tables_dir: outputs/tables
+  figures_dir: outputs/figures
+
+# Paper headline case for tables/figures (not a separate run — marks primary in outputs)
+primary_case: gen_gem__load_masterplan__tx_baseline
+
+network_physics:
+  correct_num_parallel: true   # always true; key exists for manifest clarity
+
+hydro:
+  treatment: storage_state   # paper primary; dispatch_generators is a sensitivity (see SENSITIVITY.md)
+  soc_initial_frac: 0.5
+
+# Power-flow settings — DC linear (PyPSA LPF) is primary per paper
+power_flow:
+  method: dc                 # primary
+  fallback_lpf: false        # AC remaining as optional diagnostic later
+  voltage_min_pu: 0.9
+  voltage_max_pu: 1.1
+  congestion_threshold: 0.85
+  overload_threshold: 1.0
+  # Explicit load-shedding / slack balancing when gen < load
+  balance_method: slack_and_shedding   # report unmet via load_shedding gens
+  voll_eur_per_mwh: 8000.0
+  # Q defaults when missing (assumption — flagged in provenance)
+  default_load_pf: 0.95
+  generator_q_fraction_of_p_nom: 0.3
+
+# GEM plant mapping
+gem:
+  max_bus_distance_km: 150.0
+  marginal_cost_vre: 0.0
+  marginal_cost_thermal: 50.0
+
+# Evidence classification tags written into manifests
+evidence_tags:
+  source_data: fact_from_source
+  paper_project: paper_definition
+  notebook_impl: notebook_inherited
+  inferred: inferred_from_comparable
+  assumption: assumption_missing_data

@@ -1,0 +1,4 @@
+metric,before,after
+total_s_nom_mva,711177.6626974125,269977.088984097
+lines_with_num_parallel_3,263.0,0.0
+lines_with_num_parallel_6,119.0,0.0

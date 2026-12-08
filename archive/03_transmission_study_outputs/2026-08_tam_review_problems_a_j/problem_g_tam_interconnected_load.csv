@@ -1,0 +1,5 @@
+network,total_load_mw,tam_sn0_interconnected_mw,tam_satellite_load_mw
+tam_elec_nc,29781.5,28004.0,1777.5
+tam_final_wapp,29781.5,28004.0,1777.5
+study_wapp_elec,29781.5,28004.0,1777.5
+tam_elec_s150,29750.8,28062.4,1688.4

@@ -1,0 +1,7 @@
+scenario,label,n_modified_lines,modified_lines,n_intersect_binding,intersect_binding,n_intersect_shed_paths,intersect_shed_paths,outcome,reason
+baseline,Baseline (no project),0,,0,,0,,—,reference
+ci_ghana,CI–Ghana,1,325,0,,0,,A,Project corridors do not intersect the recorded binding lines or shedding-bus shortest paths.
+ghana_togo_benin,Ghana–Togo–Benin,5,12;474;486;487;546,0,,0,,A,Project corridors do not intersect the recorded binding lines or shedding-bus shortest paths.
+nigeria_niger_benin_togo_burkina,North Core (NG–NE–BJ/TG–BF),3,141;142;31,0,,0,,A,Project corridors do not intersect the recorded binding lines or shedding-bus shortest paths.
+clsg,CLSG,10,47;48;50;51;52;53;55;57;59;61,0,,0,,A,Project corridors do not intersect the recorded binding lines or shedding-bus shortest paths.
+all_upgrades,All upgrades,19,12;141;142;31;325;47;474;48;486;487;50;51;52;53;546;55;57;59;61,0,,0,,A,Project corridors do not intersect the recorded binding lines or shedding-bus shortest paths.

@@ -1,0 +1,7 @@
+load_dataset,load_total_mw,sn0_load_mw,scenario,scenario_label,mean_line_utilization,max_line_loading,n_lines_congested_gt_85pct,pct_lines_congested_gt_85pct,n_lines_overloaded_gt_100pct,pct_lines_overloaded_gt_100pct,sn0_min_shed_mw,sn0_unconstrained_shed_mw,opf_converged,n_sn0_lines,case_id
+masterplan,15242.000000000002,14080.892647847188,baseline,Baseline (no project),0.3124929603427144,1.0,33,6.214689265536723,0,0.0,777.6501684297585,0.0,True,531,gen_gem__load_masterplan__tx_baseline__constrained
+masterplan,15242.000000000002,14080.892647847188,ci_ghana,CI–Ghana,0.312922050414691,1.0,33,6.214689265536723,0,0.0,777.6501684297585,0.0,True,531,gen_gem__load_masterplan__tx_ci_ghana__constrained
+masterplan,15242.000000000002,14080.892647847188,ghana_togo_benin,Ghana–Togo–Benin,0.31956081004617476,1.0,33,6.214689265536723,0,0.0,777.6501684297585,0.0,True,531,gen_gem__load_masterplan__tx_ghana_togo_benin__constrained
+masterplan,15242.000000000002,14080.892647847188,nigeria_niger_benin_togo_burkina,North Core,0.3091621855237083,1.0,35,6.566604127579738,0,0.0,777.6501684297585,0.0,True,533,gen_gem__load_masterplan__tx_nigeria_niger_benin_togo_burkina__constrained
+masterplan,15242.000000000002,14080.892647847188,clsg,CLSG,0.3113501970433162,1.0,33,6.214689265536723,0,0.0,777.6501684297585,0.0,True,531,gen_gem__load_masterplan__tx_clsg__constrained
+masterplan,15242.000000000002,14080.892647847188,all_upgrades,All upgrades,0.30206489960864114,1.0,36,6.75422138836773,0,0.0,777.6501684297584,0.0,True,533,gen_gem__load_masterplan__tx_all_upgrades__constrained

@@ -1,0 +1,25 @@
+{
+  "archive_path": "wapp_dc_pf_study/outputs/cases/gen_gem__load_masterplan__tx_baseline/summary.json",
+  "available": true,
+  "archive": {
+    "unmet_demand_mw": 775.4234103367737,
+    "line_loading_mean": 0.324638075992336,
+    "n_lines_gt_100pct": 36,
+    "total_demand_mw": 15242.000000000002
+  },
+  "this_run_whole_system": {
+    "unmet_demand_mw": 775.4234103367737,
+    "line_loading_mean": 0.3246380759923385,
+    "n_lines_gt_100pct": 36,
+    "total_demand_mw": 15242.000000000002,
+    "sn0_shedding_mw": 0.0
+  },
+  "targets": {
+    "case_id": "gen_gem__load_masterplan__tx_baseline",
+    "total_demand_mw": 15242.0,
+    "unmet_whole_system_mw": 775.4,
+    "sn0_unmet_mw": 0.0,
+    "line_loading_mean": 0.325,
+    "n_lines_gt_100pct": 36
+  }
+}

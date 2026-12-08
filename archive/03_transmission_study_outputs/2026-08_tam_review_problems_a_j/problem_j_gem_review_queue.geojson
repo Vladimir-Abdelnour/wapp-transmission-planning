@@ -1,0 +1,603 @@
+{
+  "type": "FeatureCollection",
+  "features": [
+    {
+      "type": "Feature",
+      "properties": {
+        "plant_index": 11,
+        "name": "Gouina hydroelectric plant",
+        "country": "ML",
+        "capacity_mw": 140.0,
+        "fuel": "conventional storage",
+        "assigned_bus": "7",
+        "distance_km": 50.49,
+        "sub_network": "0",
+        "flag_gt_50km": true,
+        "flag_satellite_sn": false,
+        "review_priority": "high"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -11.099,
+          14.013
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "plant_index": 17,
+        "name": "Makeni Bioethanol Plant power station",
+        "country": "SL",
+        "capacity_mw": 32.0,
+        "fuel": "bioenergy: agricultural waste (solids)",
+        "assigned_bus": "471",
+        "distance_km": 0.26,
+        "sub_network": "7",
+        "flag_gt_50km": false,
+        "flag_satellite_sn": true,
+        "review_priority": "high"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -12.2359,
+          8.7123
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "plant_index": 45,
+        "name": "Fekola Mine power station",
+        "country": "ML",
+        "capacity_mw": 64.0,
+        "fuel": "fossil liquids: heavy fuel oil, fossil liquids: diesel",
+        "assigned_bus": "232",
+        "distance_km": 125.87,
+        "sub_network": "0",
+        "flag_gt_50km": true,
+        "flag_satellite_sn": false,
+        "review_priority": "high"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -11.373382,
+          12.537556
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "plant_index": 65,
+        "name": "ALSCON Smelter power plant",
+        "country": "NG",
+        "capacity_mw": 90.0,
+        "fuel": "fossil gas: natural gas",
+        "assigned_bus": "81",
+        "distance_km": 0.74,
+        "sub_network": "2",
+        "flag_gt_50km": false,
+        "flag_satellite_sn": true,
+        "review_priority": "high"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          7.573493,
+          4.568734
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "plant_index": 66,
+        "name": "ALSCON Smelter power plant",
+        "country": "NG",
+        "capacity_mw": 90.0,
+        "fuel": "fossil gas: natural gas",
+        "assigned_bus": "81",
+        "distance_km": 0.74,
+        "sub_network": "2",
+        "flag_gt_50km": false,
+        "flag_satellite_sn": true,
+        "review_priority": "high"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          7.573493,
+          4.568734
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "plant_index": 93,
+        "name": "Ibom power station",
+        "country": "NG",
+        "capacity_mw": 63.0,
+        "fuel": "fossil gas: natural gas",
+        "assigned_bus": "81",
+        "distance_km": 0.21,
+        "sub_network": "2",
+        "flag_gt_50km": false,
+        "flag_satellite_sn": true,
+        "review_priority": "high"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          7.567409,
+          4.564635
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "plant_index": 94,
+        "name": "Ibom power station",
+        "country": "NG",
+        "capacity_mw": 63.0,
+        "fuel": "fossil gas: natural gas",
+        "assigned_bus": "81",
+        "distance_km": 0.21,
+        "sub_network": "2",
+        "flag_gt_50km": false,
+        "flag_satellite_sn": true,
+        "review_priority": "high"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          7.567409,
+          4.564635
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "plant_index": 95,
+        "name": "Ibom power station",
+        "country": "NG",
+        "capacity_mw": 63.0,
+        "fuel": "fossil gas: natural gas",
+        "assigned_bus": "81",
+        "distance_km": 0.21,
+        "sub_network": "2",
+        "flag_gt_50km": false,
+        "flag_satellite_sn": true,
+        "review_priority": "high"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          7.567409,
+          4.564635
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "plant_index": 131,
+        "name": "Do\u011fan Bey PowerShip power station",
+        "country": "SL",
+        "capacity_mw": 162.0,
+        "fuel": "fossil liquids: diesel, fossil liquids: heavy fuel oil, fossil gas: natural gas",
+        "assigned_bus": "254",
+        "distance_km": 4.92,
+        "sub_network": "7",
+        "flag_gt_50km": false,
+        "flag_satellite_sn": true,
+        "review_priority": "high"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -13.204526,
+          8.491229
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "plant_index": 134,
+        "name": "Badaguichiri Cement Plant power station",
+        "country": "NE",
+        "capacity_mw": 30.0,
+        "fuel": "unknown",
+        "assigned_bus": "165",
+        "distance_km": 61.52,
+        "sub_network": "5",
+        "flag_gt_50km": true,
+        "flag_satellite_sn": true,
+        "review_priority": "high"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          5.408871,
+          14.505942
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "plant_index": 135,
+        "name": "Gboko Cement power station",
+        "country": "NG",
+        "capacity_mw": 38.5,
+        "fuel": "unknown",
+        "assigned_bus": "84",
+        "distance_km": 50.59,
+        "sub_network": "0",
+        "flag_gt_50km": true,
+        "flag_satellite_sn": false,
+        "review_priority": "high"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          8.974,
+          7.411
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "plant_index": 164,
+        "name": "Fekola Gold Mine solar farm",
+        "country": "ML",
+        "capacity_mw": 30.0,
+        "fuel": "PV",
+        "assigned_bus": "232",
+        "distance_km": 105.22,
+        "sub_network": "0",
+        "flag_gt_50km": true,
+        "flag_satellite_sn": false,
+        "review_priority": "high"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -11.395,
+          13.078
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "plant_index": 165,
+        "name": "Loulo-Gounkoto complex solar farm",
+        "country": "ML",
+        "capacity_mw": 20.0,
+        "fuel": "PV",
+        "assigned_bus": "232",
+        "distance_km": 93.01,
+        "sub_network": "0",
+        "flag_gt_50km": true,
+        "flag_satellite_sn": false,
+        "review_priority": "high"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -11.1987,
+          12.8244
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "plant_index": 166,
+        "name": "Loulo-Gounkoto complex solar farm",
+        "country": "ML",
+        "capacity_mw": 40.0,
+        "fuel": "PV",
+        "assigned_bus": "232",
+        "distance_km": 93.01,
+        "sub_network": "0",
+        "flag_gt_50km": true,
+        "flag_satellite_sn": false,
+        "review_priority": "high"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -11.1987,
+          12.8244
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "plant_index": 168,
+        "name": "Snake Island Integrated Free Zone solar farm",
+        "country": "NG",
+        "capacity_mw": 20.0,
+        "fuel": "PV",
+        "assigned_bus": "339",
+        "distance_km": 6.04,
+        "sub_network": "10",
+        "flag_gt_50km": false,
+        "flag_satellite_sn": true,
+        "review_priority": "high"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          3.3344,
+          6.4246
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "plant_index": 178,
+        "name": "Sheikh Mohamed Bin Zayed solar farm",
+        "country": "TG",
+        "capacity_mw": 30.0,
+        "fuel": "PV",
+        "assigned_bus": "223",
+        "distance_km": 81.9,
+        "sub_network": "6",
+        "flag_gt_50km": true,
+        "flag_satellite_sn": true,
+        "review_priority": "high"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          1.0103,
+          8.3078
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "plant_index": 179,
+        "name": "Sheikh Mohamed Bin Zayed solar farm",
+        "country": "TG",
+        "capacity_mw": 20.0,
+        "fuel": "PV",
+        "assigned_bus": "223",
+        "distance_km": 81.9,
+        "sub_network": "6",
+        "flag_gt_50km": true,
+        "flag_satellite_sn": true,
+        "review_priority": "high"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          1.0103,
+          8.3078
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "plant_index": 194,
+        "name": "K\u00e9ni\u00e9ba solar project",
+        "country": "ML",
+        "capacity_mw": 1.1,
+        "fuel": "Assumed PV",
+        "assigned_bus": "232",
+        "distance_km": 93.93,
+        "sub_network": "0",
+        "flag_gt_50km": true,
+        "flag_satellite_sn": false,
+        "review_priority": "high"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -11.2303,
+          12.8713
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "plant_index": 197,
+        "name": "Dogondoutchi solar project",
+        "country": "NE",
+        "capacity_mw": 2.0,
+        "fuel": "Assumed PV",
+        "assigned_bus": "172",
+        "distance_km": 101.17,
+        "sub_network": "0",
+        "flag_gt_50km": true,
+        "flag_satellite_sn": false,
+        "review_priority": "high"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          4.0966,
+          13.2408
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "plant_index": 198,
+        "name": "K\u00e9ita solar project",
+        "country": "NE",
+        "capacity_mw": 2.5,
+        "fuel": "Assumed PV",
+        "assigned_bus": "165",
+        "distance_km": 124.11,
+        "sub_network": "5",
+        "flag_gt_50km": true,
+        "flag_satellite_sn": true,
+        "review_priority": "high"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          5.7637,
+          15.0545
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "plant_index": 199,
+        "name": "Malbaza solar project",
+        "country": "NE",
+        "capacity_mw": 6.0,
+        "fuel": "Assumed PV",
+        "assigned_bus": "164",
+        "distance_km": 1.28,
+        "sub_network": "5",
+        "flag_gt_50km": false,
+        "flag_satellite_sn": true,
+        "review_priority": "high"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          5.5106,
+          13.9551
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "plant_index": 209,
+        "name": "Senegal solar project",
+        "country": "SN",
+        "capacity_mw": 3.4,
+        "fuel": "Assumed PV",
+        "assigned_bus": "343",
+        "distance_km": 50.9,
+        "sub_network": "0",
+        "flag_gt_50km": true,
+        "flag_satellite_sn": false,
+        "review_priority": "high"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -15.7894,
+          16.1743
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "plant_index": 210,
+        "name": "Bo-Kenema solar farm",
+        "country": "SL",
+        "capacity_mw": 5.0,
+        "fuel": "PV",
+        "assigned_bus": "471",
+        "distance_km": 75.76,
+        "sub_network": "7",
+        "flag_gt_50km": true,
+        "flag_satellite_sn": true,
+        "review_priority": "high"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -11.797,
+          8.1869
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "plant_index": 211,
+        "name": "Bonthe District solar project",
+        "country": "SL",
+        "capacity_mw": 8.8,
+        "fuel": "Assumed PV",
+        "assigned_bus": "254",
+        "distance_km": 134.02,
+        "sub_network": "7",
+        "flag_gt_50km": true,
+        "flag_satellite_sn": true,
+        "review_priority": "high"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -12.5215,
+          7.5238
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "plant_index": 212,
+        "name": "Newton SL solar project",
+        "country": "SL",
+        "capacity_mw": 6.0,
+        "fuel": "Assumed PV",
+        "assigned_bus": "254",
+        "distance_km": 33.34,
+        "sub_network": "7",
+        "flag_gt_50km": false,
+        "flag_satellite_sn": true,
+        "review_priority": "high"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -12.9962,
+          8.3248
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "plant_index": 213,
+        "name": "Port Loko District solar project",
+        "country": "SL",
+        "capacity_mw": 1.0,
+        "fuel": "Assumed PV",
+        "assigned_bus": "254",
+        "distance_km": 15.89,
+        "sub_network": "7",
+        "flag_gt_50km": false,
+        "flag_satellite_sn": true,
+        "review_priority": "high"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -13.1889,
+          8.6198
+        ]
+      }
+    }
+  ]
+}

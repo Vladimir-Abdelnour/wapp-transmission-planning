@@ -1,0 +1,4 @@
+threshold_kv,lines_dropped,components_after_drop,isolated_component_load_mw_pypsa_native,note
+150.0,206,261,29781.5,Uses PyPSA-native loads only; Master Plan scaling not applied.
+220.0,343,363,29781.5,Uses PyPSA-native loads only; Master Plan scaling not applied.
+330.0,447,441,29781.5,Uses PyPSA-native loads only; Master Plan scaling not applied.

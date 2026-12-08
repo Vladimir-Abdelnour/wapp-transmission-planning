@@ -1,0 +1,21 @@
+.venv/
+__pycache__/
+*.py[cod]
+.DS_Store
+.ipynb_checkpoints/
+.mplconfig/
+**/.mpl/
+*.zip
+
+# One-snapshot runs do not read these, and they are too large for git.
+model_inputs_bundle/profile_*.nc
+model_inputs_bundle/pypsa_earth_demand_profiles.csv
+
+# Regenerated map rasters. The December 2026 figure set under
+# outputs/figure_revision_2026-12-01/figures/ is kept.
+wapp_transmission_planning_study/outputs/**/maps/
+wapp_transmission_planning_study/logs/
+wapp_transmission_planning_study/outputs/processed/
+archive/**/*.png
+archive/**/*.nc
+archive/**/logs/

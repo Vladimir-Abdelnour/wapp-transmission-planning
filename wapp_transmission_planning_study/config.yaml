@@ -1,0 +1,120 @@
+# WAPP transmission-planning study — primary backbone config
+# One calibrated physical network. PIDA ranking uses GEM + Master Plan on SN0.
+study_name: wapp_transmission_planning
+seed: 42
+
+# Snapshot in elec.nc. Operationally: representative 2018 WAPP peak/stress hour.
+# Not a literal 2013 historical instant.
+peak_snapshot: "2013-03-16 18:00:00"
+
+base_network_candidates:
+  - "../model_inputs_bundle/wapp_elec.nc"
+  - "../../Transmission planning in SSA/pypsa-earth-outputs/wapp-v3/networks/elec.nc"
+
+pypsa_earth:
+  repo_url: "https://github.com/pypsa-meets-earth/pypsa-earth.git"
+  git_ref: null
+  clone_dir: "data/external/pypsa-earth"
+  wapp_countries: [BJ, BF, CI, GH, GN, GW, LR, ML, NE, NG, SN, SL, TG]
+
+# Primary PIDA experiment: one gen, one load, five transmission scenarios.
+# CLSG is already in the baseline network and is not a scenario.
+generation_datasets:
+  - gem
+load_datasets:
+  - masterplan
+transmission_scenarios:
+  - baseline
+  - ci_ghana
+  - ghana_togo_benin
+  - nigeria_niger_benin_togo_burkina
+  - all_upgrades
+
+paths:
+  projects_yaml: data/wapp_projects.yaml
+  national_peaks_yaml: data/national_peak_mw.yaml
+  custom_powerplants_csv: data/custom_powerplants.csv
+  outputs_dir: outputs
+  logs_dir: logs
+  processed_dir: outputs/processed
+  cases_dir: outputs/layer2_fixed_dcpf/cases
+  tables_dir: outputs/layer2_fixed_dcpf/tables
+  figures_dir: outputs/layer2_fixed_dcpf/figures
+  layer1_dir: outputs/layer1_dataset_sensitivity
+  layer2_dir: outputs/layer2_fixed_dcpf
+  layer3_dir: outputs/layer3_min_shed_opf
+  layer4_dir: outputs/layer4_n1
+  island_audit_dir: outputs/island_audit
+  topology_corrections_dir: outputs/topology_corrections
+
+primary_case: gen_gem__load_masterplan__tx_baseline
+
+network_physics:
+  correct_num_parallel: true
+
+# Layer 2 fixed DC PF uses storage_state + proportional dispatch (matches archived
+# DCPF validation: mean loading ~0.325, 36 lines >100%, whole-system unmet 775 MW).
+# Layer 3/4 override hydro.treatment to dispatch_generators (see scripts).
+hydro:
+  treatment: storage_state
+  soc_initial_frac: 0.5
+
+hydro_opf:
+  # Keep elec.nc reservoir StorageUnits (p_nom, max_hours, inflow).
+  # Do not add a second GEM hydro generator for the same plant.
+  treatment: reservoir_inflow
+  opportunity_cost_eur_per_mwh: 0.0
+  soc_initial_frac: 0.5
+
+hydro_dedupe:
+  enabled: true
+  capacity_tolerance_mw: 0.05
+  max_site_distance_km: 50.0
+
+power_flow:
+  method: dc
+  fallback_lpf: false
+  voltage_min_pu: 0.9
+  voltage_max_pu: 1.1
+  congestion_threshold: 0.85
+  overload_threshold: 1.0
+  balance_method: slack_and_shedding
+  # Used only to size load-shedding generators in add_load_shedding.
+  # Layer 3 primary OPF does NOT use this as the objective (see min_shed.py).
+  voll_eur_per_mwh: 8000.0
+  default_load_pf: 0.95
+  generator_q_fraction_of_p_nom: 0.3
+  opf_solver: highs
+  opf_s_max_pu: 1.0
+  opf_unconstrained_s_max_pu: 10000.0
+  min_shed_tie_break: none   # none | gem_cost; published dual-load, binding-relief, hydro-deduped scripts pass gem_cost_total and do not read this key
+
+min_shed_opf:
+  primary_objective: min_sum_load_shedding
+  ls_marginal_cost: 1.0
+  generator_marginal_cost: 0.0
+  use_voll_as_primary: false
+
+n1:
+  method: pypsa_lpf_contingency_bodf
+  include_transformers: false
+  x_open: 1.0e8
+  phase2_top_n: 0
+
+topology_corrections:
+  enabled: false
+  redistribute_orphans: false
+  apply_evidence_ties: false
+  evidence_yaml: docs/TOPOLOGY_EVIDENCE.yaml
+
+gem:
+  max_bus_distance_km: 150.0
+  marginal_cost_vre: 0.0
+  marginal_cost_thermal: 50.0
+
+evidence_tags:
+  source_data: fact_from_source
+  paper_project: paper_definition
+  notebook_impl: notebook_inherited
+  inferred: inferred_from_comparable
+  assumption: assumption_missing_data

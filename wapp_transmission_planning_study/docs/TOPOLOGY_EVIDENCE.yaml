@@ -1,0 +1,25 @@
+# Topology evidence template
+#
+# Baseline PIDA layers ignore this file unless config_topology_corrections.yaml
+# is used AND topology_corrections.enabled is true.
+#
+# Each tie MUST have a source_url (project document, utility map, or OSM
+# changeset that shows the line exists or is committed). Empty / REPLACE
+# URLs are skipped — the code will not invent corridors.
+#
+# Never dump orphan load onto a single nearest SN0 bus (see ISLAND_HANDLING.md).
+
+ties: []
+  # - id: sn11_ci_pocket_to_sn0
+  #   source_url: "https://example.invalid/replace-with-evidence"
+  #   source_note: "Describe the document and why this bus pair is the corridor."
+  #   bus0: "REPLACE"
+  #   bus1: "REPLACE"
+  #   v_nom: 225
+  #   line_type: "Al/St 240/40 3-bundle 300.0"
+  #   num_parallel: 1
+  #   island_sn: "11"
+
+notes: >
+  Fill ties only with evidenced bus pairs. Near-backbone pockets are SN 4, 10, 11.
+  Remote islands SN 8, 9, 13 are not auto-tied. SN13 (~442 km) especially.

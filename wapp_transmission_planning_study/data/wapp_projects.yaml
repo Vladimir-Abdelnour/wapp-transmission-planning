@@ -1,0 +1,173 @@
+# WAPP transmission scenario definitions.
+#
+# Units: s_nom in MVA; active flows in MW.
+# Impedance scales with length and 1/num_parallel; rating with conductor + parallel circuits.
+#
+# ---------------------------------------------------------------------------
+# NAMING CONVENTION (fields name, pida_project, represents below)
+# ---------------------------------------------------------------------------
+# `name`         — what this scenario ACTUALLY does to the network. This is what
+#                  propagates into results_*.json as `project_name` and into every
+#                  figure and table. It must never overstate the intervention.
+# `pida_project` — the AUDA-NEPAD PIDA project the scenario stands in for.
+# `represents`   — the relationship between the two:
+#                    voltage_upgrade            faithful: PIDA project is an uprate
+#                                               and the code performs an uprate
+#                    second_circuit_reinforcement  PROXY: the PIDA corridor is already
+#                                               present in elec.nc (OpenStreetMap has it
+#                                               built), so the code adds a parallel
+#                                               circuit instead of building the line.
+#                                               Results measure reinforcement of an
+#                                               existing route, NOT first-time
+#                                               interconnection.
+#                    mixed                      part uprate of existing segments,
+#                                               part genuinely new corridor
+# `corridor`     — endpoints verified against elec.nc bus coordinates, not assumed
+#                  from the line IDs. See the verification block at the bottom.
+#
+# Where `represents` is not `voltage_upgrade`, the scenario CANNOT be reported as
+# evidence about whether the PIDA project should be built — only about the value of
+# reinforcing the corridor it follows. Eq. 7 (interconnected load) is insensitive to
+# these scenarios by construction, because no new sub-network is bridged.
+
+projects:
+
+  ci_ghana:
+    name: "CI–GH 225 kV interconnector uprated to 330 kV (Aboisso – Prestea)"
+    pida_project: "330 kV Côte d'Ivoire – Ghana Interconnection Reinforcement"
+    source_url: "https://www.ecowapp.org/sites/default/files/volume_1.pdf"
+    represents: voltage_upgrade
+    corridor: "CI (bus 147, -3.937E 5.370N, Aboisso) – GH (bus 157, -2.751E 5.288N, Prestea)"
+    type: voltage_upgrade
+    target_v_nom_kv: 330
+    line_type: "Al/St 240/40 3-bundle 300.0"
+    transformer_x: 0.1
+    transformer_s_nom: 2000.0
+    replace_lines:
+      - "325"   # 225 kV, 141.5 km, s_nom 1508.2 MVA
+    notes: >
+      Faithful representation. Line 325 is the existing 225 kV CI–GH
+      interconnector and the PIDA project is an uprate of exactly this corridor
+      to 330 kV. Explicit transformers are added at both ends; impedance and
+      s_nom both change.
+
+      Not modelled: the PIDA project's new substations at Akoupé-Zeudji (CI) and
+      Dunkwa-on-Offin (GH). Neither sits at a line-325 endpoint, so the uprate is
+      applied end-to-end rather than at the substation locations.
+
+      transformer_x and transformer_s_nom are placeholders, not sourced values.
+
+  ghana_togo_benin:
+    name: "Second 330 kV circuit on the Tema – Momé Hagou – Sakété coastal corridor"
+    pida_project: "330 kV Ghana – Togo – Benin Transmission Interconnection Project"
+    source_url: "https://www.afdb.org/en/topics-and-sectors/initiatives-partnerships/pida/330-kv-ghana-togo-benin-transmission-interconnection-project"
+    represents: second_circuit_reinforcement
+    corridor: >
+      GH (bus 190, 0.016E 5.687N, Tema) – GH 432 – GH 434 –
+      TG (bus 220, 1.189E 6.394N, Momé Hagou) – TG 226 –
+      BJ (bus 2, 2.649E 6.740N, Sakété). 331.9 km.
+    type: reconductor
+    parallel_factor: 2.0
+    lines:
+      - "486"   # GH 190 -> GH 432,  71.3 km
+      - "474"   # GH 432 -> GH 434,  63.3 km
+      - "487"   # GH 434 -> TG 220,  24.3 km
+      - "546"   # TG 220 -> TG 226,  37.5 km
+      - "12"    # TG 226 -> BJ 2,   135.5 km
+    notes: >
+      PROXY — read the `represents` field. The PIDA project is described as a NEW
+      330 kV extension of the WAPP Coastal Backbone from Tema through Momé Hagou
+      to Sakété. That corridor is already present in elec.nc at 330 kV, so this
+      scenario doubles the parallel circuits (halve x/r, double s_nom MVA) rather
+      than building the line. It measures the value of a second circuit on the
+      route, not the value of first-time interconnection.
+
+      Scope corrected 2026-08: lines 527 (GH 206 -> GH 431, 8.0 km) and 467
+      (GH 190 -> GH 206, 220.6 km) were previously included. Both lie on the
+      Aboadze – Tema corridor WEST of Tema and are outside the PIDA project
+      extent, which begins at Tema. Removing them takes the scenario from 560.5 km
+      to 331.9 km, against a PIDA project length of roughly 330 km.
+
+  nigeria_niger_benin_togo_burkina:
+    name: >-
+      Birnin Kebbi – Zabori – Gorou Banda – Ouagadougou 330 kV uprate,
+      plus new BF–NE and NE–BJ 330 kV ties
+    pida_project: "330 kV Nigeria – Niger – Benin/Togo – Burkina Faso Interconnection Project"
+    source_url: "https://www.afdb.org/en/topics-and-sectors/initiatives-partnerships/pida/330-kv-nigeria-niger-benin-togo-burkina-faso-interconnection-project"
+    represents: mixed
+    corridor: >
+      Uprate: BF (bus 11, Ouagadougou) – BF 245 (Koupéla);
+      NE (bus 169, Gorou Banda/Niamey) – NE 172 (Zabori) – NG (bus 72, Birnin Kebbi).
+      New ties: BF 245 (Koupéla) – NE 169 (Niamey), 422.5 km;
+      NE 172 (Zabori) – BJ 224 (Bembèrèkè/Parakou branch), 401.1 km.
+    type: bundle
+    steps:
+      - type: voltage_upgrade
+        target_v_nom_kv: 330
+        line_type: "Al/St 240/40 3-bundle 300.0"
+        transformer_x: 0.1
+        transformer_s_nom: 2000.0
+        replace_lines:
+          - "31"    # 132 kV, BF 11 -> BF 245,  146.0 km
+          - "141"   # 132 kV, NE 169 -> NE 172, 135.4 km
+          - "142"   # 132 kV, NE 172 -> NG 72,  136.0 km
+      - type: add_tie_lines
+        ties:
+          - name: tie_BF_NE
+            bus0_of: "245"
+            bus1_of: "169"
+            v_nom: 330
+            line_type: "Al/St 240/40 3-bundle 300.0"
+            num_parallel: 1
+          - name: tie_NE_BJ
+            bus0_of: "172"
+            bus1_of: "224"
+            v_nom: 330
+            line_type: "Al/St 240/40 3-bundle 300.0"
+            num_parallel: 1
+    notes: >
+      Closest of the four to its PIDA description. The route endpoints were
+      verified against bus coordinates and match the PIDA text: Birnin Kebbi (NG,
+      4.197E 12.437N), Zabori (NE, 3.184E 13.044N), Gorou Banda/Niamey (NE,
+      2.143E 13.493N), Ouagadougou (BF, -1.490E 12.341N). The NE–BJ tie represents
+      the project's Benin north branch (Zabori – Malanville – Parakou), which the
+      "Benin/Togo" element of the PIDA title refers to.
+
+      823.6 km of genuinely new 330 kV corridor against a PIDA project length of
+      880 km, plus 417.4 km of existing 132 kV uprated to 330 kV.
+
+      Tie lengths are haversine × 1.25 (PyPSA-Earth length_factor), not routed
+      corridors. transformer_x and transformer_s_nom are placeholders.
+
+  # CLSG (lines 51, 47, 48, 50, 52, 59, 57, 53, 55, 61, each 225 kV and
+  # 502.7 MVA) is already in the baseline network. It is not an intervention.
+  # Do not double those ratings, and do not remove the circuits as a counterfactual.
+
+  all_upgrades:
+    name: "CI–GH, Ghana–Togo–Benin, and North Core applied together"
+    pida_project: "Combined case — CI–GH uprate, coastal second circuit, and North Core"
+    source_url: "https://www.ecowapp.org/sites/default/files/volume_1.pdf"
+    represents: mixed
+    type: composite
+    includes:
+      - ci_ghana
+      - ghana_togo_benin
+      - nigeria_niger_benin_togo_burkina
+    notes: >
+      Applies the CI–GH uprate, the Tema–Sakété second circuit, and the
+      Birnin Kebbi–Ouagadougou uprate plus new BF–NE and NE–BJ ties.
+      CLSG is already in the baseline and is not doubled here.
+      The coastal project is a second-circuit reinforcement of a corridor
+      already in the reference network.
+
+# ---------------------------------------------------------------------------
+# Corridor verification
+# ---------------------------------------------------------------------------
+# Every line ID and bus coordinate above was read back from
+# outputs/corrected/baseline_operational.nc on 2026-08-06 and cross-checked
+# against the settlement locations named in the PIDA descriptions. Endpoints that
+# matched to within a few km: Tema, Momé Hagou, Sakété, Man, Linsan, Birnin Kebbi,
+# Zabori, Gorou Banda, Ouagadougou.
+#
+# To re-verify after any change to elec.nc:
+#     python -m src.verify_projects

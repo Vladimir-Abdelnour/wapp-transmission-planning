@@ -1,0 +1,7 @@
+scenario,label,LS_sn0_unconstrained,LS_sn0_constrained,delta,mean_loading,n_overloads,analysis_boundary,unconstrained_converged,constrained_converged,primary_objective,restored_mw_vs_baseline
+baseline,Baseline (no project),0.0,777.6501684313379,777.6501684313379,0.3076179380786983,7,sn0,True,True,min_sum_load_shedding,0.0
+ci_ghana,CI–Ghana,0.0,777.6501684313379,777.6501684313379,0.30553849895632784,7,sn0,True,True,min_sum_load_shedding,0.0
+ghana_togo_benin,Ghana–Togo–Benin,0.0,777.6501684313379,777.6501684313379,0.31373992072261847,7,sn0,True,True,min_sum_load_shedding,0.0
+nigeria_niger_benin_togo_burkina,North Core (NG–NE–BJ/TG–BF),0.0,777.650168431338,777.650168431338,0.3075361922301523,5,sn0,True,True,min_sum_load_shedding,-1.1368683772161603e-13
+clsg,CLSG,0.0,777.6501684313379,777.6501684313379,0.30511976945116287,7,sn0,True,True,min_sum_load_shedding,0.0
+all_upgrades,All upgrades,0.0,777.650168431338,777.650168431338,0.3012448282871586,5,sn0,True,True,min_sum_load_shedding,-1.1368683772161603e-13

@@ -1,0 +1,7 @@
+scenario,analysis_boundary,n_contingencies,n_converged,n_singular_bodf,intact_max_loading,intact_n_lines_gt_100pct,n1_max_loading_worst,n1_max_loading_mean,n1_n_overloads_worst,n1_n_overloads_mean,n1_n_overloads_worst_finite,worst_contingency_line,method,label,operating_point
+baseline,sn0,531,531,51,1.0000000000002653,7,19.285543281899017,1.4398052411520592,58.0,8.246704331450093,58.0,205,pypsa_lpf_contingency_bodf,Baseline (no project),min_shed_opf
+ci_ghana,sn0,531,531,53,1.0000000000002653,7,12.606826801838858,1.3453947151816883,49.0,7.909604519774011,49.0,192,pypsa_lpf_contingency_bodf,CI–Ghana,min_shed_opf
+ghana_togo_benin,sn0,531,531,60,1.0000000000002653,7,47.085364464815044,1.499536560282899,81.0,7.926553672316384,81.0,192,pypsa_lpf_contingency_bodf,Ghana–Togo–Benin,min_shed_opf
+nigeria_niger_benin_togo_burkina,sn0,533,533,53,1.0000000000002653,5,83.88655708348642,1.4764673845613423,76.0,9.189493433395873,76.0,268,pypsa_lpf_contingency_bodf,North Core (NG–NE–BJ/TG–BF),min_shed_opf
+clsg,sn0,531,531,50,1.0000000000002653,7,38.281655073893106,1.471162363687166,104.0,8.291902071563088,104.0,268,pypsa_lpf_contingency_bodf,CLSG,min_shed_opf
+all_upgrades,sn0,533,533,52,1.0000000000002653,5,28.899434455464345,1.4248349746923534,123.0,9.879924953095685,123.0,280,pypsa_lpf_contingency_bodf,All upgrades,min_shed_opf

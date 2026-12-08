@@ -1,0 +1,3 @@
+sn,n_buses,buses,load_mw_zeroed,gen_mw_retained,action,reason
+2,2,81;96,148.946,369.0,zero_loads_keep_buses_gens,ALSCON captive smelter (grid ties incomplete)
+5,2,164;165,31.727,38.5,zero_loads_keep_buses_gens,Badaguichiri cement captive (future export only)

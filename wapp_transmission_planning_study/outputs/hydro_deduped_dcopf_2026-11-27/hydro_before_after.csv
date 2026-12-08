@@ -1,0 +1,15 @@
+gem_name,country,removed_mw,gem_generator,storage_unit,storage_mw,bus,site_distance_km,fueltype,kept
+Aksombo hydroelectric plant,GH,1020.0,gem_4_Aksombo_hydroelectric_plant,4 hydro,1020.0,187,0.613,conventional storage,storage_unit
+Bui hydroelectric plant,GH,404.0,gem_5_Bui_hydroelectric_plant,3 hydro,404.0,421,0.433,conventional storage,storage_unit
+Buyo hydroelectric plant,CI,165.0,gem_0_Buyo_hydroelectric_plant,11 hydro,165.0,502,2.404,conventional storage,storage_unit
+Garafiri hydroelectric plant,GN,80.0,gem_7_Garafiri_hydroelectric_plant,1 hydro,80.0,178,0.567,conventional storage,storage_unit
+Gouina hydroelectric plant,ML,140.0,gem_11_Gouina_hydroelectric_plant,29 hydro,140.0,7,50.486,conventional storage,storage_unit
+Jebba hydroelectric plant,NG,578.0,gem_13_Jebba_hydroelectric_plant,7 hydro,578.0,48,3.798,conventional storage,storage_unit
+Kainji hydroelectric plant,NG,760.0,gem_14_Kainji_hydroelectric_plant,6 hydro,760.0,26,0.312,conventional storage,storage_unit
+Kaleta hydroelectric plant,GN,240.0,gem_8_Kaleta_hydroelectric_plant,0 hydro,240.0,414,0.673,conventional storage,storage_unit
+Kossou hydroelectric plant,CI,174.0,gem_1_Kossou_hydroelectric_plant,9 hydro,174.0,366,0.41,conventional storage,storage_unit
+Manantali hydroelectric plant,ML,200.0,gem_12_Manantali_hydroelectric_plant,10 hydro,200.0,232,0.48,conventional storage,storage_unit
+Shiroro hydroelectric plant,NG,600.0,gem_15_Shiroro_hydroelectric_plant,5 hydro,600.0,56,0.51,conventional storage,storage_unit
+Souapiti hydroelectric plant,GN,450.0,gem_9_Souapiti_hydroelectric_plant,32 hydro,450.0,414,3.927,conventional storage,storage_unit
+Soubre hydroelectric plant,CI,275.0,gem_2_Soubre_hydroelectric_plant,33 hydro,275.0,148,4.328,conventional storage,storage_unit
+Zungeru hydroelectric plant,NG,700.0,gem_16_Zungeru_hydroelectric_plant,34 hydro,700.0,98,23.667,conventional storage,storage_unit

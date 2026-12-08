@@ -1,0 +1,5045 @@
+{
+  "type": "FeatureCollection",
+  "features": [
+    {
+      "type": "Feature",
+      "properties": {
+        "plant_index": 0,
+        "name": "Buyo hydroelectric plant",
+        "assigned_bus": "502",
+        "distance_km": 2.4,
+        "capacity_mw": 165.0,
+        "sub_network": "0"
+      },
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            -7.0449,
+            6.2424
+          ],
+          [
+            -7.0232,
+            6.2439
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "plant_index": 1,
+        "name": "Kossou hydroelectric plant",
+        "assigned_bus": "367",
+        "distance_km": 0.36,
+        "capacity_mw": 174.0,
+        "sub_network": "0"
+      },
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            -5.4713,
+            7.0257
+          ],
+          [
+            -5.4739,
+            7.0276
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "plant_index": 2,
+        "name": "Soubre hydroelectric plant",
+        "assigned_bus": "148",
+        "distance_km": 4.33,
+        "capacity_mw": 275.0,
+        "sub_network": "0"
+      },
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            -6.6559,
+            5.8025
+          ],
+          [
+            -6.6255,
+            5.778
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "plant_index": 3,
+        "name": "Taabo hydroelectric plant",
+        "assigned_bus": "364",
+        "distance_km": 0.06,
+        "capacity_mw": 210.0,
+        "sub_network": "0"
+      },
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            -5.0832,
+            6.2104
+          ],
+          [
+            -5.0828,
+            6.2101
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "plant_index": 4,
+        "name": "Aksombo hydroelectric plant",
+        "assigned_bus": "187",
+        "distance_km": 0.61,
+        "capacity_mw": 1020.0,
+        "sub_network": "0"
+      },
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            0.0557,
+            6.2999
+          ],
+          [
+            0.0586,
+            6.2952
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "plant_index": 5,
+        "name": "Bui hydroelectric plant",
+        "assigned_bus": "421",
+        "distance_km": 0.43,
+        "capacity_mw": 404.0,
+        "sub_network": "0"
+      },
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            -2.2356,
+            8.2792
+          ],
+          [
+            -2.2325,
+            8.2768
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "plant_index": 6,
+        "name": "Kpong hydroelectric plant",
+        "assigned_bus": "517",
+        "distance_km": 0.27,
+        "capacity_mw": 160.0,
+        "sub_network": "0"
+      },
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            0.1238,
+            6.1187
+          ],
+          [
+            0.1249,
+            6.1165
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "plant_index": 7,
+        "name": "Garafiri hydroelectric plant",
+        "assigned_bus": "178",
+        "distance_km": 0.57,
+        "capacity_mw": 80.0,
+        "sub_network": "0"
+      },
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            -12.6626,
+            10.5298
+          ],
+          [
+            -12.6606,
+            10.5251
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "plant_index": 8,
+        "name": "Kaleta hydroelectric plant",
+        "assigned_bus": "414",
+        "distance_km": 0.67,
+        "capacity_mw": 240.0,
+        "sub_network": "0"
+      },
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            -13.2743,
+            10.459
+          ],
+          [
+            -13.2735,
+            10.453
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "plant_index": 9,
+        "name": "Souapiti hydroelectric plant",
+        "assigned_bus": "414",
+        "distance_km": 3.93,
+        "capacity_mw": 450.0,
+        "sub_network": "0"
+      },
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            -13.253,
+            10.424
+          ],
+          [
+            -13.2735,
+            10.453
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "plant_index": 10,
+        "name": "Mount Coffee hydroelectric plant",
+        "assigned_bus": "19",
+        "distance_km": 1.51,
+        "capacity_mw": 88.0,
+        "sub_network": "0"
+      },
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            -10.6503,
+            6.5064
+          ],
+          [
+            -10.6535,
+            6.4932
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "plant_index": 11,
+        "name": "Gouina hydroelectric plant",
+        "assigned_bus": "7",
+        "distance_km": 50.49,
+        "capacity_mw": 140.0,
+        "sub_network": "0"
+      },
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            -11.099,
+            14.013
+          ],
+          [
+            -11.3781,
+            14.3776
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "plant_index": 12,
+        "name": "Manantali hydroelectric plant",
+        "assigned_bus": "232",
+        "distance_km": 0.48,
+        "capacity_mw": 200.0,
+        "sub_network": "0"
+      },
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            -10.4292,
+            13.1955
+          ],
+          [
+            -10.4313,
+            13.1993
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "plant_index": 13,
+        "name": "Jebba hydroelectric plant",
+        "assigned_bus": "48",
+        "distance_km": 3.8,
+        "capacity_mw": 578.0,
+        "sub_network": "0"
+      },
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            4.7896,
+            9.1409
+          ],
+          [
+            4.8158,
+            9.1632
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "plant_index": 14,
+        "name": "Kainji hydroelectric plant",
+        "assigned_bus": "27",
+        "distance_km": 0.24,
+        "capacity_mw": 760.0,
+        "sub_network": "0"
+      },
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            4.6121,
+            9.8637
+          ],
+          [
+            4.6133,
+            9.8619
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "plant_index": 15,
+        "name": "Shiroro hydroelectric plant",
+        "assigned_bus": "57",
+        "distance_km": 0.36,
+        "capacity_mw": 600.0,
+        "sub_network": "0"
+      },
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            6.8344,
+            9.9751
+          ],
+          [
+            6.8315,
+            9.9736
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "plant_index": 16,
+        "name": "Zungeru hydroelectric plant",
+        "assigned_bus": "98",
+        "distance_km": 23.67,
+        "capacity_mw": 700.0,
+        "sub_network": "0"
+      },
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            6.295,
+            9.9006
+          ],
+          [
+            6.1787,
+            10.08
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "plant_index": 17,
+        "name": "Makeni Bioethanol Plant power station",
+        "assigned_bus": "471",
+        "distance_km": 0.26,
+        "capacity_mw": 32.0,
+        "sub_network": "7"
+      },
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            -12.2359,
+            8.7123
+          ],
+          [
+            -12.2339,
+            8.7136
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "plant_index": 18,
+        "name": "Maria Gleta power station I",
+        "assigned_bus": "4",
+        "distance_km": 0.77,
+        "capacity_mw": 127.4,
+        "sub_network": "0"
+      },
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            2.306546,
+            6.431224
+          ],
+          [
+            2.306,
+            6.4243
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "plant_index": 20,
+        "name": "Komsilga power plant",
+        "assigned_bus": "247",
+        "distance_km": 1.43,
+        "capacity_mw": 54.0,
+        "sub_network": "0"
+      },
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            -1.575717,
+            12.251145
+          ],
+          [
+            -1.5742,
+            12.2639
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "plant_index": 21,
+        "name": "Kossodo power plant",
+        "assigned_bus": "243",
+        "distance_km": 9.93,
+        "capacity_mw": 54.9,
+        "sub_network": "0"
+      },
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            -1.486981,
+            12.433618
+          ],
+          [
+            -1.5515,
+            12.3704
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "plant_index": 22,
+        "name": "Agrekko Vridi power station",
+        "assigned_bus": "153",
+        "distance_km": 1.72,
+        "capacity_mw": 100.0,
+        "sub_network": "0"
+      },
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            -4.006844,
+            5.258592
+          ],
+          [
+            -3.9937,
+            5.2668
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "plant_index": 23,
+        "name": "Agrekko Vridi power station",
+        "assigned_bus": "153",
+        "distance_km": 1.72,
+        "capacity_mw": 100.0,
+        "sub_network": "0"
+      },
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            -4.006844,
+            5.258592
+          ],
+          [
+            -3.9937,
+            5.2668
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "plant_index": 24,
+        "name": "Azito power plant",
+        "assigned_bus": "144",
+        "distance_km": 5.8,
+        "capacity_mw": 253.0,
+        "sub_network": "0"
+      },
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            -4.0763,
+            5.30155
+          ],
+          [
+            -4.0483,
+            5.3456
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "plant_index": 25,
+        "name": "Azito power plant",
+        "assigned_bus": "144",
+        "distance_km": 5.8,
+        "capacity_mw": 460.0,
+        "sub_network": "0"
+      },
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            -4.0763,
+            5.30155
+          ],
+          [
+            -4.0483,
+            5.3456
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "plant_index": 26,
+        "name": "Ciprel power station",
+        "assigned_bus": "153",
+        "distance_km": 2.9,
+        "capacity_mw": 111.0,
+        "sub_network": "0"
+      },
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            -4.019808,
+            5.264294
+          ],
+          [
+            -3.9937,
+            5.2668
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "plant_index": 27,
+        "name": "Ciprel power station",
+        "assigned_bus": "153",
+        "distance_km": 2.9,
+        "capacity_mw": 255.0,
+        "sub_network": "0"
+      },
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            -4.019808,
+            5.264294
+          ],
+          [
+            -3.9937,
+            5.2668
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "plant_index": 28,
+        "name": "Aksa Ghana HFO power plant",
+        "assigned_bus": "190",
+        "distance_km": 0.85,
+        "capacity_mw": 370.0,
+        "sub_network": "0"
+      },
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            0.021523,
+            5.692748
+          ],
+          [
+            0.0162,
+            5.6872
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "plant_index": 29,
+        "name": "Amandi power station",
+        "assigned_bus": "205",
+        "distance_km": 0.85,
+        "capacity_mw": 203.0,
+        "sub_network": "0"
+      },
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            -1.667387,
+            4.968201
+          ],
+          [
+            -1.6609,
+            4.9722
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "plant_index": 30,
+        "name": "Bridge power station",
+        "assigned_bus": "189",
+        "distance_km": 1.05,
+        "capacity_mw": 194.0,
+        "sub_network": "0"
+      },
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            0.019369,
+            5.677739
+          ],
+          [
+            0.0152,
+            5.6862
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "plant_index": 31,
+        "name": "Karpowership (Ghana) Osman Khan power station",
+        "assigned_bus": "431",
+        "distance_km": 3.72,
+        "capacity_mw": 450.0,
+        "sub_network": "0"
+      },
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            -1.696663,
+            4.93844
+          ],
+          [
+            -1.7251,
+            4.9563
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "plant_index": 32,
+        "name": "Kpone IPP (KIPP) power station",
+        "assigned_bus": "190",
+        "distance_km": 2.83,
+        "capacity_mw": 350.0,
+        "sub_network": "0"
+      },
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            0.041086,
+            5.681203
+          ],
+          [
+            0.0162,
+            5.6872
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "plant_index": 33,
+        "name": "Kpone Thermal power plant",
+        "assigned_bus": "190",
+        "distance_km": 5.33,
+        "capacity_mw": 110.0,
+        "sub_network": "0"
+      },
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            0.009259,
+            5.734624
+          ],
+          [
+            0.0162,
+            5.6872
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "plant_index": 34,
+        "name": "Kpone Thermal power plant",
+        "assigned_bus": "190",
+        "distance_km": 5.33,
+        "capacity_mw": 110.0,
+        "sub_network": "0"
+      },
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            0.009259,
+            5.734624
+          ],
+          [
+            0.0162,
+            5.6872
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "plant_index": 35,
+        "name": "Sunon Asogli power station",
+        "assigned_bus": "190",
+        "distance_km": 3.5,
+        "capacity_mw": 200.0,
+        "sub_network": "0"
+      },
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            0.047054,
+            5.6803
+          ],
+          [
+            0.0162,
+            5.6872
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "plant_index": 36,
+        "name": "Sunon Asogli power station",
+        "assigned_bus": "190",
+        "distance_km": 3.5,
+        "capacity_mw": 360.0,
+        "sub_network": "0"
+      },
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            0.047054,
+            5.6803
+          ],
+          [
+            0.0162,
+            5.6872
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "plant_index": 37,
+        "name": "Takoradi (TAPCO) 1 Thermal power plant",
+        "assigned_bus": "206",
+        "distance_km": 0.23,
+        "capacity_mw": 330.0,
+        "sub_network": "0"
+      },
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            -1.658276,
+            4.971862
+          ],
+          [
+            -1.6599,
+            4.9732
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "plant_index": 38,
+        "name": "Takoradi (TAPCO) 3 Thermal power plant",
+        "assigned_bus": "206",
+        "distance_km": 0.27,
+        "capacity_mw": 132.0,
+        "sub_network": "0"
+      },
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            -1.657951,
+            4.974647
+          ],
+          [
+            -1.6599,
+            4.9732
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "plant_index": 39,
+        "name": "Takoradi (TICO) Thermal power plant",
+        "assigned_bus": "205",
+        "distance_km": 0.14,
+        "capacity_mw": 320.0,
+        "sub_network": "0"
+      },
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            -1.659773,
+            4.971632
+          ],
+          [
+            -1.6609,
+            4.9722
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "plant_index": 40,
+        "name": "Tema CENIT Thermal power plant (TCTPP)",
+        "assigned_bus": "189",
+        "distance_km": 1.35,
+        "capacity_mw": 110.0,
+        "sub_network": "0"
+      },
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            0.012238,
+            5.674457
+          ],
+          [
+            0.0152,
+            5.6862
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "plant_index": 41,
+        "name": "Tema Thermal Power Complex",
+        "assigned_bus": "189",
+        "distance_km": 1.45,
+        "capacity_mw": 110.0,
+        "sub_network": "0"
+      },
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            0.010585,
+            5.673994
+          ],
+          [
+            0.0152,
+            5.6862
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "plant_index": 42,
+        "name": "Tema Thermal Power Complex",
+        "assigned_bus": "189",
+        "distance_km": 1.45,
+        "capacity_mw": 80.0,
+        "sub_network": "0"
+      },
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            0.010585,
+            5.673994
+          ],
+          [
+            0.0152,
+            5.6862
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "plant_index": 43,
+        "name": "Kip\u00e9 power plant",
+        "assigned_bus": "413",
+        "distance_km": 3.89,
+        "capacity_mw": 54.0,
+        "sub_network": "0"
+      },
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            -13.63675,
+            9.60254
+          ],
+          [
+            -13.6016,
+            9.6072
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "plant_index": 44,
+        "name": "T\u00e8-Power power plant",
+        "assigned_bus": "515",
+        "distance_km": 6.85,
+        "capacity_mw": 50.0,
+        "sub_network": "0"
+      },
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            -13.661755,
+            9.570217
+          ],
+          [
+            -13.6985,
+            9.5204
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "plant_index": 45,
+        "name": "Fekola Mine power station",
+        "assigned_bus": "232",
+        "distance_km": 125.87,
+        "capacity_mw": 64.0,
+        "sub_network": "0"
+      },
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            -11.373382,
+            12.537556
+          ],
+          [
+            -10.4313,
+            13.1993
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "plant_index": 46,
+        "name": "Kayes power station",
+        "assigned_bus": "7",
+        "distance_km": 0.23,
+        "capacity_mw": 90.0,
+        "sub_network": "0"
+      },
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            -11.379417,
+            14.379174
+          ],
+          [
+            -11.3781,
+            14.3776
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "plant_index": 47,
+        "name": "Sirakoro power station",
+        "assigned_bus": "235",
+        "distance_km": 1.14,
+        "capacity_mw": 100.0,
+        "sub_network": "0"
+      },
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            -7.894287,
+            12.583066
+          ],
+          [
+            -7.8942,
+            12.5728
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "plant_index": 48,
+        "name": "Gorou Banda power plant",
+        "assigned_bus": "410",
+        "distance_km": 0.65,
+        "capacity_mw": 100.0,
+        "sub_network": "0"
+      },
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            2.11993,
+            13.43103
+          ],
+          [
+            2.1153,
+            13.4273
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "plant_index": 49,
+        "name": "Niamey Issoufou power station",
+        "assigned_bus": "170",
+        "distance_km": 3.4,
+        "capacity_mw": 89.0,
+        "sub_network": "0"
+      },
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            2.09108,
+            13.524696
+          ],
+          [
+            2.0868,
+            13.555
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "plant_index": 50,
+        "name": "Afam (FIPL) power station",
+        "assigned_bus": "111",
+        "distance_km": 1.5,
+        "capacity_mw": 180.0,
+        "sub_network": "0"
+      },
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            7.226529,
+            4.834987
+          ],
+          [
+            7.2378,
+            4.8424
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "plant_index": 51,
+        "name": "Afam (FIPL) power station",
+        "assigned_bus": "111",
+        "distance_km": 1.5,
+        "capacity_mw": 180.0,
+        "sub_network": "0"
+      },
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            7.226529,
+            4.834987
+          ],
+          [
+            7.2378,
+            4.8424
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "plant_index": 52,
+        "name": "Afam IV power station",
+        "assigned_bus": "112",
+        "distance_km": 1.88,
+        "capacity_mw": 75.0,
+        "sub_network": "0"
+      },
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            7.2535,
+            4.851761
+          ],
+          [
+            7.2388,
+            4.8434
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "plant_index": 53,
+        "name": "Afam IV power station",
+        "assigned_bus": "112",
+        "distance_km": 1.88,
+        "capacity_mw": 75.0,
+        "sub_network": "0"
+      },
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            7.2535,
+            4.851761
+          ],
+          [
+            7.2388,
+            4.8434
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "plant_index": 54,
+        "name": "Afam IV power station",
+        "assigned_bus": "112",
+        "distance_km": 1.88,
+        "capacity_mw": 75.0,
+        "sub_network": "0"
+      },
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            7.2535,
+            4.851761
+          ],
+          [
+            7.2388,
+            4.8434
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "plant_index": 55,
+        "name": "Afam IV power station",
+        "assigned_bus": "112",
+        "distance_km": 1.88,
+        "capacity_mw": 75.0,
+        "sub_network": "0"
+      },
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            7.2535,
+            4.851761
+          ],
+          [
+            7.2388,
+            4.8434
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "plant_index": 56,
+        "name": "Afam IV power station",
+        "assigned_bus": "112",
+        "distance_km": 1.88,
+        "capacity_mw": 75.0,
+        "sub_network": "0"
+      },
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            7.2535,
+            4.851761
+          ],
+          [
+            7.2388,
+            4.8434
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "plant_index": 57,
+        "name": "Afam IV power station",
+        "assigned_bus": "112",
+        "distance_km": 1.88,
+        "capacity_mw": 75.0,
+        "sub_network": "0"
+      },
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            7.2535,
+            4.851761
+          ],
+          [
+            7.2388,
+            4.8434
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "plant_index": 58,
+        "name": "Afam V power station",
+        "assigned_bus": "112",
+        "distance_km": 1.88,
+        "capacity_mw": 138.0,
+        "sub_network": "0"
+      },
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            7.2535,
+            4.851761
+          ],
+          [
+            7.2388,
+            4.8434
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "plant_index": 59,
+        "name": "Afam V power station",
+        "assigned_bus": "112",
+        "distance_km": 1.88,
+        "capacity_mw": 138.0,
+        "sub_network": "0"
+      },
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            7.2535,
+            4.851761
+          ],
+          [
+            7.2388,
+            4.8434
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "plant_index": 60,
+        "name": "Afam VI power station",
+        "assigned_bus": "112",
+        "distance_km": 2.12,
+        "capacity_mw": 650.0,
+        "sub_network": "0"
+      },
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            7.256933,
+            4.849527
+          ],
+          [
+            7.2388,
+            4.8434
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "plant_index": 61,
+        "name": "Alaoji power station",
+        "assigned_bus": "68",
+        "distance_km": 0.64,
+        "capacity_mw": 124.0,
+        "sub_network": "0"
+      },
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            7.32181,
+            5.066768
+          ],
+          [
+            7.3236,
+            5.0613
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "plant_index": 62,
+        "name": "Alaoji power station",
+        "assigned_bus": "68",
+        "distance_km": 0.64,
+        "capacity_mw": 124.0,
+        "sub_network": "0"
+      },
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            7.32181,
+            5.066768
+          ],
+          [
+            7.3236,
+            5.0613
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "plant_index": 63,
+        "name": "Alaoji power station",
+        "assigned_bus": "68",
+        "distance_km": 0.64,
+        "capacity_mw": 124.0,
+        "sub_network": "0"
+      },
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            7.32181,
+            5.066768
+          ],
+          [
+            7.3236,
+            5.0613
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "plant_index": 64,
+        "name": "Alaoji power station",
+        "assigned_bus": "68",
+        "distance_km": 0.64,
+        "capacity_mw": 124.0,
+        "sub_network": "0"
+      },
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            7.32181,
+            5.066768
+          ],
+          [
+            7.3236,
+            5.0613
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "plant_index": 65,
+        "name": "ALSCON Smelter power plant",
+        "assigned_bus": "81",
+        "distance_km": 0.74,
+        "capacity_mw": 90.0,
+        "sub_network": "2"
+      },
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            7.573493,
+            4.568734
+          ],
+          [
+            7.5691,
+            4.5637
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "plant_index": 66,
+        "name": "ALSCON Smelter power plant",
+        "assigned_bus": "81",
+        "distance_km": 0.74,
+        "capacity_mw": 90.0,
+        "sub_network": "2"
+      },
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            7.573493,
+            4.568734
+          ],
+          [
+            7.5691,
+            4.5637
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "plant_index": 67,
+        "name": "Asco power station",
+        "assigned_bus": "29",
+        "distance_km": 11.35,
+        "capacity_mw": 55.0,
+        "sub_network": "0"
+      },
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            6.56099,
+            7.522562
+          ],
+          [
+            6.6566,
+            7.4847
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "plant_index": 68,
+        "name": "Asco power station",
+        "assigned_bus": "29",
+        "distance_km": 11.35,
+        "capacity_mw": 55.0,
+        "sub_network": "0"
+      },
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            6.56099,
+            7.522562
+          ],
+          [
+            6.6566,
+            7.4847
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "plant_index": 69,
+        "name": "Azura-Edo IPP power station",
+        "assigned_bus": "105",
+        "distance_km": 0.89,
+        "capacity_mw": 154.0,
+        "sub_network": "0"
+      },
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            5.68062,
+            6.409881
+          ],
+          [
+            5.6823,
+            6.4177
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "plant_index": 70,
+        "name": "Azura-Edo IPP power station",
+        "assigned_bus": "105",
+        "distance_km": 0.89,
+        "capacity_mw": 154.0,
+        "sub_network": "0"
+      },
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            5.68062,
+            6.409881
+          ],
+          [
+            5.6823,
+            6.4177
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "plant_index": 71,
+        "name": "Azura-Edo IPP power station",
+        "assigned_bus": "105",
+        "distance_km": 0.89,
+        "capacity_mw": 154.0,
+        "sub_network": "0"
+      },
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            5.68062,
+            6.409881
+          ],
+          [
+            5.6823,
+            6.4177
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "plant_index": 72,
+        "name": "Bonny Island LNG power plant",
+        "assigned_bus": "123",
+        "distance_km": 38.34,
+        "capacity_mw": 90.0,
+        "sub_network": "0"
+      },
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            7.16157,
+            4.41836
+          ],
+          [
+            7.1511,
+            4.763
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "plant_index": 73,
+        "name": "Bonny Island LNG power plant",
+        "assigned_bus": "123",
+        "distance_km": 38.34,
+        "capacity_mw": 90.0,
+        "sub_network": "0"
+      },
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            7.16157,
+            4.41836
+          ],
+          [
+            7.1511,
+            4.763
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "plant_index": 74,
+        "name": "Calabar power station",
+        "assigned_bus": "74",
+        "distance_km": 0.33,
+        "capacity_mw": 113.0,
+        "sub_network": "0"
+      },
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            8.272566,
+            5.1897
+          ],
+          [
+            8.2748,
+            5.1916
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "plant_index": 75,
+        "name": "Calabar power station",
+        "assigned_bus": "74",
+        "distance_km": 0.33,
+        "capacity_mw": 113.0,
+        "sub_network": "0"
+      },
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            8.272566,
+            5.1897
+          ],
+          [
+            8.2748,
+            5.1916
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "plant_index": 76,
+        "name": "Calabar power station",
+        "assigned_bus": "74",
+        "distance_km": 0.33,
+        "capacity_mw": 113.0,
+        "sub_network": "0"
+      },
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            8.272566,
+            5.1897
+          ],
+          [
+            8.2748,
+            5.1916
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "plant_index": 77,
+        "name": "Calabar power station",
+        "assigned_bus": "74",
+        "distance_km": 0.33,
+        "capacity_mw": 113.0,
+        "sub_network": "0"
+      },
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            8.272566,
+            5.1897
+          ],
+          [
+            8.2748,
+            5.1916
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "plant_index": 78,
+        "name": "Calabar power station",
+        "assigned_bus": "74",
+        "distance_km": 0.33,
+        "capacity_mw": 113.0,
+        "sub_network": "0"
+      },
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            8.272566,
+            5.1897
+          ],
+          [
+            8.2748,
+            5.1916
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "plant_index": 79,
+        "name": "Egbin power station",
+        "assigned_bus": "115",
+        "distance_km": 0.28,
+        "capacity_mw": 220.0,
+        "sub_network": "0"
+      },
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            3.615082,
+            6.563713
+          ],
+          [
+            3.6141,
+            6.566
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "plant_index": 80,
+        "name": "Egbin power station",
+        "assigned_bus": "115",
+        "distance_km": 0.28,
+        "capacity_mw": 220.0,
+        "sub_network": "0"
+      },
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            3.615082,
+            6.563713
+          ],
+          [
+            3.6141,
+            6.566
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "plant_index": 81,
+        "name": "Egbin power station",
+        "assigned_bus": "115",
+        "distance_km": 0.28,
+        "capacity_mw": 220.0,
+        "sub_network": "0"
+      },
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            3.615082,
+            6.563713
+          ],
+          [
+            3.6141,
+            6.566
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "plant_index": 82,
+        "name": "Egbin power station",
+        "assigned_bus": "115",
+        "distance_km": 0.28,
+        "capacity_mw": 220.0,
+        "sub_network": "0"
+      },
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            3.615082,
+            6.563713
+          ],
+          [
+            3.6141,
+            6.566
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "plant_index": 83,
+        "name": "Egbin power station",
+        "assigned_bus": "115",
+        "distance_km": 0.28,
+        "capacity_mw": 220.0,
+        "sub_network": "0"
+      },
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            3.615082,
+            6.563713
+          ],
+          [
+            3.6141,
+            6.566
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "plant_index": 84,
+        "name": "Egbin power station",
+        "assigned_bus": "115",
+        "distance_km": 0.28,
+        "capacity_mw": 220.0,
+        "sub_network": "0"
+      },
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            3.615082,
+            6.563713
+          ],
+          [
+            3.6141,
+            6.566
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "plant_index": 85,
+        "name": "Gbarain Gas Plant power station",
+        "assigned_bus": "304",
+        "distance_km": 41.09,
+        "capacity_mw": 126.0,
+        "sub_network": "0"
+      },
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            6.301568,
+            5.031067
+          ],
+          [
+            6.671,
+            5.0644
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "plant_index": 86,
+        "name": "Gbarain Gas Plant power station",
+        "assigned_bus": "304",
+        "distance_km": 41.09,
+        "capacity_mw": 126.0,
+        "sub_network": "0"
+      },
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            6.301568,
+            5.031067
+          ],
+          [
+            6.671,
+            5.0644
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "plant_index": 87,
+        "name": "Geregu I power station",
+        "assigned_bus": "29",
+        "distance_km": 1.69,
+        "capacity_mw": 145.0,
+        "sub_network": "0"
+      },
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            6.659126,
+            7.469675
+          ],
+          [
+            6.6566,
+            7.4847
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "plant_index": 88,
+        "name": "Geregu I power station",
+        "assigned_bus": "29",
+        "distance_km": 1.69,
+        "capacity_mw": 145.0,
+        "sub_network": "0"
+      },
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            6.659126,
+            7.469675
+          ],
+          [
+            6.6566,
+            7.4847
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "plant_index": 89,
+        "name": "Geregu I power station",
+        "assigned_bus": "29",
+        "distance_km": 1.69,
+        "capacity_mw": 145.0,
+        "sub_network": "0"
+      },
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            6.659126,
+            7.469675
+          ],
+          [
+            6.6566,
+            7.4847
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "plant_index": 90,
+        "name": "Geregu II power station",
+        "assigned_bus": "29",
+        "distance_km": 1.51,
+        "capacity_mw": 169.0,
+        "sub_network": "0"
+      },
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            6.66025,
+            7.471578
+          ],
+          [
+            6.6566,
+            7.4847
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "plant_index": 91,
+        "name": "Geregu II power station",
+        "assigned_bus": "29",
+        "distance_km": 1.51,
+        "capacity_mw": 169.0,
+        "sub_network": "0"
+      },
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            6.66025,
+            7.471578
+          ],
+          [
+            6.6566,
+            7.4847
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "plant_index": 92,
+        "name": "Geregu II power station",
+        "assigned_bus": "29",
+        "distance_km": 1.51,
+        "capacity_mw": 169.0,
+        "sub_network": "0"
+      },
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            6.66025,
+            7.471578
+          ],
+          [
+            6.6566,
+            7.4847
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "plant_index": 93,
+        "name": "Ibom power station",
+        "assigned_bus": "81",
+        "distance_km": 0.21,
+        "capacity_mw": 63.0,
+        "sub_network": "2"
+      },
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            7.567409,
+            4.564635
+          ],
+          [
+            7.5691,
+            4.5637
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "plant_index": 94,
+        "name": "Ibom power station",
+        "assigned_bus": "81",
+        "distance_km": 0.21,
+        "capacity_mw": 63.0,
+        "sub_network": "2"
+      },
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            7.567409,
+            4.564635
+          ],
+          [
+            7.5691,
+            4.5637
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "plant_index": 95,
+        "name": "Ibom power station",
+        "assigned_bus": "81",
+        "distance_km": 0.21,
+        "capacity_mw": 63.0,
+        "sub_network": "2"
+      },
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            7.567409,
+            4.564635
+          ],
+          [
+            7.5691,
+            4.5637
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "plant_index": 96,
+        "name": "Ihovbor power station",
+        "assigned_bus": "105",
+        "distance_km": 1.22,
+        "capacity_mw": 113.0,
+        "sub_network": "0"
+      },
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            5.682859,
+            6.406782
+          ],
+          [
+            5.6823,
+            6.4177
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "plant_index": 97,
+        "name": "Ihovbor power station",
+        "assigned_bus": "105",
+        "distance_km": 1.22,
+        "capacity_mw": 113.0,
+        "sub_network": "0"
+      },
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            5.682859,
+            6.406782
+          ],
+          [
+            5.6823,
+            6.4177
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "plant_index": 98,
+        "name": "Ihovbor power station",
+        "assigned_bus": "105",
+        "distance_km": 1.22,
+        "capacity_mw": 113.0,
+        "sub_network": "0"
+      },
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            5.682859,
+            6.406782
+          ],
+          [
+            5.6823,
+            6.4177
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "plant_index": 99,
+        "name": "Ihovbor power station",
+        "assigned_bus": "105",
+        "distance_km": 1.22,
+        "capacity_mw": 113.0,
+        "sub_network": "0"
+      },
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            5.682859,
+            6.406782
+          ],
+          [
+            5.6823,
+            6.4177
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "plant_index": 100,
+        "name": "Lekki Refinery power station",
+        "assigned_bus": "59",
+        "distance_km": 1.47,
+        "capacity_mw": 570.0,
+        "sub_network": "0"
+      },
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            3.5852,
+            6.4698
+          ],
+          [
+            3.5722,
+            6.4726
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "plant_index": 101,
+        "name": "Maiduguri power plant",
+        "assigned_bus": "479",
+        "distance_km": 2.8,
+        "capacity_mw": 50.0,
+        "sub_network": "0"
+      },
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            13.15,
+            11.833
+          ],
+          [
+            13.1397,
+            11.8561
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "plant_index": 102,
+        "name": "Oando Kwale power station",
+        "assigned_bus": "107",
+        "distance_km": 0.29,
+        "capacity_mw": 480.0,
+        "sub_network": "0"
+      },
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            6.575917,
+            5.709692
+          ],
+          [
+            6.5746,
+            5.7119
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "plant_index": 103,
+        "name": "Olorunsogo II power station",
+        "assigned_bus": "82",
+        "distance_km": 0.45,
+        "capacity_mw": 377.0,
+        "sub_network": "0"
+      },
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            3.316268,
+            6.885316
+          ],
+          [
+            3.3129,
+            6.8831
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "plant_index": 104,
+        "name": "Olorunsogo II power station",
+        "assigned_bus": "82",
+        "distance_km": 0.45,
+        "capacity_mw": 377.0,
+        "sub_network": "0"
+      },
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            3.316268,
+            6.885316
+          ],
+          [
+            3.3129,
+            6.8831
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "plant_index": 105,
+        "name": "Omoku-II power station",
+        "assigned_bus": "490",
+        "distance_km": 0.49,
+        "capacity_mw": 113.0,
+        "sub_network": "0"
+      },
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            6.664967,
+            5.385019
+          ],
+          [
+            6.6641,
+            5.3893
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "plant_index": 106,
+        "name": "Omoku-II power station",
+        "assigned_bus": "490",
+        "distance_km": 0.49,
+        "capacity_mw": 113.0,
+        "sub_network": "0"
+      },
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            6.664967,
+            5.385019
+          ],
+          [
+            6.6641,
+            5.3893
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "plant_index": 107,
+        "name": "Omotosho II power station",
+        "assigned_bus": "95",
+        "distance_km": 0.52,
+        "capacity_mw": 128.0,
+        "sub_network": "0"
+      },
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            4.710922,
+            6.732447
+          ],
+          [
+            4.7083,
+            6.7363
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "plant_index": 108,
+        "name": "Omotosho II power station",
+        "assigned_bus": "95",
+        "distance_km": 0.52,
+        "capacity_mw": 128.0,
+        "sub_network": "0"
+      },
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            4.710922,
+            6.732447
+          ],
+          [
+            4.7083,
+            6.7363
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "plant_index": 109,
+        "name": "Omotosho II power station",
+        "assigned_bus": "95",
+        "distance_km": 0.52,
+        "capacity_mw": 128.0,
+        "sub_network": "0"
+      },
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            4.710922,
+            6.732447
+          ],
+          [
+            4.7083,
+            6.7363
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "plant_index": 110,
+        "name": "Omotosho II power station",
+        "assigned_bus": "95",
+        "distance_km": 0.52,
+        "capacity_mw": 128.0,
+        "sub_network": "0"
+      },
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            4.710922,
+            6.732447
+          ],
+          [
+            4.7083,
+            6.7363
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "plant_index": 111,
+        "name": "Sapele II power station",
+        "assigned_bus": "53",
+        "distance_km": 0.27,
+        "capacity_mw": 113.0,
+        "sub_network": "0"
+      },
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            5.644983,
+            5.926139
+          ],
+          [
+            5.643,
+            5.9248
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "plant_index": 112,
+        "name": "Sapele II power station",
+        "assigned_bus": "53",
+        "distance_km": 0.27,
+        "capacity_mw": 113.0,
+        "sub_network": "0"
+      },
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            5.644983,
+            5.926139
+          ],
+          [
+            5.643,
+            5.9248
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "plant_index": 113,
+        "name": "Sapele II power station",
+        "assigned_bus": "53",
+        "distance_km": 0.27,
+        "capacity_mw": 113.0,
+        "sub_network": "0"
+      },
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            5.644983,
+            5.926139
+          ],
+          [
+            5.643,
+            5.9248
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "plant_index": 114,
+        "name": "Sapele II power station",
+        "assigned_bus": "53",
+        "distance_km": 0.27,
+        "capacity_mw": 113.0,
+        "sub_network": "0"
+      },
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            5.644983,
+            5.926139
+          ],
+          [
+            5.643,
+            5.9248
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "plant_index": 115,
+        "name": "Sapele power station",
+        "assigned_bus": "53",
+        "distance_km": 0.27,
+        "capacity_mw": 120.0,
+        "sub_network": "0"
+      },
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            5.644983,
+            5.926139
+          ],
+          [
+            5.643,
+            5.9248
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "plant_index": 116,
+        "name": "Sapele power station",
+        "assigned_bus": "53",
+        "distance_km": 0.27,
+        "capacity_mw": 120.0,
+        "sub_network": "0"
+      },
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            5.644983,
+            5.926139
+          ],
+          [
+            5.643,
+            5.9248
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "plant_index": 117,
+        "name": "Sapele power station",
+        "assigned_bus": "53",
+        "distance_km": 0.27,
+        "capacity_mw": 120.0,
+        "sub_network": "0"
+      },
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            5.644983,
+            5.926139
+          ],
+          [
+            5.643,
+            5.9248
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "plant_index": 118,
+        "name": "Sapele power station",
+        "assigned_bus": "53",
+        "distance_km": 0.27,
+        "capacity_mw": 120.0,
+        "sub_network": "0"
+      },
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            5.644983,
+            5.926139
+          ],
+          [
+            5.643,
+            5.9248
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "plant_index": 119,
+        "name": "Ughelli power station",
+        "assigned_bus": "273",
+        "distance_km": 1.11,
+        "capacity_mw": 100.0,
+        "sub_network": "0"
+      },
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            5.915909,
+            5.541314
+          ],
+          [
+            5.9091,
+            5.5486
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "plant_index": 120,
+        "name": "Ughelli power station",
+        "assigned_bus": "273",
+        "distance_km": 1.11,
+        "capacity_mw": 100.0,
+        "sub_network": "0"
+      },
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            5.915909,
+            5.541314
+          ],
+          [
+            5.9091,
+            5.5486
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "plant_index": 121,
+        "name": "Ughelli power station",
+        "assigned_bus": "273",
+        "distance_km": 1.11,
+        "capacity_mw": 100.0,
+        "sub_network": "0"
+      },
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            5.915909,
+            5.541314
+          ],
+          [
+            5.9091,
+            5.5486
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "plant_index": 122,
+        "name": "Ughelli power station",
+        "assigned_bus": "273",
+        "distance_km": 1.11,
+        "capacity_mw": 100.0,
+        "sub_network": "0"
+      },
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            5.915909,
+            5.541314
+          ],
+          [
+            5.9091,
+            5.5486
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "plant_index": 123,
+        "name": "Ughelli power station",
+        "assigned_bus": "273",
+        "distance_km": 1.11,
+        "capacity_mw": 100.0,
+        "sub_network": "0"
+      },
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            5.915909,
+            5.541314
+          ],
+          [
+            5.9091,
+            5.5486
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "plant_index": 124,
+        "name": "Ughelli power station",
+        "assigned_bus": "273",
+        "distance_km": 1.11,
+        "capacity_mw": 100.0,
+        "sub_network": "0"
+      },
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            5.915909,
+            5.541314
+          ],
+          [
+            5.9091,
+            5.5486
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "plant_index": 125,
+        "name": "Bel-Air C6 power station",
+        "assigned_bus": "136",
+        "distance_km": 3.45,
+        "capacity_mw": 90.0,
+        "sub_network": "0"
+      },
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            -17.434005,
+            14.690486
+          ],
+          [
+            -17.4374,
+            14.7213
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "plant_index": 126,
+        "name": "Cap des Biches (engine) power station",
+        "assigned_bus": "131",
+        "distance_km": 2.81,
+        "capacity_mw": 86.0,
+        "sub_network": "0"
+      },
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            -17.297044,
+            14.718988
+          ],
+          [
+            -17.272,
+            14.7261
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "plant_index": 127,
+        "name": "Karpowership (Senegal) Aysegul Sultan power station",
+        "assigned_bus": "136",
+        "distance_km": 3.6,
+        "capacity_mw": 235.0,
+        "sub_network": "0"
+      },
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            -17.432331,
+            14.689333
+          ],
+          [
+            -17.4374,
+            14.7213
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "plant_index": 128,
+        "name": "Kounoune power station",
+        "assigned_bus": "132",
+        "distance_km": 1.92,
+        "capacity_mw": 67.5,
+        "sub_network": "0"
+      },
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            -17.26635,
+            14.743768
+          ],
+          [
+            -17.271,
+            14.7271
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "plant_index": 129,
+        "name": "Malicounda power station",
+        "assigned_bus": "134",
+        "distance_km": 0.22,
+        "capacity_mw": 120.0,
+        "sub_network": "0"
+      },
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            -16.950748,
+            14.472403
+          ],
+          [
+            -16.9502,
+            14.4705
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "plant_index": 130,
+        "name": "Tob\u00e8ne power station",
+        "assigned_bus": "346",
+        "distance_km": 0.33,
+        "capacity_mw": 115.0,
+        "sub_network": "0"
+      },
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            -16.861741,
+            15.007438
+          ],
+          [
+            -16.8642,
+            15.0056
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "plant_index": 131,
+        "name": "Do\u011fan Bey PowerShip power station",
+        "assigned_bus": "254",
+        "distance_km": 4.92,
+        "capacity_mw": 162.0,
+        "sub_network": "7"
+      },
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            -13.204526,
+            8.491229
+          ],
+          [
+            -13.2492,
+            8.4899
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "plant_index": 132,
+        "name": "K\u00e9k\u00e9li Efficient power plant",
+        "assigned_bus": "218",
+        "distance_km": 0.7,
+        "capacity_mw": 65.0,
+        "sub_network": "0"
+      },
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            1.306281,
+            6.155768
+          ],
+          [
+            1.3026,
+            6.1609
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "plant_index": 133,
+        "name": "Lom\u00e9 Contour power station",
+        "assigned_bus": "218",
+        "distance_km": 0.45,
+        "capacity_mw": 100.0,
+        "sub_network": "0"
+      },
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            1.302176,
+            6.15684
+          ],
+          [
+            1.3026,
+            6.1609
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "plant_index": 134,
+        "name": "Badaguichiri Cement Plant power station",
+        "assigned_bus": "165",
+        "distance_km": 61.52,
+        "capacity_mw": 30.0,
+        "sub_network": "5"
+      },
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            5.408871,
+            14.505942
+          ],
+          [
+            5.5208,
+            13.9634
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "plant_index": 135,
+        "name": "Gboko Cement power station",
+        "assigned_bus": "84",
+        "distance_km": 50.59,
+        "capacity_mw": 38.5,
+        "sub_network": "0"
+      },
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            8.974,
+            7.411
+          ],
+          [
+            8.5706,
+            7.6279
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "plant_index": 136,
+        "name": "Ibese Cement power station",
+        "assigned_bus": "329",
+        "distance_km": 24.67,
+        "capacity_mw": 37.0,
+        "sub_network": "0"
+      },
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            3.048,
+            7.004
+          ],
+          [
+            3.2638,
+            7.0618
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "plant_index": 137,
+        "name": "Ibese Cement power station",
+        "assigned_bus": "329",
+        "distance_km": 24.67,
+        "capacity_mw": 37.0,
+        "sub_network": "0"
+      },
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            3.048,
+            7.004
+          ],
+          [
+            3.2638,
+            7.0618
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "plant_index": 138,
+        "name": "Ibese Cement power station",
+        "assigned_bus": "329",
+        "distance_km": 24.67,
+        "capacity_mw": 37.0,
+        "sub_network": "0"
+      },
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            3.048,
+            7.004
+          ],
+          [
+            3.2638,
+            7.0618
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "plant_index": 139,
+        "name": "Obajana Cement power station",
+        "assigned_bus": "282",
+        "distance_km": 8.01,
+        "capacity_mw": 45.0,
+        "sub_network": "0"
+      },
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            6.423,
+            7.926
+          ],
+          [
+            6.4809,
+            7.8824
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "plant_index": 140,
+        "name": "Obajana Cement power station",
+        "assigned_bus": "282",
+        "distance_km": 8.01,
+        "capacity_mw": 45.0,
+        "sub_network": "0"
+      },
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            6.423,
+            7.926
+          ],
+          [
+            6.4809,
+            7.8824
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "plant_index": 141,
+        "name": "Obajana Cement power station",
+        "assigned_bus": "282",
+        "distance_km": 8.01,
+        "capacity_mw": 45.0,
+        "sub_network": "0"
+      },
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            6.423,
+            7.926
+          ],
+          [
+            6.4809,
+            7.8824
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "plant_index": 142,
+        "name": "Gallen Cement power station",
+        "assigned_bus": "494",
+        "distance_km": 4.58,
+        "capacity_mw": 30.0,
+        "sub_network": "0"
+      },
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            -17.039687,
+            14.796229
+          ],
+          [
+            -17.0645,
+            14.7627
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "plant_index": 143,
+        "name": "Sendou power station",
+        "assigned_bus": "132",
+        "distance_km": 7.59,
+        "capacity_mw": 125.0,
+        "sub_network": "0"
+      },
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            -17.213926,
+            14.686988
+          ],
+          [
+            -17.271,
+            14.7271
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "plant_index": 144,
+        "name": "L\u00e9ona wind farm",
+        "assigned_bus": "135",
+        "distance_km": 12.16,
+        "capacity_mw": 50.0,
+        "sub_network": "0"
+      },
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            -16.3399,
+            15.8371
+          ],
+          [
+            -16.2283,
+            15.8581
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "plant_index": 145,
+        "name": "Taiba N\u2019Diaye wind farm",
+        "assigned_bus": "346",
+        "distance_km": 0.72,
+        "capacity_mw": 55.0,
+        "sub_network": "0"
+      },
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            -16.8594,
+            15.0101
+          ],
+          [
+            -16.8642,
+            15.0056
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "plant_index": 146,
+        "name": "Taiba N\u2019Diaye wind farm",
+        "assigned_bus": "346",
+        "distance_km": 0.72,
+        "capacity_mw": 55.0,
+        "sub_network": "0"
+      },
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            -16.8594,
+            15.0101
+          ],
+          [
+            -16.8642,
+            15.0056
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "plant_index": 147,
+        "name": "Taiba N\u2019Diaye wind farm",
+        "assigned_bus": "346",
+        "distance_km": 0.72,
+        "capacity_mw": 48.0,
+        "sub_network": "0"
+      },
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            -16.8594,
+            15.0101
+          ],
+          [
+            -16.8642,
+            15.0056
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "plant_index": 148,
+        "name": "Katsina wind farm",
+        "assigned_bus": "86",
+        "distance_km": 15.02,
+        "capacity_mw": 10.0,
+        "sub_network": "0"
+      },
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            7.6639,
+            12.8361
+          ],
+          [
+            7.6189,
+            12.9639
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "plant_index": 149,
+        "name": "Illoulofin Solar",
+        "assigned_bus": "229",
+        "distance_km": 4.92,
+        "capacity_mw": 25.0,
+        "sub_network": "0"
+      },
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            2.6409,
+            7.1003
+          ],
+          [
+            2.6506,
+            7.1435
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "plant_index": 150,
+        "name": "Kodeni solar farm",
+        "assigned_bus": "244",
+        "distance_km": 48.76,
+        "capacity_mw": 38.0,
+        "sub_network": "0"
+      },
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            -4.194,
+            10.701
+          ],
+          [
+            -4.3275,
+            11.1195
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "plant_index": 151,
+        "name": "Nagr\u00e9ongo solar farm",
+        "assigned_bus": "11",
+        "distance_km": 31.09,
+        "capacity_mw": 30.0,
+        "sub_network": "0"
+      },
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            -1.2448,
+            12.4853
+          ],
+          [
+            -1.49,
+            12.341
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "plant_index": 152,
+        "name": "P\u00e2 Solar Mouhon solar farm",
+        "assigned_bus": "250",
+        "distance_km": 25.55,
+        "capacity_mw": 30.0,
+        "sub_network": "0"
+      },
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            -3.0541,
+            11.6581
+          ],
+          [
+            -3.255,
+            11.5395
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "plant_index": 153,
+        "name": "Zagtouli solar farm",
+        "assigned_bus": "9",
+        "distance_km": 0.45,
+        "capacity_mw": 37.0,
+        "sub_network": "0"
+      },
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            -1.6367,
+            12.3079
+          ],
+          [
+            -1.6401,
+            12.3102
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "plant_index": 154,
+        "name": "Zano solar farm",
+        "assigned_bus": "245",
+        "distance_km": 0.29,
+        "capacity_mw": 24.0,
+        "sub_network": "0"
+      },
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            -0.3702,
+            11.7022
+          ],
+          [
+            -0.3727,
+            11.7012
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "plant_index": 155,
+        "name": "Zina solar farm",
+        "assigned_bus": "469",
+        "distance_km": 24.66,
+        "capacity_mw": 26.6,
+        "sub_network": "0"
+      },
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            -3.6333,
+            12.0644
+          ],
+          [
+            -3.4236,
+            11.9801
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "plant_index": 156,
+        "name": "Boundiali solar farm",
+        "assigned_bus": "149",
+        "distance_km": 5.15,
+        "capacity_mw": 38.0,
+        "sub_network": "0"
+      },
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            -6.4787,
+            9.5182
+          ],
+          [
+            -6.4989,
+            9.56
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "plant_index": 157,
+        "name": "Blue Power Energy solar farm",
+        "assigned_bus": "196",
+        "distance_km": 2.57,
+        "capacity_mw": 100.0,
+        "sub_network": "0"
+      },
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            -0.8487,
+            10.7854
+          ],
+          [
+            -0.8703,
+            10.7945
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "plant_index": 158,
+        "name": "Bui Floating solar farm",
+        "assigned_bus": "421",
+        "distance_km": 0.51,
+        "capacity_mw": 50.0,
+        "sub_network": "0"
+      },
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            -2.2363,
+            8.2794
+          ],
+          [
+            -2.2325,
+            8.2768
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "plant_index": 159,
+        "name": "Bui solar farm",
+        "assigned_bus": "421",
+        "distance_km": 0.51,
+        "capacity_mw": 50.0,
+        "sub_network": "0"
+      },
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            -2.2368,
+            8.2784
+          ],
+          [
+            -2.2325,
+            8.2768
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "plant_index": 160,
+        "name": "Bxc Solar Power Station",
+        "assigned_bus": "204",
+        "distance_km": 3.64,
+        "capacity_mw": 20.0,
+        "sub_network": "0"
+      },
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            -0.6933,
+            5.3728
+          ],
+          [
+            -0.6612,
+            5.3799
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "plant_index": 161,
+        "name": "Dagbon solar farm",
+        "assigned_bus": "424",
+        "distance_km": 8.38,
+        "capacity_mw": 50.0,
+        "sub_network": "0"
+      },
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            -0.9743,
+            9.3982
+          ],
+          [
+            -0.9447,
+            9.3287
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "plant_index": 162,
+        "name": "Gomoa Onyadze solar farm",
+        "assigned_bus": "447",
+        "distance_km": 5.14,
+        "capacity_mw": 20.0,
+        "sub_network": "0"
+      },
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            -0.7024,
+            5.3413
+          ],
+          [
+            -0.7485,
+            5.3357
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "plant_index": 163,
+        "name": "Akuo Kita solar farm",
+        "assigned_bus": "233",
+        "distance_km": 0.66,
+        "capacity_mw": 50.0,
+        "sub_network": "0"
+      },
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            -9.5178,
+            13.0287
+          ],
+          [
+            -9.5136,
+            13.0244
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "plant_index": 164,
+        "name": "Fekola Gold Mine solar farm",
+        "assigned_bus": "232",
+        "distance_km": 105.22,
+        "capacity_mw": 30.0,
+        "sub_network": "0"
+      },
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            -11.395,
+            13.078
+          ],
+          [
+            -10.4313,
+            13.1993
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "plant_index": 165,
+        "name": "Loulo-Gounkoto complex solar farm",
+        "assigned_bus": "232",
+        "distance_km": 93.01,
+        "capacity_mw": 20.0,
+        "sub_network": "0"
+      },
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            -11.1987,
+            12.8244
+          ],
+          [
+            -10.4313,
+            13.1993
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "plant_index": 166,
+        "name": "Loulo-Gounkoto complex solar farm",
+        "assigned_bus": "232",
+        "distance_km": 93.01,
+        "capacity_mw": 40.0,
+        "sub_network": "0"
+      },
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            -11.1987,
+            12.8244
+          ],
+          [
+            -10.4313,
+            13.1993
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "plant_index": 167,
+        "name": "Gorou Banda solar farm",
+        "assigned_bus": "410",
+        "distance_km": 1.92,
+        "capacity_mw": 30.0,
+        "sub_network": "0"
+      },
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            2.133,
+            13.428
+          ],
+          [
+            2.1153,
+            13.4273
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "plant_index": 168,
+        "name": "Snake Island Integrated Free Zone solar farm",
+        "assigned_bus": "339",
+        "distance_km": 6.04,
+        "capacity_mw": 20.0,
+        "sub_network": "10"
+      },
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            3.3344,
+            6.4246
+          ],
+          [
+            3.29,
+            6.4563
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "plant_index": 169,
+        "name": "Bokhol solar farm",
+        "assigned_bus": "343",
+        "distance_km": 0.73,
+        "capacity_mw": 20.0,
+        "sub_network": "0"
+      },
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            -15.4692,
+            16.5172
+          ],
+          [
+            -15.4664,
+            16.5112
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "plant_index": 170,
+        "name": "Diass solar farm",
+        "assigned_bus": "138",
+        "distance_km": 0.75,
+        "capacity_mw": 23.0,
+        "sub_network": "0"
+      },
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            -17.103,
+            14.652
+          ],
+          [
+            -17.1015,
+            14.6586
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "plant_index": 171,
+        "name": "Kahone Solaire Sa solar farm",
+        "assigned_bus": "350",
+        "distance_km": 0.73,
+        "capacity_mw": 35.0,
+        "sub_network": "0"
+      },
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            -16.025,
+            14.169
+          ],
+          [
+            -16.0316,
+            14.1676
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "plant_index": 172,
+        "name": "Kahone solar farm",
+        "assigned_bus": "350",
+        "distance_km": 1.26,
+        "capacity_mw": 25.0,
+        "sub_network": "0"
+      },
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            -16.027,
+            14.178
+          ],
+          [
+            -16.0316,
+            14.1676
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "plant_index": 173,
+        "name": "Ka\u00e9l solar farm",
+        "assigned_bus": "344",
+        "distance_km": 9.64,
+        "capacity_mw": 35.0,
+        "sub_network": "0"
+      },
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            -15.905,
+            14.7118
+          ],
+          [
+            -15.9362,
+            14.7931
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "plant_index": 174,
+        "name": "Malicounda solar farm",
+        "assigned_bus": "134",
+        "distance_km": 1.63,
+        "capacity_mw": 22.0,
+        "sub_network": "0"
+      },
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            -16.9354,
+            14.4736
+          ],
+          [
+            -16.9502,
+            14.4705
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "plant_index": 175,
+        "name": "Sakal solar farm",
+        "assigned_bus": "135",
+        "distance_km": 30.71,
+        "capacity_mw": 20.0,
+        "sub_network": "0"
+      },
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            -16.131,
+            15.5983
+          ],
+          [
+            -16.2283,
+            15.8581
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "plant_index": 176,
+        "name": "Santhiou M\u00e9kh\u00e9 solar farm",
+        "assigned_bus": "137",
+        "distance_km": 6.22,
+        "capacity_mw": 30.0,
+        "sub_network": "0"
+      },
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            -16.6761,
+            15.1326
+          ],
+          [
+            -16.6199,
+            15.1462
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "plant_index": 177,
+        "name": "Ten Merina solar farm",
+        "assigned_bus": "137",
+        "distance_km": 6.28,
+        "capacity_mw": 30.0,
+        "sub_network": "0"
+      },
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            -16.676,
+            15.1301
+          ],
+          [
+            -16.6199,
+            15.1462
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "plant_index": 178,
+        "name": "Sheikh Mohamed Bin Zayed solar farm",
+        "assigned_bus": "223",
+        "distance_km": 81.9,
+        "capacity_mw": 30.0,
+        "sub_network": "6"
+      },
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            1.0103,
+            8.3078
+          ],
+          [
+            1.1384,
+            9.0334
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "plant_index": 179,
+        "name": "Sheikh Mohamed Bin Zayed solar farm",
+        "assigned_bus": "223",
+        "distance_km": 81.9,
+        "capacity_mw": 20.0,
+        "sub_network": "6"
+      },
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            1.0103,
+            8.3078
+          ],
+          [
+            1.1384,
+            9.0334
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "plant_index": 181,
+        "name": "Zagtouli solar farm",
+        "assigned_bus": "9",
+        "distance_km": 0.45,
+        "capacity_mw": 13.0,
+        "sub_network": "0"
+      },
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            -1.6367,
+            12.3079
+          ],
+          [
+            -1.6401,
+            12.3102
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "plant_index": 182,
+        "name": "Savanes solar project",
+        "assigned_bus": "149",
+        "distance_km": 0.81,
+        "capacity_mw": 19.7,
+        "sub_network": "0"
+      },
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            -6.5061,
+            9.5583
+          ],
+          [
+            -6.4989,
+            9.56
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "plant_index": 183,
+        "name": "Banda District solar project",
+        "assigned_bus": "421",
+        "distance_km": 2.61,
+        "capacity_mw": 1.7,
+        "sub_network": "0"
+      },
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            -2.2532,
+            8.2653
+          ],
+          [
+            -2.2325,
+            8.2768
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "plant_index": 184,
+        "name": "Bui Hydro Dam solar farm",
+        "assigned_bus": "203",
+        "distance_km": 3.07,
+        "capacity_mw": 5.0,
+        "sub_network": "0"
+      },
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            -0.176,
+            5.6221
+          ],
+          [
+            -0.2012,
+            5.6106
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "plant_index": 185,
+        "name": "Ejisu Municipal District solar project",
+        "assigned_bus": "214",
+        "distance_km": 10.87,
+        "capacity_mw": 1.7,
+        "sub_network": "0"
+      },
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            -1.4599,
+            6.6146
+          ],
+          [
+            -1.5099,
+            6.6988
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "plant_index": 186,
+        "name": "Kaleo solar project",
+        "assigned_bus": "524",
+        "distance_km": 0.29,
+        "capacity_mw": 13.0,
+        "sub_network": "0"
+      },
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            -2.5335,
+            10.1729
+          ],
+          [
+            -2.5341,
+            10.1704
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "plant_index": 187,
+        "name": "Kaleo solar project",
+        "assigned_bus": "524",
+        "distance_km": 0.29,
+        "capacity_mw": 15.0,
+        "sub_network": "0"
+      },
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            -2.5335,
+            10.1729
+          ],
+          [
+            -2.5341,
+            10.1704
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "plant_index": 188,
+        "name": "Kassena-Nankana Municipal District solar project",
+        "assigned_bus": "253",
+        "distance_km": 4.97,
+        "capacity_mw": 2.8,
+        "sub_network": "0"
+      },
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            -1.0554,
+            10.9234
+          ],
+          [
+            -1.06,
+            10.8789
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "plant_index": 189,
+        "name": "Lawra solar project",
+        "assigned_bus": "458",
+        "distance_km": 30.9,
+        "capacity_mw": 6.5,
+        "sub_network": "0"
+      },
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            -2.8841,
+            10.6461
+          ],
+          [
+            -2.7196,
+            10.4201
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "plant_index": 190,
+        "name": "Nadowli-Kaleo District solar project",
+        "assigned_bus": "524",
+        "distance_km": 1.07,
+        "capacity_mw": 5.8,
+        "sub_network": "0"
+      },
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            -2.5342,
+            10.18
+          ],
+          [
+            -2.5341,
+            10.1704
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "plant_index": 191,
+        "name": "Tema Freezone rooftop solar",
+        "assigned_bus": "190",
+        "distance_km": 1.45,
+        "capacity_mw": 16.8,
+        "sub_network": "0"
+      },
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            0.0133,
+            5.6999
+          ],
+          [
+            0.0162,
+            5.6872
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "plant_index": 192,
+        "name": "Helios Solar solar farm",
+        "assigned_bus": "129",
+        "distance_km": 13.49,
+        "capacity_mw": 10.0,
+        "sub_network": "0"
+      },
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            -15.6656,
+            11.8331
+          ],
+          [
+            -15.5926,
+            11.9312
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "plant_index": 194,
+        "name": "K\u00e9ni\u00e9ba solar project",
+        "assigned_bus": "232",
+        "distance_km": 93.93,
+        "capacity_mw": 1.1,
+        "sub_network": "0"
+      },
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            -11.2303,
+            12.8713
+          ],
+          [
+            -10.4313,
+            13.1993
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "plant_index": 197,
+        "name": "Dogondoutchi solar project",
+        "assigned_bus": "172",
+        "distance_km": 101.17,
+        "capacity_mw": 2.0,
+        "sub_network": "0"
+      },
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            4.0966,
+            13.2408
+          ],
+          [
+            3.1844,
+            13.044
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "plant_index": 198,
+        "name": "K\u00e9ita solar project",
+        "assigned_bus": "165",
+        "distance_km": 124.11,
+        "capacity_mw": 2.5,
+        "sub_network": "5"
+      },
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            5.7637,
+            15.0545
+          ],
+          [
+            5.5208,
+            13.9634
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "plant_index": 199,
+        "name": "Malbaza solar project",
+        "assigned_bus": "164",
+        "distance_km": 1.28,
+        "capacity_mw": 6.0,
+        "sub_network": "5"
+      },
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            5.5106,
+            13.9551
+          ],
+          [
+            5.5198,
+            13.9624
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "plant_index": 200,
+        "name": "Bayero University (ECOWAS) solar farm",
+        "assigned_bus": "43",
+        "distance_km": 7.8,
+        "capacity_mw": 7.9,
+        "sub_network": "0"
+      },
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            8.4309,
+            11.9834
+          ],
+          [
+            8.4771,
+            11.9298
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "plant_index": 201,
+        "name": "Bayero University Kano solar project",
+        "assigned_bus": "42",
+        "distance_km": 7.29,
+        "capacity_mw": 3.5,
+        "sub_network": "0"
+      },
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            8.4258,
+            11.9721
+          ],
+          [
+            8.4761,
+            11.9288
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "plant_index": 202,
+        "name": "Dundaye Wamako solar project",
+        "assigned_bus": "97",
+        "distance_km": 11.99,
+        "capacity_mw": 2.7,
+        "sub_network": "0"
+      },
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            5.2251,
+            13.1347
+          ],
+          [
+            5.2071,
+            13.0283
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "plant_index": 203,
+        "name": "Gurara solar project",
+        "assigned_bus": "287",
+        "distance_km": 14.1,
+        "capacity_mw": 8.6,
+        "sub_network": "0"
+      },
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            7.2239,
+            9.2967
+          ],
+          [
+            7.2225,
+            9.1699
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "plant_index": 204,
+        "name": "Kyarama Ringim solar project",
+        "assigned_bus": "54",
+        "distance_km": 39.0,
+        "capacity_mw": 1.9,
+        "sub_network": "0"
+      },
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            8.9483,
+            12.115
+          ],
+          [
+            8.6044,
+            12.0154
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "plant_index": 205,
+        "name": "Markurdi solar project",
+        "assigned_bus": "315",
+        "distance_km": 8.16,
+        "capacity_mw": 4.0,
+        "sub_network": "0"
+      },
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            8.6183,
+            7.7844
+          ],
+          [
+            8.5571,
+            7.7431
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "plant_index": 206,
+        "name": "Dakar Region solar project I",
+        "assigned_bus": "132",
+        "distance_km": 8.46,
+        "capacity_mw": 1.5,
+        "sub_network": "0"
+      },
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            -17.1942,
+            14.7436
+          ],
+          [
+            -17.271,
+            14.7271
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "plant_index": 207,
+        "name": "Dakar Region solar project II",
+        "assigned_bus": "132",
+        "distance_km": 9.17,
+        "capacity_mw": 6.5,
+        "sub_network": "0"
+      },
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            -17.1971,
+            14.686
+          ],
+          [
+            -17.271,
+            14.7271
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "plant_index": 208,
+        "name": "Rufisque solar project",
+        "assigned_bus": "132",
+        "distance_km": 3.1,
+        "capacity_mw": 8.9,
+        "sub_network": "0"
+      },
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            -17.2422,
+            14.7279
+          ],
+          [
+            -17.271,
+            14.7271
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "plant_index": 209,
+        "name": "Senegal solar project",
+        "assigned_bus": "343",
+        "distance_km": 50.9,
+        "capacity_mw": 3.4,
+        "sub_network": "0"
+      },
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            -15.7894,
+            16.1743
+          ],
+          [
+            -15.4664,
+            16.5112
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "plant_index": 210,
+        "name": "Bo-Kenema solar farm",
+        "assigned_bus": "471",
+        "distance_km": 75.76,
+        "capacity_mw": 5.0,
+        "sub_network": "7"
+      },
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            -11.797,
+            8.1869
+          ],
+          [
+            -12.2339,
+            8.7136
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "plant_index": 211,
+        "name": "Bonthe District solar project",
+        "assigned_bus": "254",
+        "distance_km": 134.02,
+        "capacity_mw": 8.8,
+        "sub_network": "7"
+      },
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            -12.5215,
+            7.5238
+          ],
+          [
+            -13.2492,
+            8.4899
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "plant_index": 212,
+        "name": "Newton SL solar project",
+        "assigned_bus": "254",
+        "distance_km": 33.34,
+        "capacity_mw": 6.0,
+        "sub_network": "7"
+      },
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            -12.9962,
+            8.3248
+          ],
+          [
+            -13.2492,
+            8.4899
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "plant_index": 213,
+        "name": "Port Loko District solar project",
+        "assigned_bus": "254",
+        "distance_km": 15.89,
+        "capacity_mw": 1.0,
+        "sub_network": "7"
+      },
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            -13.1889,
+            8.6198
+          ],
+          [
+            -13.2492,
+            8.4899
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "plant_index": 214,
+        "name": "Kara Kozah solar project",
+        "assigned_bus": "217",
+        "distance_km": 6.77,
+        "capacity_mw": 2.4,
+        "sub_network": "0"
+      },
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            1.2271,
+            9.4639
+          ],
+          [
+            1.2231,
+            9.5247
+          ]
+        ]
+      }
+    }
+  ]
+}

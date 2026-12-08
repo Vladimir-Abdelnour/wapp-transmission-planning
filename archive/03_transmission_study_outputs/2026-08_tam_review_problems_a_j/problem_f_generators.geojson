@@ -1,0 +1,3575 @@
+{
+  "type": "FeatureCollection",
+  "features": [
+    {
+      "type": "Feature",
+      "properties": {
+        "generator": "gem_0_Buyo_hydroelectric_plant",
+        "p_nom_mw": 165.0,
+        "carrier": "hydro",
+        "country": "CI",
+        "sub_network": "0"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -7.0232,
+          6.2439
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "generator": "gem_1_Kossou_hydroelectric_plant",
+        "p_nom_mw": 174.0,
+        "carrier": "hydro",
+        "country": "CI",
+        "sub_network": "0"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -5.4739,
+          7.0276
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "generator": "gem_2_Soubre_hydroelectric_plant",
+        "p_nom_mw": 275.0,
+        "carrier": "hydro",
+        "country": "CI",
+        "sub_network": "0"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -6.6255,
+          5.778
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "generator": "gem_3_Taabo_hydroelectric_plant",
+        "p_nom_mw": 210.0,
+        "carrier": "other",
+        "country": "CI",
+        "sub_network": "0"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -5.0828,
+          6.2101
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "generator": "gem_4_Aksombo_hydroelectric_plant",
+        "p_nom_mw": 1020.0,
+        "carrier": "hydro",
+        "country": "GH",
+        "sub_network": "0"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          0.0586,
+          6.2952
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "generator": "gem_5_Bui_hydroelectric_plant",
+        "p_nom_mw": 404.0,
+        "carrier": "hydro",
+        "country": "GH",
+        "sub_network": "0"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -2.2325,
+          8.2768
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "generator": "gem_6_Kpong_hydroelectric_plant",
+        "p_nom_mw": 160.0,
+        "carrier": "other",
+        "country": "GH",
+        "sub_network": "0"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          0.1249,
+          6.1165
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "generator": "gem_7_Garafiri_hydroelectric_plant",
+        "p_nom_mw": 80.0,
+        "carrier": "hydro",
+        "country": "GN",
+        "sub_network": "0"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -12.6606,
+          10.5251
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "generator": "gem_8_Kaleta_hydroelectric_plant",
+        "p_nom_mw": 240.0,
+        "carrier": "hydro",
+        "country": "GN",
+        "sub_network": "0"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -13.2735,
+          10.453
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "generator": "gem_9_Souapiti_hydroelectric_plant",
+        "p_nom_mw": 450.0,
+        "carrier": "hydro",
+        "country": "GN",
+        "sub_network": "0"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -13.2735,
+          10.453
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "generator": "gem_10_Mount_Coffee_hydroelectric_plant",
+        "p_nom_mw": 88.0,
+        "carrier": "other",
+        "country": "LR",
+        "sub_network": "0"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -10.6535,
+          6.4932
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "generator": "gem_11_Gouina_hydroelectric_plant",
+        "p_nom_mw": 140.0,
+        "carrier": "hydro",
+        "country": "ML",
+        "sub_network": "0"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -11.3781,
+          14.3776
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "generator": "gem_12_Manantali_hydroelectric_plant",
+        "p_nom_mw": 200.0,
+        "carrier": "hydro",
+        "country": "ML",
+        "sub_network": "0"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -10.4313,
+          13.1993
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "generator": "gem_13_Jebba_hydroelectric_plant",
+        "p_nom_mw": 578.0,
+        "carrier": "hydro",
+        "country": "NG",
+        "sub_network": "0"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          4.8158,
+          9.1632
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "generator": "gem_14_Kainji_hydroelectric_plant",
+        "p_nom_mw": 760.0,
+        "carrier": "hydro",
+        "country": "NG",
+        "sub_network": "0"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          4.6133,
+          9.8619
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "generator": "gem_15_Shiroro_hydroelectric_plant",
+        "p_nom_mw": 600.0,
+        "carrier": "hydro",
+        "country": "NG",
+        "sub_network": "0"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          6.8315,
+          9.9736
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "generator": "gem_16_Zungeru_hydroelectric_plant",
+        "p_nom_mw": 700.0,
+        "carrier": "hydro",
+        "country": "NG",
+        "sub_network": "0"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          6.1787,
+          10.08
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "generator": "gem_17_Makeni_Bioethanol_Plant_power_station",
+        "p_nom_mw": 32.0,
+        "carrier": "biomass",
+        "country": "SL",
+        "sub_network": "7"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -12.2339,
+          8.7136
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "generator": "gem_18_Maria_Gleta_power_station_I",
+        "p_nom_mw": 127.4,
+        "carrier": "gas",
+        "country": "BJ",
+        "sub_network": "0"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          2.306,
+          6.4243
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "generator": "gem_20_Komsilga_power_plant",
+        "p_nom_mw": 54.0,
+        "carrier": "oil",
+        "country": "BF",
+        "sub_network": "0"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -1.5742,
+          12.2639
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "generator": "gem_21_Kossodo_power_plant",
+        "p_nom_mw": 54.9,
+        "carrier": "oil",
+        "country": "BF",
+        "sub_network": "0"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -1.5515,
+          12.3704
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "generator": "gem_22_Agrekko_Vridi_power_station",
+        "p_nom_mw": 100.0,
+        "carrier": "oil",
+        "country": "CI",
+        "sub_network": "0"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -3.9937,
+          5.2668
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "generator": "gem_23_Agrekko_Vridi_power_station",
+        "p_nom_mw": 100.0,
+        "carrier": "oil",
+        "country": "CI",
+        "sub_network": "0"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -3.9937,
+          5.2668
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "generator": "gem_24_Azito_power_plant",
+        "p_nom_mw": 253.0,
+        "carrier": "gas",
+        "country": "CI",
+        "sub_network": "0"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -4.0483,
+          5.3456
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "generator": "gem_25_Azito_power_plant",
+        "p_nom_mw": 460.0,
+        "carrier": "gas",
+        "country": "CI",
+        "sub_network": "0"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -4.0483,
+          5.3456
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "generator": "gem_26_Ciprel_power_station",
+        "p_nom_mw": 111.0,
+        "carrier": "gas",
+        "country": "CI",
+        "sub_network": "0"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -3.9937,
+          5.2668
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "generator": "gem_27_Ciprel_power_station",
+        "p_nom_mw": 255.0,
+        "carrier": "gas",
+        "country": "CI",
+        "sub_network": "0"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -3.9937,
+          5.2668
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "generator": "gem_28_Aksa_Ghana_HFO_power_plant",
+        "p_nom_mw": 370.0,
+        "carrier": "gas",
+        "country": "GH",
+        "sub_network": "0"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          0.0162,
+          5.6872
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "generator": "gem_29_Amandi_power_station",
+        "p_nom_mw": 203.0,
+        "carrier": "gas",
+        "country": "GH",
+        "sub_network": "0"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -1.6609,
+          4.9722
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "generator": "gem_30_Bridge_power_station",
+        "p_nom_mw": 194.0,
+        "carrier": "gas",
+        "country": "GH",
+        "sub_network": "0"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          0.0152,
+          5.6862
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "generator": "gem_31_Karpowership_(Ghana)_Osman_Khan_power_st",
+        "p_nom_mw": 450.0,
+        "carrier": "gas",
+        "country": "GH",
+        "sub_network": "0"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -1.7251,
+          4.9563
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "generator": "gem_32_Kpone_IPP_(KIPP)_power_station",
+        "p_nom_mw": 350.0,
+        "carrier": "gas",
+        "country": "GH",
+        "sub_network": "0"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          0.0162,
+          5.6872
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "generator": "gem_33_Kpone_Thermal_power_plant",
+        "p_nom_mw": 110.0,
+        "carrier": "gas",
+        "country": "GH",
+        "sub_network": "0"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          0.0162,
+          5.6872
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "generator": "gem_34_Kpone_Thermal_power_plant",
+        "p_nom_mw": 110.0,
+        "carrier": "gas",
+        "country": "GH",
+        "sub_network": "0"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          0.0162,
+          5.6872
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "generator": "gem_35_Sunon_Asogli_power_station",
+        "p_nom_mw": 200.0,
+        "carrier": "gas",
+        "country": "GH",
+        "sub_network": "0"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          0.0162,
+          5.6872
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "generator": "gem_36_Sunon_Asogli_power_station",
+        "p_nom_mw": 360.0,
+        "carrier": "gas",
+        "country": "GH",
+        "sub_network": "0"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          0.0162,
+          5.6872
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "generator": "gem_37_Takoradi_(TAPCO)_1_Thermal_power_plant",
+        "p_nom_mw": 330.0,
+        "carrier": "gas",
+        "country": "GH",
+        "sub_network": "0"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -1.6599,
+          4.9732
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "generator": "gem_38_Takoradi_(TAPCO)_3_Thermal_power_plant",
+        "p_nom_mw": 132.0,
+        "carrier": "gas",
+        "country": "GH",
+        "sub_network": "0"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -1.6599,
+          4.9732
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "generator": "gem_39_Takoradi_(TICO)_Thermal_power_plant",
+        "p_nom_mw": 320.0,
+        "carrier": "gas",
+        "country": "GH",
+        "sub_network": "0"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -1.6609,
+          4.9722
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "generator": "gem_40_Tema_CENIT_Thermal_power_plant_(TCTPP)",
+        "p_nom_mw": 110.0,
+        "carrier": "gas",
+        "country": "GH",
+        "sub_network": "0"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          0.0152,
+          5.6862
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "generator": "gem_41_Tema_Thermal_Power_Complex",
+        "p_nom_mw": 110.0,
+        "carrier": "gas",
+        "country": "GH",
+        "sub_network": "0"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          0.0152,
+          5.6862
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "generator": "gem_42_Tema_Thermal_Power_Complex",
+        "p_nom_mw": 80.0,
+        "carrier": "gas",
+        "country": "GH",
+        "sub_network": "0"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          0.0152,
+          5.6862
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "generator": "gem_43_Kip\u00e9_power_plant",
+        "p_nom_mw": 54.0,
+        "carrier": "oil",
+        "country": "GN",
+        "sub_network": "0"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -13.6016,
+          9.6072
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "generator": "gem_44_T\u00e8-Power_power_plant",
+        "p_nom_mw": 50.0,
+        "carrier": "oil",
+        "country": "GN",
+        "sub_network": "0"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -13.6985,
+          9.5204
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "generator": "gem_45_Fekola_Mine_power_station",
+        "p_nom_mw": 64.0,
+        "carrier": "oil",
+        "country": "ML",
+        "sub_network": "0"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -10.4313,
+          13.1993
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "generator": "gem_46_Kayes_power_station",
+        "p_nom_mw": 90.0,
+        "carrier": "oil",
+        "country": "ML",
+        "sub_network": "0"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -11.3781,
+          14.3776
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "generator": "gem_47_Sirakoro_power_station",
+        "p_nom_mw": 100.0,
+        "carrier": "oil",
+        "country": "ML",
+        "sub_network": "0"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -7.8942,
+          12.5728
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "generator": "gem_48_Gorou_Banda_power_plant",
+        "p_nom_mw": 100.0,
+        "carrier": "oil",
+        "country": "NE",
+        "sub_network": "0"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          2.1153,
+          13.4273
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "generator": "gem_49_Niamey_Issoufou_power_station",
+        "p_nom_mw": 89.0,
+        "carrier": "oil",
+        "country": "NE",
+        "sub_network": "0"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          2.0868,
+          13.555
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "generator": "gem_50_Afam_(FIPL)_power_station",
+        "p_nom_mw": 180.0,
+        "carrier": "gas",
+        "country": "NG",
+        "sub_network": "0"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          7.2378,
+          4.8424
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "generator": "gem_51_Afam_(FIPL)_power_station",
+        "p_nom_mw": 180.0,
+        "carrier": "gas",
+        "country": "NG",
+        "sub_network": "0"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          7.2378,
+          4.8424
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "generator": "gem_52_Afam_IV_power_station",
+        "p_nom_mw": 75.0,
+        "carrier": "gas",
+        "country": "NG",
+        "sub_network": "0"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          7.2388,
+          4.8434
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "generator": "gem_53_Afam_IV_power_station",
+        "p_nom_mw": 75.0,
+        "carrier": "gas",
+        "country": "NG",
+        "sub_network": "0"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          7.2388,
+          4.8434
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "generator": "gem_54_Afam_IV_power_station",
+        "p_nom_mw": 75.0,
+        "carrier": "gas",
+        "country": "NG",
+        "sub_network": "0"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          7.2388,
+          4.8434
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "generator": "gem_55_Afam_IV_power_station",
+        "p_nom_mw": 75.0,
+        "carrier": "gas",
+        "country": "NG",
+        "sub_network": "0"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          7.2388,
+          4.8434
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "generator": "gem_56_Afam_IV_power_station",
+        "p_nom_mw": 75.0,
+        "carrier": "gas",
+        "country": "NG",
+        "sub_network": "0"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          7.2388,
+          4.8434
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "generator": "gem_57_Afam_IV_power_station",
+        "p_nom_mw": 75.0,
+        "carrier": "gas",
+        "country": "NG",
+        "sub_network": "0"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          7.2388,
+          4.8434
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "generator": "gem_58_Afam_V_power_station",
+        "p_nom_mw": 138.0,
+        "carrier": "gas",
+        "country": "NG",
+        "sub_network": "0"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          7.2388,
+          4.8434
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "generator": "gem_59_Afam_V_power_station",
+        "p_nom_mw": 138.0,
+        "carrier": "gas",
+        "country": "NG",
+        "sub_network": "0"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          7.2388,
+          4.8434
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "generator": "gem_60_Afam_VI_power_station",
+        "p_nom_mw": 650.0,
+        "carrier": "gas",
+        "country": "NG",
+        "sub_network": "0"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          7.2388,
+          4.8434
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "generator": "gem_61_Alaoji_power_station",
+        "p_nom_mw": 124.0,
+        "carrier": "gas",
+        "country": "NG",
+        "sub_network": "0"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          7.3236,
+          5.0613
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "generator": "gem_62_Alaoji_power_station",
+        "p_nom_mw": 124.0,
+        "carrier": "gas",
+        "country": "NG",
+        "sub_network": "0"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          7.3236,
+          5.0613
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "generator": "gem_63_Alaoji_power_station",
+        "p_nom_mw": 124.0,
+        "carrier": "gas",
+        "country": "NG",
+        "sub_network": "0"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          7.3236,
+          5.0613
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "generator": "gem_64_Alaoji_power_station",
+        "p_nom_mw": 124.0,
+        "carrier": "gas",
+        "country": "NG",
+        "sub_network": "0"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          7.3236,
+          5.0613
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "generator": "gem_65_ALSCON_Smelter_power_plant",
+        "p_nom_mw": 90.0,
+        "carrier": "gas",
+        "country": "NG",
+        "sub_network": "2"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          7.5691,
+          4.5637
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "generator": "gem_66_ALSCON_Smelter_power_plant",
+        "p_nom_mw": 90.0,
+        "carrier": "gas",
+        "country": "NG",
+        "sub_network": "2"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          7.5691,
+          4.5637
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "generator": "gem_67_Asco_power_station",
+        "p_nom_mw": 55.0,
+        "carrier": "gas",
+        "country": "NG",
+        "sub_network": "0"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          6.6566,
+          7.4847
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "generator": "gem_68_Asco_power_station",
+        "p_nom_mw": 55.0,
+        "carrier": "gas",
+        "country": "NG",
+        "sub_network": "0"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          6.6566,
+          7.4847
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "generator": "gem_69_Azura-Edo_IPP_power_station",
+        "p_nom_mw": 154.0,
+        "carrier": "gas",
+        "country": "NG",
+        "sub_network": "0"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          5.6823,
+          6.4177
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "generator": "gem_70_Azura-Edo_IPP_power_station",
+        "p_nom_mw": 154.0,
+        "carrier": "gas",
+        "country": "NG",
+        "sub_network": "0"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          5.6823,
+          6.4177
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "generator": "gem_71_Azura-Edo_IPP_power_station",
+        "p_nom_mw": 154.0,
+        "carrier": "gas",
+        "country": "NG",
+        "sub_network": "0"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          5.6823,
+          6.4177
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "generator": "gem_72_Bonny_Island_LNG_power_plant",
+        "p_nom_mw": 90.0,
+        "carrier": "gas",
+        "country": "NG",
+        "sub_network": "0"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          7.1511,
+          4.763
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "generator": "gem_73_Bonny_Island_LNG_power_plant",
+        "p_nom_mw": 90.0,
+        "carrier": "gas",
+        "country": "NG",
+        "sub_network": "0"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          7.1511,
+          4.763
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "generator": "gem_74_Calabar_power_station",
+        "p_nom_mw": 113.0,
+        "carrier": "gas",
+        "country": "NG",
+        "sub_network": "0"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          8.2748,
+          5.1916
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "generator": "gem_75_Calabar_power_station",
+        "p_nom_mw": 113.0,
+        "carrier": "gas",
+        "country": "NG",
+        "sub_network": "0"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          8.2748,
+          5.1916
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "generator": "gem_76_Calabar_power_station",
+        "p_nom_mw": 113.0,
+        "carrier": "gas",
+        "country": "NG",
+        "sub_network": "0"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          8.2748,
+          5.1916
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "generator": "gem_77_Calabar_power_station",
+        "p_nom_mw": 113.0,
+        "carrier": "gas",
+        "country": "NG",
+        "sub_network": "0"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          8.2748,
+          5.1916
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "generator": "gem_78_Calabar_power_station",
+        "p_nom_mw": 113.0,
+        "carrier": "gas",
+        "country": "NG",
+        "sub_network": "0"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          8.2748,
+          5.1916
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "generator": "gem_79_Egbin_power_station",
+        "p_nom_mw": 220.0,
+        "carrier": "gas",
+        "country": "NG",
+        "sub_network": "0"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          3.6141,
+          6.566
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "generator": "gem_80_Egbin_power_station",
+        "p_nom_mw": 220.0,
+        "carrier": "gas",
+        "country": "NG",
+        "sub_network": "0"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          3.6141,
+          6.566
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "generator": "gem_81_Egbin_power_station",
+        "p_nom_mw": 220.0,
+        "carrier": "gas",
+        "country": "NG",
+        "sub_network": "0"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          3.6141,
+          6.566
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "generator": "gem_82_Egbin_power_station",
+        "p_nom_mw": 220.0,
+        "carrier": "gas",
+        "country": "NG",
+        "sub_network": "0"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          3.6141,
+          6.566
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "generator": "gem_83_Egbin_power_station",
+        "p_nom_mw": 220.0,
+        "carrier": "gas",
+        "country": "NG",
+        "sub_network": "0"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          3.6141,
+          6.566
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "generator": "gem_84_Egbin_power_station",
+        "p_nom_mw": 220.0,
+        "carrier": "gas",
+        "country": "NG",
+        "sub_network": "0"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          3.6141,
+          6.566
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "generator": "gem_85_Gbarain_Gas_Plant_power_station",
+        "p_nom_mw": 126.0,
+        "carrier": "gas",
+        "country": "NG",
+        "sub_network": "0"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          6.671,
+          5.0644
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "generator": "gem_86_Gbarain_Gas_Plant_power_station",
+        "p_nom_mw": 126.0,
+        "carrier": "gas",
+        "country": "NG",
+        "sub_network": "0"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          6.671,
+          5.0644
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "generator": "gem_87_Geregu_I_power_station",
+        "p_nom_mw": 145.0,
+        "carrier": "gas",
+        "country": "NG",
+        "sub_network": "0"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          6.6566,
+          7.4847
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "generator": "gem_88_Geregu_I_power_station",
+        "p_nom_mw": 145.0,
+        "carrier": "gas",
+        "country": "NG",
+        "sub_network": "0"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          6.6566,
+          7.4847
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "generator": "gem_89_Geregu_I_power_station",
+        "p_nom_mw": 145.0,
+        "carrier": "gas",
+        "country": "NG",
+        "sub_network": "0"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          6.6566,
+          7.4847
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "generator": "gem_90_Geregu_II_power_station",
+        "p_nom_mw": 169.0,
+        "carrier": "gas",
+        "country": "NG",
+        "sub_network": "0"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          6.6566,
+          7.4847
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "generator": "gem_91_Geregu_II_power_station",
+        "p_nom_mw": 169.0,
+        "carrier": "gas",
+        "country": "NG",
+        "sub_network": "0"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          6.6566,
+          7.4847
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "generator": "gem_92_Geregu_II_power_station",
+        "p_nom_mw": 169.0,
+        "carrier": "gas",
+        "country": "NG",
+        "sub_network": "0"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          6.6566,
+          7.4847
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "generator": "gem_93_Ibom_power_station",
+        "p_nom_mw": 63.0,
+        "carrier": "gas",
+        "country": "NG",
+        "sub_network": "2"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          7.5691,
+          4.5637
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "generator": "gem_94_Ibom_power_station",
+        "p_nom_mw": 63.0,
+        "carrier": "gas",
+        "country": "NG",
+        "sub_network": "2"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          7.5691,
+          4.5637
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "generator": "gem_95_Ibom_power_station",
+        "p_nom_mw": 63.0,
+        "carrier": "gas",
+        "country": "NG",
+        "sub_network": "2"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          7.5691,
+          4.5637
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "generator": "gem_96_Ihovbor_power_station",
+        "p_nom_mw": 113.0,
+        "carrier": "gas",
+        "country": "NG",
+        "sub_network": "0"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          5.6823,
+          6.4177
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "generator": "gem_97_Ihovbor_power_station",
+        "p_nom_mw": 113.0,
+        "carrier": "gas",
+        "country": "NG",
+        "sub_network": "0"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          5.6823,
+          6.4177
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "generator": "gem_98_Ihovbor_power_station",
+        "p_nom_mw": 113.0,
+        "carrier": "gas",
+        "country": "NG",
+        "sub_network": "0"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          5.6823,
+          6.4177
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "generator": "gem_99_Ihovbor_power_station",
+        "p_nom_mw": 113.0,
+        "carrier": "gas",
+        "country": "NG",
+        "sub_network": "0"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          5.6823,
+          6.4177
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "generator": "gem_100_Lekki_Refinery_power_station",
+        "p_nom_mw": 570.0,
+        "carrier": "gas",
+        "country": "NG",
+        "sub_network": "0"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          3.5722,
+          6.4726
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "generator": "gem_101_Maiduguri_power_plant",
+        "p_nom_mw": 50.0,
+        "carrier": "gas",
+        "country": "NG",
+        "sub_network": "0"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          13.1397,
+          11.8561
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "generator": "gem_102_Oando_Kwale_power_station",
+        "p_nom_mw": 480.0,
+        "carrier": "gas",
+        "country": "NG",
+        "sub_network": "0"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          6.5746,
+          5.7119
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "generator": "gem_103_Olorunsogo_II_power_station",
+        "p_nom_mw": 377.0,
+        "carrier": "gas",
+        "country": "NG",
+        "sub_network": "0"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          3.3129,
+          6.8831
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "generator": "gem_104_Olorunsogo_II_power_station",
+        "p_nom_mw": 377.0,
+        "carrier": "gas",
+        "country": "NG",
+        "sub_network": "0"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          3.3129,
+          6.8831
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "generator": "gem_105_Omoku-II_power_station",
+        "p_nom_mw": 113.0,
+        "carrier": "gas",
+        "country": "NG",
+        "sub_network": "0"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          6.6641,
+          5.3893
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "generator": "gem_106_Omoku-II_power_station",
+        "p_nom_mw": 113.0,
+        "carrier": "gas",
+        "country": "NG",
+        "sub_network": "0"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          6.6641,
+          5.3893
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "generator": "gem_107_Omotosho_II_power_station",
+        "p_nom_mw": 128.0,
+        "carrier": "gas",
+        "country": "NG",
+        "sub_network": "0"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          4.7083,
+          6.7363
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "generator": "gem_108_Omotosho_II_power_station",
+        "p_nom_mw": 128.0,
+        "carrier": "gas",
+        "country": "NG",
+        "sub_network": "0"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          4.7083,
+          6.7363
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "generator": "gem_109_Omotosho_II_power_station",
+        "p_nom_mw": 128.0,
+        "carrier": "gas",
+        "country": "NG",
+        "sub_network": "0"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          4.7083,
+          6.7363
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "generator": "gem_110_Omotosho_II_power_station",
+        "p_nom_mw": 128.0,
+        "carrier": "gas",
+        "country": "NG",
+        "sub_network": "0"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          4.7083,
+          6.7363
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "generator": "gem_111_Sapele_II_power_station",
+        "p_nom_mw": 113.0,
+        "carrier": "gas",
+        "country": "NG",
+        "sub_network": "0"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          5.643,
+          5.9248
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "generator": "gem_112_Sapele_II_power_station",
+        "p_nom_mw": 113.0,
+        "carrier": "gas",
+        "country": "NG",
+        "sub_network": "0"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          5.643,
+          5.9248
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "generator": "gem_113_Sapele_II_power_station",
+        "p_nom_mw": 113.0,
+        "carrier": "gas",
+        "country": "NG",
+        "sub_network": "0"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          5.643,
+          5.9248
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "generator": "gem_114_Sapele_II_power_station",
+        "p_nom_mw": 113.0,
+        "carrier": "gas",
+        "country": "NG",
+        "sub_network": "0"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          5.643,
+          5.9248
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "generator": "gem_115_Sapele_power_station",
+        "p_nom_mw": 120.0,
+        "carrier": "gas",
+        "country": "NG",
+        "sub_network": "0"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          5.643,
+          5.9248
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "generator": "gem_116_Sapele_power_station",
+        "p_nom_mw": 120.0,
+        "carrier": "gas",
+        "country": "NG",
+        "sub_network": "0"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          5.643,
+          5.9248
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "generator": "gem_117_Sapele_power_station",
+        "p_nom_mw": 120.0,
+        "carrier": "gas",
+        "country": "NG",
+        "sub_network": "0"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          5.643,
+          5.9248
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "generator": "gem_118_Sapele_power_station",
+        "p_nom_mw": 120.0,
+        "carrier": "gas",
+        "country": "NG",
+        "sub_network": "0"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          5.643,
+          5.9248
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "generator": "gem_119_Ughelli_power_station",
+        "p_nom_mw": 100.0,
+        "carrier": "gas",
+        "country": "NG",
+        "sub_network": "0"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          5.9091,
+          5.5486
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "generator": "gem_120_Ughelli_power_station",
+        "p_nom_mw": 100.0,
+        "carrier": "gas",
+        "country": "NG",
+        "sub_network": "0"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          5.9091,
+          5.5486
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "generator": "gem_121_Ughelli_power_station",
+        "p_nom_mw": 100.0,
+        "carrier": "gas",
+        "country": "NG",
+        "sub_network": "0"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          5.9091,
+          5.5486
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "generator": "gem_122_Ughelli_power_station",
+        "p_nom_mw": 100.0,
+        "carrier": "gas",
+        "country": "NG",
+        "sub_network": "0"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          5.9091,
+          5.5486
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "generator": "gem_123_Ughelli_power_station",
+        "p_nom_mw": 100.0,
+        "carrier": "gas",
+        "country": "NG",
+        "sub_network": "0"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          5.9091,
+          5.5486
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "generator": "gem_124_Ughelli_power_station",
+        "p_nom_mw": 100.0,
+        "carrier": "gas",
+        "country": "NG",
+        "sub_network": "0"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          5.9091,
+          5.5486
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "generator": "gem_125_Bel-Air_C6_power_station",
+        "p_nom_mw": 90.0,
+        "carrier": "gas",
+        "country": "SN",
+        "sub_network": "0"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -17.4374,
+          14.7213
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "generator": "gem_126_Cap_des_Biches_(engine)_power_station",
+        "p_nom_mw": 86.0,
+        "carrier": "gas",
+        "country": "SN",
+        "sub_network": "0"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -17.272,
+          14.7261
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "generator": "gem_127_Karpowership_(Senegal)_Aysegul_Sultan_po",
+        "p_nom_mw": 235.0,
+        "carrier": "gas",
+        "country": "SN",
+        "sub_network": "0"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -17.4374,
+          14.7213
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "generator": "gem_128_Kounoune_power_station",
+        "p_nom_mw": 67.5,
+        "carrier": "oil",
+        "country": "SN",
+        "sub_network": "0"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -17.271,
+          14.7271
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "generator": "gem_129_Malicounda_power_station",
+        "p_nom_mw": 120.0,
+        "carrier": "gas",
+        "country": "SN",
+        "sub_network": "0"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -16.9502,
+          14.4705
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "generator": "gem_130_Tob\u00e8ne_power_station",
+        "p_nom_mw": 115.0,
+        "carrier": "gas",
+        "country": "SN",
+        "sub_network": "0"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -16.8642,
+          15.0056
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "generator": "gem_131_Do\u011fan_Bey_PowerShip_power_station",
+        "p_nom_mw": 162.0,
+        "carrier": "gas",
+        "country": "SL",
+        "sub_network": "7"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -13.2492,
+          8.4899
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "generator": "gem_132_K\u00e9k\u00e9li_Efficient_power_plant",
+        "p_nom_mw": 65.0,
+        "carrier": "gas",
+        "country": "TG",
+        "sub_network": "0"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          1.3026,
+          6.1609
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "generator": "gem_133_Lom\u00e9_Contour_power_station",
+        "p_nom_mw": 100.0,
+        "carrier": "gas",
+        "country": "TG",
+        "sub_network": "0"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          1.3026,
+          6.1609
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "generator": "gem_134_Badaguichiri_Cement_Plant_power_station",
+        "p_nom_mw": 30.0,
+        "carrier": "other",
+        "country": "NE",
+        "sub_network": "5"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          5.5208,
+          13.9634
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "generator": "gem_135_Gboko_Cement_power_station",
+        "p_nom_mw": 38.5,
+        "carrier": "other",
+        "country": "NG",
+        "sub_network": "0"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          8.5706,
+          7.6279
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "generator": "gem_136_Ibese_Cement_power_station",
+        "p_nom_mw": 37.0,
+        "carrier": "other",
+        "country": "NG",
+        "sub_network": "0"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          3.2638,
+          7.0618
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "generator": "gem_137_Ibese_Cement_power_station",
+        "p_nom_mw": 37.0,
+        "carrier": "other",
+        "country": "NG",
+        "sub_network": "0"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          3.2638,
+          7.0618
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "generator": "gem_138_Ibese_Cement_power_station",
+        "p_nom_mw": 37.0,
+        "carrier": "other",
+        "country": "NG",
+        "sub_network": "0"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          3.2638,
+          7.0618
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "generator": "gem_139_Obajana_Cement_power_station",
+        "p_nom_mw": 45.0,
+        "carrier": "other",
+        "country": "NG",
+        "sub_network": "0"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          6.4809,
+          7.8824
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "generator": "gem_140_Obajana_Cement_power_station",
+        "p_nom_mw": 45.0,
+        "carrier": "other",
+        "country": "NG",
+        "sub_network": "0"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          6.4809,
+          7.8824
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "generator": "gem_141_Obajana_Cement_power_station",
+        "p_nom_mw": 45.0,
+        "carrier": "other",
+        "country": "NG",
+        "sub_network": "0"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          6.4809,
+          7.8824
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "generator": "gem_142_Gallen_Cement_power_station",
+        "p_nom_mw": 30.0,
+        "carrier": "other",
+        "country": "SN",
+        "sub_network": "0"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -17.0645,
+          14.7627
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "generator": "gem_143_Sendou_power_station",
+        "p_nom_mw": 125.0,
+        "carrier": "other",
+        "country": "SN",
+        "sub_network": "0"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -17.271,
+          14.7271
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "generator": "gem_144_L\u00e9ona_wind_farm",
+        "p_nom_mw": 50.0,
+        "carrier": "onwind",
+        "country": "SN",
+        "sub_network": "0"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -16.2283,
+          15.8581
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "generator": "gem_145_Taiba_N\u2019Diaye_wind_farm",
+        "p_nom_mw": 55.0,
+        "carrier": "onwind",
+        "country": "SN",
+        "sub_network": "0"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -16.8642,
+          15.0056
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "generator": "gem_146_Taiba_N\u2019Diaye_wind_farm",
+        "p_nom_mw": 55.0,
+        "carrier": "onwind",
+        "country": "SN",
+        "sub_network": "0"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -16.8642,
+          15.0056
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "generator": "gem_147_Taiba_N\u2019Diaye_wind_farm",
+        "p_nom_mw": 48.0,
+        "carrier": "onwind",
+        "country": "SN",
+        "sub_network": "0"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -16.8642,
+          15.0056
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "generator": "gem_148_Katsina_wind_farm",
+        "p_nom_mw": 10.0,
+        "carrier": "onwind",
+        "country": "NG",
+        "sub_network": "0"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          7.6189,
+          12.9639
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "generator": "gem_149_Illoulofin_Solar",
+        "p_nom_mw": 25.0,
+        "carrier": "solar",
+        "country": "BJ",
+        "sub_network": "0"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          2.6506,
+          7.1435
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "generator": "gem_150_Kodeni_solar_farm",
+        "p_nom_mw": 38.0,
+        "carrier": "solar",
+        "country": "BF",
+        "sub_network": "0"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -4.3275,
+          11.1195
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "generator": "gem_151_Nagr\u00e9ongo_solar_farm",
+        "p_nom_mw": 30.0,
+        "carrier": "solar",
+        "country": "BF",
+        "sub_network": "0"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -1.49,
+          12.341
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "generator": "gem_152_P\u00e2_Solar_Mouhon_solar_farm",
+        "p_nom_mw": 30.0,
+        "carrier": "solar",
+        "country": "BF",
+        "sub_network": "0"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -3.255,
+          11.5395
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "generator": "gem_153_Zagtouli_solar_farm",
+        "p_nom_mw": 37.0,
+        "carrier": "solar",
+        "country": "BF",
+        "sub_network": "0"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -1.6401,
+          12.3102
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "generator": "gem_154_Zano_solar_farm",
+        "p_nom_mw": 24.0,
+        "carrier": "solar",
+        "country": "BF",
+        "sub_network": "0"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -0.3727,
+          11.7012
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "generator": "gem_155_Zina_solar_farm",
+        "p_nom_mw": 26.6,
+        "carrier": "solar",
+        "country": "BF",
+        "sub_network": "0"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -3.4236,
+          11.9801
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "generator": "gem_156_Boundiali_solar_farm",
+        "p_nom_mw": 38.0,
+        "carrier": "solar",
+        "country": "CI",
+        "sub_network": "0"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -6.4989,
+          9.56
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "generator": "gem_157_Blue_Power_Energy_solar_farm",
+        "p_nom_mw": 100.0,
+        "carrier": "solar",
+        "country": "GH",
+        "sub_network": "0"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -0.8703,
+          10.7945
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "generator": "gem_158_Bui_Floating_solar_farm",
+        "p_nom_mw": 50.0,
+        "carrier": "solar",
+        "country": "GH",
+        "sub_network": "0"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -2.2325,
+          8.2768
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "generator": "gem_159_Bui_solar_farm",
+        "p_nom_mw": 50.0,
+        "carrier": "solar",
+        "country": "GH",
+        "sub_network": "0"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -2.2325,
+          8.2768
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "generator": "gem_160_Bxc_Solar_Power_Station",
+        "p_nom_mw": 20.0,
+        "carrier": "solar",
+        "country": "GH",
+        "sub_network": "0"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -0.6612,
+          5.3799
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "generator": "gem_161_Dagbon_solar_farm",
+        "p_nom_mw": 50.0,
+        "carrier": "solar",
+        "country": "GH",
+        "sub_network": "0"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -0.9447,
+          9.3287
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "generator": "gem_162_Gomoa_Onyadze_solar_farm",
+        "p_nom_mw": 20.0,
+        "carrier": "solar",
+        "country": "GH",
+        "sub_network": "0"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -0.7485,
+          5.3357
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "generator": "gem_163_Akuo_Kita_solar_farm",
+        "p_nom_mw": 50.0,
+        "carrier": "solar",
+        "country": "ML",
+        "sub_network": "0"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -9.5136,
+          13.0244
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "generator": "gem_164_Fekola_Gold_Mine_solar_farm",
+        "p_nom_mw": 30.0,
+        "carrier": "solar",
+        "country": "ML",
+        "sub_network": "0"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -10.4313,
+          13.1993
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "generator": "gem_165_Loulo-Gounkoto_complex_solar_farm",
+        "p_nom_mw": 20.0,
+        "carrier": "solar",
+        "country": "ML",
+        "sub_network": "0"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -10.4313,
+          13.1993
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "generator": "gem_166_Loulo-Gounkoto_complex_solar_farm",
+        "p_nom_mw": 40.0,
+        "carrier": "solar",
+        "country": "ML",
+        "sub_network": "0"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -10.4313,
+          13.1993
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "generator": "gem_167_Gorou_Banda_solar_farm",
+        "p_nom_mw": 30.0,
+        "carrier": "solar",
+        "country": "NE",
+        "sub_network": "0"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          2.1153,
+          13.4273
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "generator": "gem_168_Snake_Island_Integrated_Free_Zone_solar_",
+        "p_nom_mw": 20.0,
+        "carrier": "solar",
+        "country": "NG",
+        "sub_network": "10"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          3.29,
+          6.4563
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "generator": "gem_169_Bokhol_solar_farm",
+        "p_nom_mw": 20.0,
+        "carrier": "solar",
+        "country": "SN",
+        "sub_network": "0"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -15.4664,
+          16.5112
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "generator": "gem_170_Diass_solar_farm",
+        "p_nom_mw": 23.0,
+        "carrier": "solar",
+        "country": "SN",
+        "sub_network": "0"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -17.1015,
+          14.6586
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "generator": "gem_171_Kahone_Solaire_Sa_solar_farm",
+        "p_nom_mw": 35.0,
+        "carrier": "solar",
+        "country": "SN",
+        "sub_network": "0"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -16.0316,
+          14.1676
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "generator": "gem_172_Kahone_solar_farm",
+        "p_nom_mw": 25.0,
+        "carrier": "solar",
+        "country": "SN",
+        "sub_network": "0"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -16.0316,
+          14.1676
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "generator": "gem_173_Ka\u00e9l_solar_farm",
+        "p_nom_mw": 35.0,
+        "carrier": "solar",
+        "country": "SN",
+        "sub_network": "0"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -15.9362,
+          14.7931
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "generator": "gem_174_Malicounda_solar_farm",
+        "p_nom_mw": 22.0,
+        "carrier": "solar",
+        "country": "SN",
+        "sub_network": "0"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -16.9502,
+          14.4705
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "generator": "gem_175_Sakal_solar_farm",
+        "p_nom_mw": 20.0,
+        "carrier": "solar",
+        "country": "SN",
+        "sub_network": "0"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -16.2283,
+          15.8581
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "generator": "gem_176_Santhiou_M\u00e9kh\u00e9_solar_farm",
+        "p_nom_mw": 30.0,
+        "carrier": "solar",
+        "country": "SN",
+        "sub_network": "0"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -16.6199,
+          15.1462
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "generator": "gem_177_Ten_Merina_solar_farm",
+        "p_nom_mw": 30.0,
+        "carrier": "solar",
+        "country": "SN",
+        "sub_network": "0"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -16.6199,
+          15.1462
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "generator": "gem_178_Sheikh_Mohamed_Bin_Zayed_solar_farm",
+        "p_nom_mw": 30.0,
+        "carrier": "solar",
+        "country": "TG",
+        "sub_network": "6"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          1.1384,
+          9.0334
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "generator": "gem_179_Sheikh_Mohamed_Bin_Zayed_solar_farm",
+        "p_nom_mw": 20.0,
+        "carrier": "solar",
+        "country": "TG",
+        "sub_network": "6"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          1.1384,
+          9.0334
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "generator": "gem_181_Zagtouli_solar_farm",
+        "p_nom_mw": 13.0,
+        "carrier": "solar",
+        "country": "BF",
+        "sub_network": "0"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -1.6401,
+          12.3102
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "generator": "gem_182_Savanes_solar_project",
+        "p_nom_mw": 19.7,
+        "carrier": "solar",
+        "country": "CI",
+        "sub_network": "0"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -6.4989,
+          9.56
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "generator": "gem_183_Banda_District_solar_project",
+        "p_nom_mw": 1.7,
+        "carrier": "solar",
+        "country": "GH",
+        "sub_network": "0"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -2.2325,
+          8.2768
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "generator": "gem_184_Bui_Hydro_Dam_solar_farm",
+        "p_nom_mw": 5.0,
+        "carrier": "solar",
+        "country": "GH",
+        "sub_network": "0"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -0.2012,
+          5.6106
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "generator": "gem_185_Ejisu_Municipal_District_solar_project",
+        "p_nom_mw": 1.7,
+        "carrier": "solar",
+        "country": "GH",
+        "sub_network": "0"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -1.5099,
+          6.6988
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "generator": "gem_186_Kaleo_solar_project",
+        "p_nom_mw": 13.0,
+        "carrier": "solar",
+        "country": "GH",
+        "sub_network": "0"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -2.5341,
+          10.1704
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "generator": "gem_187_Kaleo_solar_project",
+        "p_nom_mw": 15.0,
+        "carrier": "solar",
+        "country": "GH",
+        "sub_network": "0"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -2.5341,
+          10.1704
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "generator": "gem_188_Kassena-Nankana_Municipal_District_solar",
+        "p_nom_mw": 2.8,
+        "carrier": "solar",
+        "country": "GH",
+        "sub_network": "0"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -1.06,
+          10.8789
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "generator": "gem_189_Lawra_solar_project",
+        "p_nom_mw": 6.5,
+        "carrier": "solar",
+        "country": "GH",
+        "sub_network": "0"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -2.7196,
+          10.4201
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "generator": "gem_190_Nadowli-Kaleo_District_solar_project",
+        "p_nom_mw": 5.8,
+        "carrier": "solar",
+        "country": "GH",
+        "sub_network": "0"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -2.5341,
+          10.1704
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "generator": "gem_191_Tema_Freezone_rooftop_solar",
+        "p_nom_mw": 16.8,
+        "carrier": "solar",
+        "country": "GH",
+        "sub_network": "0"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          0.0162,
+          5.6872
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "generator": "gem_192_Helios_Solar_solar_farm",
+        "p_nom_mw": 10.0,
+        "carrier": "solar",
+        "country": "GW",
+        "sub_network": "0"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -15.5926,
+          11.9312
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "generator": "gem_194_K\u00e9ni\u00e9ba_solar_project",
+        "p_nom_mw": 1.1,
+        "carrier": "solar",
+        "country": "ML",
+        "sub_network": "0"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -10.4313,
+          13.1993
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "generator": "gem_197_Dogondoutchi_solar_project",
+        "p_nom_mw": 2.0,
+        "carrier": "solar",
+        "country": "NE",
+        "sub_network": "0"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          3.1844,
+          13.044
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "generator": "gem_198_K\u00e9ita_solar_project",
+        "p_nom_mw": 2.5,
+        "carrier": "solar",
+        "country": "NE",
+        "sub_network": "5"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          5.5208,
+          13.9634
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "generator": "gem_199_Malbaza_solar_project",
+        "p_nom_mw": 6.0,
+        "carrier": "solar",
+        "country": "NE",
+        "sub_network": "5"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          5.5198,
+          13.9624
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "generator": "gem_200_Bayero_University_(ECOWAS)_solar_farm",
+        "p_nom_mw": 7.9,
+        "carrier": "solar",
+        "country": "NG",
+        "sub_network": "0"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          8.4771,
+          11.9298
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "generator": "gem_201_Bayero_University_Kano_solar_project",
+        "p_nom_mw": 3.5,
+        "carrier": "solar",
+        "country": "NG",
+        "sub_network": "0"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          8.4761,
+          11.9288
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "generator": "gem_202_Dundaye_Wamako_solar_project",
+        "p_nom_mw": 2.7,
+        "carrier": "solar",
+        "country": "NG",
+        "sub_network": "0"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          5.2071,
+          13.0283
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "generator": "gem_203_Gurara_solar_project",
+        "p_nom_mw": 8.6,
+        "carrier": "solar",
+        "country": "NG",
+        "sub_network": "0"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          7.2225,
+          9.1699
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "generator": "gem_204_Kyarama_Ringim_solar_project",
+        "p_nom_mw": 1.9,
+        "carrier": "solar",
+        "country": "NG",
+        "sub_network": "0"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          8.6044,
+          12.0154
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "generator": "gem_205_Markurdi_solar_project",
+        "p_nom_mw": 4.0,
+        "carrier": "solar",
+        "country": "NG",
+        "sub_network": "0"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          8.5571,
+          7.7431
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "generator": "gem_206_Dakar_Region_solar_project_I",
+        "p_nom_mw": 1.5,
+        "carrier": "solar",
+        "country": "SN",
+        "sub_network": "0"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -17.271,
+          14.7271
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "generator": "gem_207_Dakar_Region_solar_project_II",
+        "p_nom_mw": 6.5,
+        "carrier": "solar",
+        "country": "SN",
+        "sub_network": "0"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -17.271,
+          14.7271
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "generator": "gem_208_Rufisque_solar_project",
+        "p_nom_mw": 8.9,
+        "carrier": "solar",
+        "country": "SN",
+        "sub_network": "0"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -17.271,
+          14.7271
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "generator": "gem_209_Senegal_solar_project",
+        "p_nom_mw": 3.4,
+        "carrier": "solar",
+        "country": "SN",
+        "sub_network": "0"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -15.4664,
+          16.5112
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "generator": "gem_210_Bo-Kenema_solar_farm",
+        "p_nom_mw": 5.0,
+        "carrier": "solar",
+        "country": "SL",
+        "sub_network": "7"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -12.2339,
+          8.7136
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "generator": "gem_211_Bonthe_District_solar_project",
+        "p_nom_mw": 8.8,
+        "carrier": "solar",
+        "country": "SL",
+        "sub_network": "7"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -13.2492,
+          8.4899
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "generator": "gem_212_Newton_SL_solar_project",
+        "p_nom_mw": 6.0,
+        "carrier": "solar",
+        "country": "SL",
+        "sub_network": "7"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -13.2492,
+          8.4899
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "generator": "gem_213_Port_Loko_District_solar_project",
+        "p_nom_mw": 1.0,
+        "carrier": "solar",
+        "country": "SL",
+        "sub_network": "7"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -13.2492,
+          8.4899
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "generator": "gem_214_Kara_Kozah_solar_project",
+        "p_nom_mw": 2.4,
+        "carrier": "solar",
+        "country": "TG",
+        "sub_network": "0"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          1.2231,
+          9.5247
+        ]
+      }
+    }
+  ]
+}

@@ -1,0 +1,5 @@
+network,n_buses,n_lines,n_transformers,pypsa_sub_networks,components_lines_only,components_lines_plus_xfmr
+tam_elec_nc,525,552,95,14,67,14
+tam_final_wapp,525,552,95,14,67,14
+study_wapp_elec,525,552,95,14,67,14
+tam_elec_s150,150,183,0,6,6,6

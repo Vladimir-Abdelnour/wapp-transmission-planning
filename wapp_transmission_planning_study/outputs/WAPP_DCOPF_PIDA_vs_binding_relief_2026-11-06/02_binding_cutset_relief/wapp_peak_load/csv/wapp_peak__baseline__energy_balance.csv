@@ -1,0 +1,2 @@
+sn0_load_mw,sn0_gen_capacity_mw,sn0_min_shed_mw,dispatch_shed_mw,sn0_served_mw,sn0_unconstrained_shed_mw,balance_residual_mw,n_local_bound_violations,primary_shed_mw
+15827.521996643685,31622.66687898089,1111.7444325747833,1111.7944325747835,14715.777564068901,0.0,-5.4569682106375694e-12,0,1111.7444325747833

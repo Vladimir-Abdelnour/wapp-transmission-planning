@@ -1,0 +1,7 @@
+load_dataset,load_total_mw,sn0_load_mw,scenario,scenario_label,mean_line_utilization,max_line_loading,n_lines_congested_gt_85pct,pct_lines_congested_gt_85pct,n_lines_overloaded_gt_100pct,pct_lines_overloaded_gt_100pct,sn0_min_shed_mw,sn0_unconstrained_shed_mw,opf_converged,n_sn0_lines,case_id
+pypsa,29781.525257416833,28004.047975334834,baseline,Baseline (no project),0.4270412714197545,1.0,98,18.455743879472692,0,0.0,11358.397241669543,0.0,True,531,gen_gem__load_pypsa__tx_baseline__constrained
+pypsa,29781.525257416833,28004.047975334834,ci_ghana,CI–Ghana,0.4257477968476281,1.0,97,18.267419962335214,0,0.0,11358.397241669543,0.0,True,531,gen_gem__load_pypsa__tx_ci_ghana__constrained
+pypsa,29781.525257416833,28004.047975334834,ghana_togo_benin,Ghana–Togo–Benin,0.4170458198024501,1.0,98,18.455743879472692,0,0.0,11358.538634698069,0.0,True,531,gen_gem__load_pypsa__tx_ghana_togo_benin__constrained
+pypsa,29781.525257416833,28004.047975334834,nigeria_niger_benin_togo_burkina,Niger–Benin–Togo–Burkina Faso,0.4189074557771921,1.0,106,19.88742964352721,0,0.0,10307.551700214255,0.0,True,533,gen_gem__load_pypsa__tx_nigeria_niger_benin_togo_burkina__constrained
+pypsa,29781.525257416833,28004.047975334834,clsg,CLSG,0.4235850143576614,1.0,95,17.890772128060263,0,0.0,11358.397241669543,0.0,True,531,gen_gem__load_pypsa__tx_clsg__constrained
+pypsa,29781.525257416833,28004.047975334834,all_upgrades,All upgrades,0.4182002126263158,1.0,100,18.76172607879925,0,0.0,10314.824101098371,0.0,True,533,gen_gem__load_pypsa__tx_all_upgrades__constrained

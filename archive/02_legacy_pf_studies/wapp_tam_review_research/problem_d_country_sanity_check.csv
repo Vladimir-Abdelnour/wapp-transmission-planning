@@ -1,0 +1,15 @@
+country,masterplan_mw,pypsa_native_mw,external_peak_mw_if_found,external_source,flag
+Benin,,,,,REPO_INPUT_UNAVAILABLE
+Burkina Faso,,,,,REPO_INPUT_UNAVAILABLE; supplied scale factor D1/D0 ~0.11 suggests native allocation needs sanity review
+Côte d'Ivoire,,,,,REPO_INPUT_UNAVAILABLE
+The Gambia,,,,,REPO_INPUT_UNAVAILABLE
+Ghana,,,,,REPO_INPUT_UNAVAILABLE
+Guinea,,,829,https://edg.com.gn/wp-content/uploads/2025/07/2024_Rapport-Annuel-A4.pdf,HIGH: supplied D1/D0 scale factor ~0.10; compare exact model MW to 829 MW served peak before accepting native total
+Guinea-Bissau,,,23-25,https://documents1.worldbank.org/curated/en/099648212012363315/pdf/IDU178756441176ad143af18dbe1a2eb6ca2b3ef.pdf,SEVERE: supplied D1/D0 scale factor ~0.03 (~32x native/MP); real served peak ~24 MW and access 40.5%
+Liberia,,,94 LEC; +5.5 JEP; +0.052 TEC,https://www.lerc.gov.lr/pg_img/LERC_Annual_Report_2024_Final.pdf,SEVERE: supplied D1/D0 scale factor ~0.05; external served peak is about 100 MW across listed operators
+Mali,,,,,REPO_INPUT_UNAVAILABLE; supplied D1/D0 scale factor ~0.19 suggests review
+Niger,,,,,REPO_INPUT_UNAVAILABLE
+Nigeria,,,5801.84 transmitted peak,https://www.tcnnews.ng/2025/04/tcn-records-peak-transmission-of.html,"CHECK: served/transmitted peak is a lower operational benchmark, not unconstrained demand; also inspect bus-level concentration such as Iseyin"
+Senegal,,,,,REPO_INPUT_UNAVAILABLE
+Sierra Leone,,,,,REPO_INPUT_UNAVAILABLE
+Togo,,,,,REPO_INPUT_UNAVAILABLE

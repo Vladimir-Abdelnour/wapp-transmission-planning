@@ -1,0 +1,820 @@
+{
+  "case_id": "gen_gem__load_masterplan__tx_nigeria_niger_benin_togo_burkina__constrained",
+  "generation_dataset": "gem",
+  "load_dataset": "masterplan",
+  "transmission_scenario": "nigeria_niger_benin_togo_burkina",
+  "base_network": "wapp_dc_pf_study/outputs_opf_decomposition/processed/base_elec.nc",
+  "peak_snapshot": "2013-03-16 18:00:00",
+  "is_primary_case": false,
+  "steps": [
+    "network_physics",
+    "generation",
+    "load",
+    "transmission",
+    "hydro",
+    "disable_extendability",
+    "reactive_defaults",
+    "load_shedding",
+    "dispatch",
+    "slack_pv",
+    "validate"
+  ],
+  "diffs": {
+    "transmission": {
+      "type": "bundle",
+      "steps": [
+        {
+          "type": "voltage_upgrade",
+          "replaced_lines": [
+            "31",
+            "141",
+            "142"
+          ],
+          "new_lines": [
+            "552",
+            "553",
+            "554"
+          ],
+          "new_buses": [
+            "525",
+            "526",
+            "527",
+            "528",
+            "529"
+          ],
+          "new_transformers": [
+            "transf_11-525",
+            "transf_245-526",
+            "transf_169-527",
+            "transf_172-528",
+            "transf_72-529"
+          ],
+          "x_before": {
+            "31": 46.71283420135267,
+            "141": 43.341881453727474,
+            "142": 43.516280316822495
+          },
+          "x_after": {
+            "31": 38.68406582299518,
+            "141": 35.892495578868065,
+            "142": 36.036919637368634
+          },
+          "s_nom_before": {
+            "31": 147.4668057564142,
+            "141": 147.4668057564142,
+            "142": 147.4668057564142
+          },
+          "s_nom_after": {
+            "31": 1106.0010431731066,
+            "141": 1106.0010431731066,
+            "142": 1106.0010431731066
+          },
+          "hv_bus_of": {
+            "11": "525",
+            "245": "526",
+            "169": "527",
+            "172": "528",
+            "72": "529"
+          }
+        },
+        {
+          "type": "add_tie_lines",
+          "new_lines": [
+            "tie_BF_NE",
+            "tie_NE_BJ"
+          ],
+          "new_buses": [
+            "530"
+          ],
+          "new_transformers": [
+            "transf_224-530"
+          ],
+          "params": {
+            "tie_BF_NE": {
+              "bus0": "526",
+              "bus1": "527",
+              "length_km": 422.46997142063503,
+              "v_nom": 330.0,
+              "line_type": "Al/St 240/40 3-bundle 300.0",
+              "num_parallel": 1.0,
+              "x": 111.9545424264683,
+              "s_nom_mva": 1106.0010431731066
+            },
+            "tie_NE_BJ": {
+              "bus0": "528",
+              "bus1": "530",
+              "length_km": 401.13189498003635,
+              "v_nom": 330.0,
+              "line_type": "Al/St 240/40 3-bundle 300.0",
+              "num_parallel": 1.0,
+              "x": 106.29995216970964,
+              "s_nom_mva": 1106.0010431731066
+            }
+          },
+          "hv_bus_of": {
+            "11": "525",
+            "245": "526",
+            "169": "527",
+            "172": "528",
+            "72": "529",
+            "526": "526",
+            "527": "527",
+            "528": "528",
+            "224": "530"
+          }
+        }
+      ]
+    }
+  },
+  "evidence": [
+    {
+      "tag": "fact_from_source",
+      "statement": "OSM num_parallel remapped 3\u21921, 6\u21922; s_nom scaled by N_new/N_old because PyPSA 0.35.2 calculate_dependent_values() updates x,r but leaves pre-set s_nom unchanged. Stochastic s_nom_max = |flow|/\u03b2 is not applied.",
+      "source": "model_inputs_bundle/network_params_comparison.md",
+      "unresolved": null
+    },
+    {
+      "tag": "fact_from_source",
+      "statement": "GEM custom_powerplants.csv replaces ordinary generators; storage retained.",
+      "source": "wapp_dc_pf_study/data/custom_powerplants.csv",
+      "unresolved": null
+    },
+    {
+      "tag": "notebook_inherited",
+      "statement": "Nearest in-country bus \u2264150 km assignment inherited from corrected WAPP study (not the paper's Sadeghian statistical assignment).",
+      "source": null,
+      "unresolved": null
+    },
+    {
+      "tag": "assumption_missing_data",
+      "statement": "Marginal costs: VRE/hydro=0.0, other=50.0 \u20ac/MWh (study convention).",
+      "source": null,
+      "unresolved": null
+    },
+    {
+      "tag": "paper_definition",
+      "statement": "Country peaks from ECOWAS/WAPP Master Plan Vol.1 Table 1 (2018 potential peak).",
+      "source": "wapp_dc_pf_study/data/national_peak_mw.yaml",
+      "unresolved": null
+    },
+    {
+      "tag": "notebook_inherited",
+      "statement": "Within-country spatial shares preserved from PyPSA-Earth (corrected-study method).",
+      "source": null,
+      "unresolved": null
+    },
+    {
+      "tag": "paper_definition",
+      "statement": "PIDA project: 330 kV Nigeria \u2013 Niger \u2013 Benin/Togo \u2013 Burkina Faso Interconnection Project",
+      "source": "https://www.afdb.org/en/topics-and-sectors/initiatives-partnerships/pida/330-kv-nigeria-niger-benin-togo-burkina-faso-interconnection-project",
+      "unresolved": null
+    },
+    {
+      "tag": "notebook_inherited",
+      "statement": "Implementation type=bundle, represents=mixed (from corrected wapp_projects.yaml; GH\u2013TG\u2013BJ excludes notebook lines 527/467 west of Tema).",
+      "source": "wapp_dc_pf_study/data/wapp_projects.yaml",
+      "unresolved": null
+    },
+    {
+      "tag": "assumption_missing_data",
+      "statement": "Hydro storage_units replaced by 20 hydro_disp_* generators at opportunity_cost=0.0 \u20ac/MWh. Storage is inactive in LPF; this mode removes the slack-artifact of undelivered hydro capacity.",
+      "source": null,
+      "unresolved": null
+    },
+    {
+      "tag": "assumption_missing_data",
+      "statement": "Load q_set synthesized at pf=0.95 because elec.nc q_set was empty.",
+      "source": null,
+      "unresolved": null
+    },
+    {
+      "tag": "assumption_missing_data",
+      "statement": "Generator q_min/q_max set to \u00b10.3\u00b7p_nom (missing in source).",
+      "source": null,
+      "unresolved": null
+    }
+  ],
+  "network_physics": {
+    "correct_num_parallel": true,
+    "remap": [
+      "3->1",
+      "6->2"
+    ],
+    "counts_before": {
+      "3": 263,
+      "1": 170,
+      "6": 119
+    },
+    "counts_after": {
+      "1": 433,
+      "2": 119
+    },
+    "unique_after": [
+      1.0,
+      2.0
+    ],
+    "s_nom_total_mva_before": 711177.6626974125,
+    "s_nom_total_mva_after": 269977.088984097,
+    "n_lines_remapped": 382,
+    "n_lines": 552,
+    "evidence": [
+      {
+        "tag": "fact_from_source",
+        "statement": "OSM num_parallel remapped 3\u21921, 6\u21922; s_nom scaled by N_new/N_old because PyPSA 0.35.2 calculate_dependent_values() updates x,r but leaves pre-set s_nom unchanged. Stochastic s_nom_max = |flow|/\u03b2 is not applied.",
+        "source": "model_inputs_bundle/network_params_comparison.md",
+        "unresolved": null
+      }
+    ]
+  },
+  "generation": {
+    "dataset": "gem",
+    "evidence": [
+      {
+        "tag": "fact_from_source",
+        "statement": "GEM custom_powerplants.csv replaces ordinary generators; storage retained.",
+        "source": "wapp_dc_pf_study/data/custom_powerplants.csv",
+        "unresolved": null
+      },
+      {
+        "tag": "notebook_inherited",
+        "statement": "Nearest in-country bus \u2264150 km assignment inherited from corrected WAPP study (not the paper's Sadeghian statistical assignment).",
+        "source": null,
+        "unresolved": null
+      },
+      {
+        "tag": "assumption_missing_data",
+        "statement": "Marginal costs: VRE/hydro=0.0, other=50.0 \u20ac/MWh (study convention).",
+        "source": null,
+        "unresolved": null
+      }
+    ],
+    "p_nom_mw_before": 24101.510576389977,
+    "storage_p_nom_mw": 6313.5668789808915,
+    "n_generators_before": 1566,
+    "n_assigned": 210,
+    "n_skipped": 5,
+    "skipped_sample": [
+      {
+        "name": "Essakane Gold Mine power station",
+        "reason": "nearest bus 162.8 km > 150.0"
+      },
+      {
+        "name": "Essakane solar project",
+        "reason": "nearest bus 280.8 km > 150.0"
+      },
+      {
+        "name": "Ansongo Ansongo Cercle solar project",
+        "reason": "nearest bus 742.0 km > 150.0"
+      },
+      {
+        "name": "Nara Nara Cercle solar project",
+        "reason": "nearest bus 226.2 km > 150.0"
+      },
+      {
+        "name": "Bilma solar project",
+        "reason": "nearest bus 565.8 km > 150.0"
+      }
+    ],
+    "p_nom_mw_after": 25716.6,
+    "gem_assigned_mw": 25716.600000000002
+  },
+  "load": {
+    "dataset": "masterplan",
+    "snapshot": "2013-03-16 18:00:00",
+    "load_mw_before": 29781.525257416833,
+    "evidence": [
+      {
+        "tag": "paper_definition",
+        "statement": "Country peaks from ECOWAS/WAPP Master Plan Vol.1 Table 1 (2018 potential peak).",
+        "source": "wapp_dc_pf_study/data/national_peak_mw.yaml",
+        "unresolved": null
+      },
+      {
+        "tag": "notebook_inherited",
+        "statement": "Within-country spatial shares preserved from PyPSA-Earth (corrected-study method).",
+        "source": null,
+        "unresolved": null
+      }
+    ],
+    "load_mw_after": 15242.000000000002,
+    "scale_by_country": {
+      "NG": 1.116508957787552,
+      "GN": 0.10033526055690072,
+      "GH": 0.7109006751213715,
+      "ML": 0.18539735718777914,
+      "BF": 0.1085921363924123,
+      "GW": 0.03096088388119858,
+      "LR": 0.05339440567647382,
+      "CI": 0.7201882671449678,
+      "SN": 0.7274764152617709,
+      "SL": 0.5828947857441769,
+      "BJ": 0.8015624524473596,
+      "TG": 0.7724002632656327,
+      "NE": 0.9805488331611051
+    },
+    "by_country_mw": {
+      "NG": 8250.0,
+      "GH": 2225.0,
+      "CI": 1420.0000000000002,
+      "SN": 656.0000000000001,
+      "ML": 568.0,
+      "GN": 421.0,
+      "SL": 362.0,
+      "BF": 318.0,
+      "NE": 304.0,
+      "BJ": 276.0,
+      "TG": 253.0,
+      "LR": 110.99999999999999,
+      "GW": 77.99999999999999
+    },
+    "source": "WAPP/ECOWAS Revised Master Plan Vol.1 Table 1 (2018 potential peak)"
+  },
+  "hydro": {
+    "treatment": "dispatch_generators",
+    "n_units": 20,
+    "p_nom_mw": 6313.5668789808915,
+    "opportunity_cost_eur_per_mwh": 0.0,
+    "n_dispatch_generators": 20,
+    "dispatch_generators": [
+      "hydro_disp_0 hydro",
+      "hydro_disp_1 hydro",
+      "hydro_disp_3 hydro",
+      "hydro_disp_4 hydro",
+      "hydro_disp_5 hydro",
+      "hydro_disp_6 hydro",
+      "hydro_disp_7 hydro",
+      "hydro_disp_9 hydro",
+      "hydro_disp_10 hydro",
+      "hydro_disp_11 hydro",
+      "hydro_disp_12 hydro",
+      "hydro_disp_13 hydro",
+      "hydro_disp_14 hydro",
+      "hydro_disp_20 hydro",
+      "hydro_disp_29 hydro",
+      "hydro_disp_30 hydro",
+      "hydro_disp_31 hydro",
+      "hydro_disp_32 hydro",
+      "hydro_disp_33 hydro",
+      "hydro_disp_34 hydro"
+    ],
+    "energy_constraint_note": "Hydro converted to dispatchable generators (storage_units removed). marginal_cost=0.0 \u20ac/MWh (matches VRE). No reservoir energy limit; units join proportional p_set dispatch and DC OPF.",
+    "evidence": [
+      {
+        "tag": "assumption_missing_data",
+        "statement": "Hydro storage_units replaced by 20 hydro_disp_* generators at opportunity_cost=0.0 \u20ac/MWh. Storage is inactive in LPF; this mode removes the slack-artifact of undelivered hydro capacity.",
+        "source": null,
+        "unresolved": null
+      }
+    ]
+  },
+  "dispatch": {
+    "subnetworks": [
+      {
+        "sub_network": "0",
+        "n_buses": 496,
+        "load_mw": 14080.892647847188,
+        "gen_cap_mw": 31288.50382165605,
+        "storage_cap_mw": 0.0,
+        "imbalance_mw": -17207.611173808862,
+        "shedding_mw": 0.0
+      },
+      {
+        "sub_network": "1",
+        "n_buses": 1,
+        "load_mw": 31.86693671933004,
+        "gen_cap_mw": 0.0,
+        "storage_cap_mw": 0.0,
+        "imbalance_mw": 31.86693671933004,
+        "shedding_mw": 31.86693671933004
+      },
+      {
+        "sub_network": "2",
+        "n_buses": 2,
+        "load_mw": 148.9462311262488,
+        "gen_cap_mw": 369.0,
+        "storage_cap_mw": 0.0,
+        "imbalance_mw": -220.0537688737512,
+        "shedding_mw": 0.0
+      },
+      {
+        "sub_network": "3",
+        "n_buses": 1,
+        "load_mw": 295.465065385999,
+        "gen_cap_mw": 0.0,
+        "storage_cap_mw": 0.0,
+        "imbalance_mw": 295.465065385999,
+        "shedding_mw": 295.465065385999
+      },
+      {
+        "sub_network": "4",
+        "n_buses": 3,
+        "load_mw": 93.86604773557698,
+        "gen_cap_mw": 0.0,
+        "storage_cap_mw": 0.0,
+        "imbalance_mw": 93.86604773557698,
+        "shedding_mw": 93.86604773557698
+      },
+      {
+        "sub_network": "5",
+        "n_buses": 2,
+        "load_mw": 31.726828814064017,
+        "gen_cap_mw": 38.5,
+        "storage_cap_mw": 0.0,
+        "imbalance_mw": -6.773171185935983,
+        "shedding_mw": 0.0
+      },
+      {
+        "sub_network": "6",
+        "n_buses": 1,
+        "load_mw": 28.561699845413127,
+        "gen_cap_mw": 50.0,
+        "storage_cap_mw": 0.0,
+        "imbalance_mw": -21.438300154586873,
+        "shedding_mw": 0.0
+      },
+      {
+        "sub_network": "7",
+        "n_buses": 5,
+        "load_mw": 156.44918203031224,
+        "gen_cap_mw": 264.1630573248408,
+        "storage_cap_mw": 0.0,
+        "imbalance_mw": -107.71387529452855,
+        "shedding_mw": 0.0
+      },
+      {
+        "sub_network": "8",
+        "n_buses": 5,
+        "load_mw": 33.130600782402006,
+        "gen_cap_mw": 0.0,
+        "storage_cap_mw": 0.0,
+        "imbalance_mw": 33.130600782402006,
+        "shedding_mw": 33.130600782402006
+      },
+      {
+        "sub_network": "9",
+        "n_buses": 4,
+        "load_mw": 82.12968706467574,
+        "gen_cap_mw": 0.0,
+        "storage_cap_mw": 0.0,
+        "imbalance_mw": 82.12968706467574,
+        "shedding_mw": 82.12968706467574
+      },
+      {
+        "sub_network": "10",
+        "n_buses": 4,
+        "load_mw": 188.10933042740578,
+        "gen_cap_mw": 20.0,
+        "storage_cap_mw": 0.0,
+        "imbalance_mw": 168.10933042740578,
+        "shedding_mw": 168.10933042740578
+      },
+      {
+        "sub_network": "11",
+        "n_buses": 4,
+        "load_mw": 42.01119938116407,
+        "gen_cap_mw": 0.0,
+        "storage_cap_mw": 0.0,
+        "imbalance_mw": 42.01119938116407,
+        "shedding_mw": 42.01119938116407
+      },
+      {
+        "sub_network": "12",
+        "n_buses": 1,
+        "load_mw": 3.663499592036215,
+        "gen_cap_mw": 0.0,
+        "storage_cap_mw": 0.0,
+        "imbalance_mw": 3.663499592036215,
+        "shedding_mw": 3.663499592036215
+      },
+      {
+        "sub_network": "13",
+        "n_buses": 2,
+        "load_mw": 25.181043248183897,
+        "gen_cap_mw": 0.0,
+        "storage_cap_mw": 0.0,
+        "imbalance_mw": 25.181043248183897,
+        "shedding_mw": 25.181043248183897
+      }
+    ],
+    "total_load_mw": 15242.000000000002,
+    "total_dispatch_mw": 14466.576589663227,
+    "total_shedding_mw": 775.4234103367737,
+    "total_storage_cap_mw": 0.0,
+    "n_hydro_disp": 20,
+    "hydro_disp_p_nom_mw": 6313.5668789808915
+  },
+  "slack_pv": {
+    "slacks": [
+      {
+        "sub_network": "0",
+        "generator": "gem_4_Aksombo_hydroelectric_plant"
+      },
+      {
+        "sub_network": "1",
+        "generator": "load_shedding_23"
+      },
+      {
+        "sub_network": "2",
+        "generator": "gem_65_ALSCON_Smelter_power_plant"
+      },
+      {
+        "sub_network": "3",
+        "generator": "load_shedding_102"
+      },
+      {
+        "sub_network": "4",
+        "generator": "load_shedding_120"
+      },
+      {
+        "sub_network": "5",
+        "generator": "gem_134_Badaguichiri_Cement_Plant_power_station"
+      },
+      {
+        "sub_network": "6",
+        "generator": "gem_178_Sheikh_Mohamed_Bin_Zayed_solar_farm"
+      },
+      {
+        "sub_network": "7",
+        "generator": "gem_131_Do\u011fan_Bey_PowerShip_power_station"
+      },
+      {
+        "sub_network": "8",
+        "generator": "load_shedding_483"
+      },
+      {
+        "sub_network": "9",
+        "generator": "load_shedding_486"
+      },
+      {
+        "sub_network": "10",
+        "generator": "gem_168_Snake_Island_Integrated_Free_Zone_solar_"
+      },
+      {
+        "sub_network": "11",
+        "generator": "load_shedding_369"
+      },
+      {
+        "sub_network": "12",
+        "generator": "load_shedding_386"
+      },
+      {
+        "sub_network": "13",
+        "generator": "load_shedding_407"
+      }
+    ],
+    "pv": [
+      "gem_0_Buyo_hydroelectric_plant",
+      "gem_1_Kossou_hydroelectric_plant",
+      "gem_2_Soubre_hydroelectric_plant",
+      "gem_3_Taabo_hydroelectric_plant",
+      "gem_5_Bui_hydroelectric_plant",
+      "gem_6_Kpong_hydroelectric_plant",
+      "gem_7_Garafiri_hydroelectric_plant",
+      "gem_8_Kaleta_hydroelectric_plant",
+      "gem_9_Souapiti_hydroelectric_plant",
+      "gem_10_Mount_Coffee_hydroelectric_plant",
+      "gem_11_Gouina_hydroelectric_plant",
+      "gem_12_Manantali_hydroelectric_plant",
+      "gem_13_Jebba_hydroelectric_plant",
+      "gem_14_Kainji_hydroelectric_plant",
+      "gem_15_Shiroro_hydroelectric_plant",
+      "gem_16_Zungeru_hydroelectric_plant",
+      "gem_18_Maria_Gleta_power_station_I",
+      "gem_20_Komsilga_power_plant",
+      "gem_21_Kossodo_power_plant",
+      "gem_22_Agrekko_Vridi_power_station",
+      "gem_23_Agrekko_Vridi_power_station",
+      "gem_24_Azito_power_plant",
+      "gem_25_Azito_power_plant",
+      "gem_26_Ciprel_power_station",
+      "gem_27_Ciprel_power_station",
+      "gem_28_Aksa_Ghana_HFO_power_plant",
+      "gem_29_Amandi_power_station",
+      "gem_30_Bridge_power_station",
+      "gem_31_Karpowership_(Ghana)_Osman_Khan_power_st",
+      "gem_32_Kpone_IPP_(KIPP)_power_station",
+      "gem_33_Kpone_Thermal_power_plant",
+      "gem_34_Kpone_Thermal_power_plant",
+      "gem_35_Sunon_Asogli_power_station",
+      "gem_36_Sunon_Asogli_power_station",
+      "gem_37_Takoradi_(TAPCO)_1_Thermal_power_plant",
+      "gem_38_Takoradi_(TAPCO)_3_Thermal_power_plant",
+      "gem_39_Takoradi_(TICO)_Thermal_power_plant",
+      "gem_40_Tema_CENIT_Thermal_power_plant_(TCTPP)",
+      "gem_41_Tema_Thermal_Power_Complex",
+      "gem_42_Tema_Thermal_Power_Complex",
+      "gem_43_Kip\u00e9_power_plant",
+      "gem_44_T\u00e8-Power_power_plant",
+      "gem_45_Fekola_Mine_power_station",
+      "gem_46_Kayes_power_station",
+      "gem_47_Sirakoro_power_station",
+      "gem_48_Gorou_Banda_power_plant",
+      "gem_49_Niamey_Issoufou_power_station",
+      "gem_50_Afam_(FIPL)_power_station",
+      "gem_51_Afam_(FIPL)_power_station",
+      "gem_52_Afam_IV_power_station",
+      "gem_53_Afam_IV_power_station",
+      "gem_54_Afam_IV_power_station",
+      "gem_55_Afam_IV_power_station",
+      "gem_56_Afam_IV_power_station",
+      "gem_57_Afam_IV_power_station",
+      "gem_58_Afam_V_power_station",
+      "gem_59_Afam_V_power_station",
+      "gem_60_Afam_VI_power_station",
+      "gem_61_Alaoji_power_station",
+      "gem_62_Alaoji_power_station",
+      "gem_63_Alaoji_power_station",
+      "gem_64_Alaoji_power_station",
+      "gem_67_Asco_power_station",
+      "gem_68_Asco_power_station",
+      "gem_69_Azura-Edo_IPP_power_station",
+      "gem_70_Azura-Edo_IPP_power_station",
+      "gem_71_Azura-Edo_IPP_power_station",
+      "gem_72_Bonny_Island_LNG_power_plant",
+      "gem_73_Bonny_Island_LNG_power_plant",
+      "gem_74_Calabar_power_station",
+      "gem_75_Calabar_power_station",
+      "gem_76_Calabar_power_station",
+      "gem_77_Calabar_power_station",
+      "gem_78_Calabar_power_station",
+      "gem_79_Egbin_power_station",
+      "gem_80_Egbin_power_station",
+      "gem_81_Egbin_power_station",
+      "gem_82_Egbin_power_station",
+      "gem_83_Egbin_power_station",
+      "gem_84_Egbin_power_station",
+      "gem_85_Gbarain_Gas_Plant_power_station",
+      "gem_86_Gbarain_Gas_Plant_power_station",
+      "gem_87_Geregu_I_power_station",
+      "gem_88_Geregu_I_power_station",
+      "gem_89_Geregu_I_power_station",
+      "gem_90_Geregu_II_power_station",
+      "gem_91_Geregu_II_power_station",
+      "gem_92_Geregu_II_power_station",
+      "gem_96_Ihovbor_power_station",
+      "gem_97_Ihovbor_power_station",
+      "gem_98_Ihovbor_power_station",
+      "gem_99_Ihovbor_power_station",
+      "gem_100_Lekki_Refinery_power_station",
+      "gem_101_Maiduguri_power_plant",
+      "gem_102_Oando_Kwale_power_station",
+      "gem_103_Olorunsogo_II_power_station",
+      "gem_104_Olorunsogo_II_power_station",
+      "gem_105_Omoku-II_power_station",
+      "gem_106_Omoku-II_power_station",
+      "gem_107_Omotosho_II_power_station",
+      "gem_108_Omotosho_II_power_station",
+      "gem_109_Omotosho_II_power_station",
+      "gem_110_Omotosho_II_power_station",
+      "gem_111_Sapele_II_power_station",
+      "gem_112_Sapele_II_power_station",
+      "gem_113_Sapele_II_power_station",
+      "gem_114_Sapele_II_power_station",
+      "gem_115_Sapele_power_station",
+      "gem_116_Sapele_power_station",
+      "gem_117_Sapele_power_station",
+      "gem_118_Sapele_power_station",
+      "gem_119_Ughelli_power_station",
+      "gem_120_Ughelli_power_station",
+      "gem_121_Ughelli_power_station",
+      "gem_122_Ughelli_power_station",
+      "gem_123_Ughelli_power_station",
+      "gem_124_Ughelli_power_station",
+      "gem_125_Bel-Air_C6_power_station",
+      "gem_126_Cap_des_Biches_(engine)_power_station",
+      "gem_127_Karpowership_(Senegal)_Aysegul_Sultan_po",
+      "gem_128_Kounoune_power_station",
+      "gem_129_Malicounda_power_station",
+      "gem_130_Tob\u00e8ne_power_station",
+      "gem_132_K\u00e9k\u00e9li_Efficient_power_plant",
+      "gem_133_Lom\u00e9_Contour_power_station",
+      "gem_135_Gboko_Cement_power_station",
+      "gem_136_Ibese_Cement_power_station",
+      "gem_137_Ibese_Cement_power_station",
+      "gem_138_Ibese_Cement_power_station",
+      "gem_139_Obajana_Cement_power_station",
+      "gem_140_Obajana_Cement_power_station",
+      "gem_141_Obajana_Cement_power_station",
+      "gem_142_Gallen_Cement_power_station",
+      "gem_143_Sendou_power_station",
+      "gem_144_L\u00e9ona_wind_farm",
+      "gem_145_Taiba_N\u2019Diaye_wind_farm",
+      "gem_146_Taiba_N\u2019Diaye_wind_farm",
+      "gem_147_Taiba_N\u2019Diaye_wind_farm",
+      "gem_148_Katsina_wind_farm",
+      "gem_149_Illoulofin_Solar",
+      "gem_150_Kodeni_solar_farm",
+      "gem_151_Nagr\u00e9ongo_solar_farm",
+      "gem_152_P\u00e2_Solar_Mouhon_solar_farm",
+      "gem_153_Zagtouli_solar_farm",
+      "gem_154_Zano_solar_farm",
+      "gem_155_Zina_solar_farm",
+      "gem_156_Boundiali_solar_farm",
+      "gem_157_Blue_Power_Energy_solar_farm",
+      "gem_158_Bui_Floating_solar_farm",
+      "gem_159_Bui_solar_farm",
+      "gem_160_Bxc_Solar_Power_Station",
+      "gem_161_Dagbon_solar_farm",
+      "gem_162_Gomoa_Onyadze_solar_farm",
+      "gem_163_Akuo_Kita_solar_farm",
+      "gem_164_Fekola_Gold_Mine_solar_farm",
+      "gem_165_Loulo-Gounkoto_complex_solar_farm",
+      "gem_166_Loulo-Gounkoto_complex_solar_farm",
+      "gem_167_Gorou_Banda_solar_farm",
+      "gem_169_Bokhol_solar_farm",
+      "gem_170_Diass_solar_farm",
+      "gem_171_Kahone_Solaire_Sa_solar_farm",
+      "gem_172_Kahone_solar_farm",
+      "gem_173_Ka\u00e9l_solar_farm",
+      "gem_174_Malicounda_solar_farm",
+      "gem_175_Sakal_solar_farm",
+      "gem_176_Santhiou_M\u00e9kh\u00e9_solar_farm",
+      "gem_177_Ten_Merina_solar_farm",
+      "gem_181_Zagtouli_solar_farm",
+      "gem_182_Savanes_solar_project",
+      "gem_183_Banda_District_solar_project",
+      "gem_184_Bui_Hydro_Dam_solar_farm",
+      "gem_185_Ejisu_Municipal_District_solar_project",
+      "gem_186_Kaleo_solar_project",
+      "gem_187_Kaleo_solar_project",
+      "gem_188_Kassena-Nankana_Municipal_District_solar",
+      "gem_189_Lawra_solar_project",
+      "gem_190_Nadowli-Kaleo_District_solar_project",
+      "gem_191_Tema_Freezone_rooftop_solar",
+      "gem_192_Helios_Solar_solar_farm",
+      "gem_194_K\u00e9ni\u00e9ba_solar_project",
+      "gem_197_Dogondoutchi_solar_project",
+      "gem_200_Bayero_University_(ECOWAS)_solar_farm",
+      "gem_201_Bayero_University_Kano_solar_project",
+      "gem_202_Dundaye_Wamako_solar_project",
+      "gem_203_Gurara_solar_project",
+      "gem_204_Kyarama_Ringim_solar_project",
+      "gem_205_Markurdi_solar_project",
+      "gem_206_Dakar_Region_solar_project_I",
+      "gem_207_Dakar_Region_solar_project_II",
+      "gem_208_Rufisque_solar_project",
+      "gem_209_Senegal_solar_project",
+      "gem_214_Kara_Kozah_solar_project",
+      "hydro_disp_0 hydro",
+      "hydro_disp_1 hydro",
+      "hydro_disp_3 hydro",
+      "hydro_disp_4 hydro",
+      "hydro_disp_5 hydro",
+      "hydro_disp_6 hydro",
+      "hydro_disp_7 hydro",
+      "hydro_disp_9 hydro",
+      "hydro_disp_10 hydro",
+      "hydro_disp_11 hydro",
+      "hydro_disp_12 hydro",
+      "hydro_disp_14 hydro",
+      "hydro_disp_20 hydro",
+      "hydro_disp_29 hydro",
+      "hydro_disp_30 hydro",
+      "hydro_disp_31 hydro",
+      "hydro_disp_32 hydro",
+      "hydro_disp_33 hydro",
+      "hydro_disp_34 hydro",
+      "gem_66_ALSCON_Smelter_power_plant",
+      "gem_93_Ibom_power_station",
+      "gem_94_Ibom_power_station",
+      "gem_95_Ibom_power_station",
+      "load_shedding_331",
+      "load_shedding_492",
+      "gem_198_K\u00e9ita_solar_project",
+      "gem_199_Malbaza_solar_project",
+      "gem_179_Sheikh_Mohamed_Bin_Zayed_solar_farm",
+      "gem_17_Makeni_Bioethanol_Plant_power_station",
+      "gem_210_Bo-Kenema_solar_farm",
+      "gem_211_Bonthe_District_solar_project",
+      "gem_212_Newton_SL_solar_project",
+      "gem_213_Port_Loko_District_solar_project",
+      "hydro_disp_13 hydro",
+      "load_shedding_300",
+      "load_shedding_301",
+      "load_shedding_302",
+      "load_shedding_303",
+      "load_shedding_310",
+      "load_shedding_312",
+      "load_shedding_485",
+      "load_shedding_380",
+      "load_shedding_381",
+      "load_shedding_503",
+      "load_shedding_412"
+    ]
+  },
+  "validation": {
+    "n_buses": 531,
+    "n_lines": 554,
+    "n_transformers": 101,
+    "n_generators": 660,
+    "n_loads": 430,
+    "n_sub_networks": 14,
+    "issues": [],
+    "ok": true
+  },
+  "opf_decomposition": {
+    "constraint_mode": "constrained",
+    "opf_s_max_pu": 1.0,
+    "transmission_scenario": "nigeria_niger_benin_togo_burkina"
+  }
+}

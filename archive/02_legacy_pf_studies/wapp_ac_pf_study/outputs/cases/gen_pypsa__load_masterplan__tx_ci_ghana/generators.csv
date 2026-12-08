@@ -1,0 +1,1997 @@
+Generator,p_mw,q_mvar,p_nom,control,carrier
+C0,137.81517821609492,-26.144466747246504,226.0,PV,CCGT
+C1,312.2184568435425,-1.2809470916736284e+16,512.0,PV,CCGT
+C2,275.63035643218984,2185343171335.5923,452.0,PV,CCGT
+C3,38.61568955124969,0.0,189.0,PV,CCGT
+C4,344.5379455402374,-1.7092815489640428e+18,565.0,PV,CCGT
+C5,651.268187322077,-9.857776082845674e+17,1068.0,PV,CCGT
+C6,897.6280634251848,-1.2423405395658749e+17,1472.0,PV,CCGT
+C7,153.6700217276811,129.07763983517273,252.0,PV,CCGT
+C16,115.86231796928335,45535162749.37927,190.0,PV,CCGT
+C17,459.79046183599814,-430702069.00157607,754.0,PV,CCGT
+C20,365.8810041135264,-64.28698611299063,600.0,PV,CCGT
+C21,1058.615705235137,3.4726343177999354e+17,1736.0,Slack,CCGT
+C23,206.7227673241424,0.0,339.0,PV,CCGT
+C24,804.938209049758,258362167083991.0,1320.0,PV,CCGT
+C25,110.33054157499909,33.14267329713334,540.0,Slack,CCGT
+C26,434.7885932215738,3146551931.678515,713.0,PV,CCGT
+C29,56.48809353652536,-207191370869.82147,92.63354954442748,PV,oil
+C33,223.1874125092511,7134530470.063357,366.0,PV,CCGT
+C34,375.2716022224974,0.0,615.3994298748408,PV,CCGT
+C35,262.9640424332829,7.265872945380353e+17,431.2287975765309,PV,CCGT
+C37,54.78417550693392,0.0,89.83933282844391,PV,CCGT
+C40,239.9546887203706,-126030684095.86691,393.49627778858434,PV,CCGT
+C41,117.78597733990794,0.0,193.15456558115443,PV,CCGT
+C45,310.68451445088954,374073679704.45276,509.4845224943512,PV,oil
+C46,74.50647868943014,54.65905383667593,122.18149264668372,PV,CCGT
+C47,8.450373936281961,-14.232857508471756,26.52,PV,oil
+C48,24.69696777766303,441869042642.4314,40.5,PV,CCGT
+C49,11.9809223229337,-11.307148674073545,37.6,Slack,coal
+C51,60.126445009322836,-72.42008410530494,98.6,PV,oil
+C52,11.120953120030634,24.37347495581986,18.237,PV,oil
+C53,14.541330706818584,184624145.11139292,23.846,PV,oil
+C55,23.0,6.372383601566593,23.0,PV,oil
+C56,11.586231796928335,-1.242282849326731,19.0,PV,oil
+C57,199.40514724187187,1077996.7327439988,327.0,PV,oil
+C58,12.19603347045088,11677249015.470114,20.0,PV,oil
+C60,8.890908399958692,13.84143327234161,14.58,PV,oil
+C62,16.025587980172457,-18.491415522595542,26.28,PV,oil
+C63,9.366553705306275,5097.282140023391,15.36,PV,oil
+C65,39.027307105442816,-16.279276815671086,64.0,PV,oil
+C66,8.110362257849834,17.995275269743598,13.3,PV,oil
+C67,16.76954602186996,-39.80037039060344,27.5,PV,oil
+C68,35.709986001480175,0.0,58.56,PV,oil
+C69,6.402917571986712,0.0,10.5,PV,oil
+C70,10.104413730268554,-18.913463189914932,16.57,PV,oil
+C71,32.92929037021738,10.229624101320987,54.0,PV,oil
+C72,17.257387360687996,0.0,28.3,PV,CCGT
+C73,201.2345522624395,-2675849094.739288,330.0,PV,CCGT
+C75,30.03273242098529,-24.109488901386822,49.25,PV,oil
+C76,39.637108778965356,-13097397.90671648,65.0,PV,biomass
+C77,31.999999999999996,0.0,32.0,PV,biomass
+C78,123.78973972507643,0.0,203.0,PV,CCGT
+C79,67.07818408747984,0.0,110.0,PV,CCGT
+C80,237.82265267379213,-1968627806.0536504,390.0,PV,CCGT
+C81,281.7283731674153,0.0,462.0,PV,CCGT
+C82,109.76430123405792,1.6429831093385462e+17,180.0,PV,CCGT
+C83,118.30152466337354,0.0,194.0,PV,CCGT
+C84,235.38344597970197,104952.47993058077,386.0,PV,CCGT
+C85,574.4331764582364,0.0,942.0,PV,CCGT
+C86,274.4107530851448,0.0,450.0,PV,CCGT
+C87,143.30339327779785,0.0,235.0,PV,CCGT
+C88,39.637108778965356,0.0,65.0,PV,CCGT
+C89,134.15636817495968,0.0,220.0,PV,CCGT
+C90,213.4305857328904,0.0,350.0,PV,CCGT
+C91,30.4900836761272,85.05654929650944,50.0,PV,CCGT
+C92,73.17620082270528,-2.196177237709837,120.0,PV,CCGT
+C93,567.1155563759659,0.0,930.0,PV,CCGT
+C94,226.84622255038636,0.0,372.0,PV,CCGT
+C95,341.4889371726246,0.0,560.0,PV,CCGT
+C96,476.8649086946294,0.0,782.0,PV,CCGT
+C97,67.07818408747984,0.0,110.0,PV,CCGT
+C98,70.12719245509255,58340451.30888009,115.0,PV,CCGT
+C99,89.00000000000001,5.439396991914933,89.0,Slack,CCGT
+C100,18.29405020567632,-19.6551621455031,30.0,PV,coal
+C101,23.477364430617943,-2.3178202279000972e+16,38.5,PV,coal
+C102,67.68798576100238,-4854070904710.196,111.0,PV,coal
+C103,82.32322592554343,62.71836824206376,135.0,PV,coal
+C104,76.225209190318,0.0,125.0,PV,coal
+161 onwind,0.0,0.0,0.0,PQ,onwind
+162 onwind,0.0,0.0,0.0,PQ,onwind
+163 onwind,0.0,0.0,0.0,PQ,onwind
+164 onwind,0.0,0.0,0.0,PQ,onwind
+166 onwind,0.0,0.0,0.0,PQ,onwind
+167 onwind,0.0,0.0,0.0,PQ,onwind
+168 onwind,0.0,0.0,0.0,PQ,onwind
+170 onwind,0.0,0.0,0.0,PQ,onwind
+171 onwind,0.0,0.0,0.0,PQ,onwind
+173 onwind,0.0,0.0,0.0,PQ,onwind
+407 onwind,0.0,0.0,0.0,PQ,onwind
+408 onwind,0.0,0.0,0.0,PQ,onwind
+409 onwind,0.0,0.0,0.0,PQ,onwind
+411 onwind,0.0,0.0,0.0,PQ,onwind
+412 onwind,0.0,0.0,0.0,PQ,onwind
+174 onwind,0.0,0.0,0.0,PQ,onwind
+175 onwind,0.0,0.0,0.0,PQ,onwind
+176 onwind,0.0,0.0,0.0,PQ,onwind
+177 onwind,0.0,0.0,0.0,PQ,onwind
+178 onwind,0.0,0.0,0.0,PQ,onwind
+179 onwind,0.0,0.0,0.0,PQ,onwind
+181 onwind,0.0,0.0,0.0,PQ,onwind
+183 onwind,0.0,0.0,0.0,PQ,onwind
+352 onwind,0.0,0.0,0.0,PQ,onwind
+413 onwind,0.0,0.0,0.0,PQ,onwind
+414 onwind,0.0,0.0,0.0,PQ,onwind
+415 onwind,0.0,0.0,0.0,PQ,onwind
+416 onwind,0.0,0.0,0.0,PQ,onwind
+472 onwind,0.0,0.0,0.0,PQ,onwind
+514 onwind,0.0,0.0,0.0,PQ,onwind
+515 onwind,0.0,0.0,0.0,PQ,onwind
+516 onwind,0.0,0.0,0.0,PQ,onwind
+24 onwind,0.0,0.0,0.0,PQ,onwind
+26 onwind,0.0,0.0,0.0,PQ,onwind
+28 onwind,0.0,0.0,0.0,PQ,onwind
+29 onwind,0.0,0.0,0.0,PQ,onwind
+31 onwind,0.0,0.0,0.0,PQ,onwind
+33 onwind,0.0,0.0,0.0,PQ,onwind
+34 onwind,0.0,0.0,0.0,PQ,onwind
+36 onwind,0.0,0.0,0.0,PQ,onwind
+38 onwind,0.0,0.0,0.0,PQ,onwind
+40 onwind,0.0,0.0,0.0,PQ,onwind
+41 onwind,0.0,0.0,0.0,PQ,onwind
+42 onwind,0.0,0.0,0.0,PQ,onwind
+44 onwind,0.0,0.0,0.0,PQ,onwind
+45 onwind,0.0,0.0,0.0,PQ,onwind
+46 onwind,0.0,0.0,0.0,PQ,onwind
+48 onwind,0.0,0.0,0.0,PQ,onwind
+49 onwind,0.0,0.0,0.0,PQ,onwind
+51 onwind,0.0,0.0,0.0,PQ,onwind
+53 onwind,0.0,0.0,0.0,PQ,onwind
+54 onwind,0.0,0.0,0.0,PQ,onwind
+55 onwind,0.0,0.0,0.0,PQ,onwind
+56 onwind,0.0,0.0,0.0,PQ,onwind
+58 onwind,0.0,0.0,0.0,PQ,onwind
+60 onwind,0.0,0.0,0.0,PQ,onwind
+61 onwind,0.0,0.0,0.0,PQ,onwind
+62 onwind,0.0,0.0,0.0,PQ,onwind
+63 onwind,0.0,0.0,0.0,PQ,onwind
+64 onwind,0.0,0.0,0.0,PQ,onwind
+66 onwind,0.0,0.0,0.0,PQ,onwind
+67 onwind,0.0,0.0,0.0,PQ,onwind
+69 onwind,0.0,0.0,0.0,PQ,onwind
+70 onwind,0.0,0.0,0.0,PQ,onwind
+71 onwind,0.0,0.0,0.0,PQ,onwind
+72 onwind,0.0,0.0,0.0,PQ,onwind
+74 onwind,0.0,0.0,0.0,PQ,onwind
+75 onwind,0.0,0.0,0.0,PQ,onwind
+77 onwind,0.0,0.0,0.0,PQ,onwind
+79 onwind,0.0,0.0,0.0,PQ,onwind
+81 onwind,0.0,0.0,0.0,PQ,onwind
+82 onwind,0.0,0.0,0.0,PQ,onwind
+83 onwind,0.0,0.0,0.0,PQ,onwind
+85 onwind,0.0,0.0,0.0,PQ,onwind
+86 onwind,0.0,0.0,0.0,PQ,onwind
+88 onwind,0.0,0.0,0.0,PQ,onwind
+89 onwind,0.0,0.0,0.0,PQ,onwind
+90 onwind,0.0,0.0,0.0,PQ,onwind
+92 onwind,0.0,0.0,0.0,PQ,onwind
+94 onwind,0.0,0.0,0.0,PQ,onwind
+95 onwind,0.0,0.0,0.0,PQ,onwind
+96 onwind,0.0,0.0,0.0,PQ,onwind
+97 onwind,0.0,0.0,0.0,PQ,onwind
+98 onwind,0.0,0.0,0.0,PQ,onwind
+99 onwind,0.0,0.0,0.0,PQ,onwind
+101 onwind,0.0,0.0,0.0,PQ,onwind
+102 onwind,0.0,0.0,0.0,PQ,onwind
+103 onwind,0.0,0.0,0.0,PQ,onwind
+104 onwind,0.0,0.0,0.0,PQ,onwind
+105 onwind,0.0,0.0,0.0,PQ,onwind
+107 onwind,0.0,0.0,0.0,PQ,onwind
+108 onwind,0.0,0.0,0.0,PQ,onwind
+109 onwind,0.0,0.0,0.0,PQ,onwind
+111 onwind,0.0,0.0,0.0,PQ,onwind
+113 onwind,0.0,0.0,0.0,PQ,onwind
+114 onwind,0.0,0.0,0.0,PQ,onwind
+115 onwind,0.0,0.0,0.0,PQ,onwind
+117 onwind,0.0,0.0,0.0,PQ,onwind
+119 onwind,0.0,0.0,0.0,PQ,onwind
+120 onwind,0.0,0.0,0.0,PQ,onwind
+121 onwind,0.0,0.0,0.0,PQ,onwind
+122 onwind,0.0,0.0,0.0,PQ,onwind
+123 onwind,0.0,0.0,0.0,PQ,onwind
+125 onwind,0.0,0.0,0.0,PQ,onwind
+127 onwind,0.0,0.0,0.0,PQ,onwind
+262 onwind,0.0,0.0,0.0,PQ,onwind
+264 onwind,0.0,0.0,0.0,PQ,onwind
+265 onwind,0.0,0.0,0.0,PQ,onwind
+266 onwind,0.0,0.0,0.0,PQ,onwind
+268 onwind,0.0,0.0,0.0,PQ,onwind
+270 onwind,0.0,0.0,0.0,PQ,onwind
+272 onwind,0.0,0.0,0.0,PQ,onwind
+273 onwind,0.0,0.0,0.0,PQ,onwind
+275 onwind,0.0,0.0,0.0,PQ,onwind
+277 onwind,0.0,0.0,0.0,PQ,onwind
+279 onwind,0.0,0.0,0.0,PQ,onwind
+280 onwind,0.0,0.0,0.0,PQ,onwind
+281 onwind,0.0,0.0,0.0,PQ,onwind
+282 onwind,0.0,0.0,0.0,PQ,onwind
+283 onwind,0.0,0.0,0.0,PQ,onwind
+284 onwind,0.0,0.0,0.0,PQ,onwind
+285 onwind,0.0,0.0,0.0,PQ,onwind
+286 onwind,0.0,0.0,0.0,PQ,onwind
+288 onwind,0.0,0.0,0.0,PQ,onwind
+289 onwind,0.0,0.0,0.0,PQ,onwind
+290 onwind,0.0,0.0,0.0,PQ,onwind
+291 onwind,0.0,0.0,0.0,PQ,onwind
+292 onwind,0.0,0.0,0.0,PQ,onwind
+293 onwind,0.0,0.0,0.0,PQ,onwind
+295 onwind,0.0,0.0,0.0,PQ,onwind
+296 onwind,0.0,0.0,0.0,PQ,onwind
+297 onwind,0.0,0.0,0.0,PQ,onwind
+299 onwind,0.0,0.0,0.0,PQ,onwind
+300 onwind,0.0,0.0,0.0,PQ,onwind
+301 onwind,0.0,0.0,0.0,PQ,onwind
+302 onwind,0.0,0.0,0.0,PQ,onwind
+303 onwind,0.0,0.0,0.0,PQ,onwind
+304 onwind,0.0,0.0,0.0,PQ,onwind
+305 onwind,0.0,0.0,0.0,PQ,onwind
+306 onwind,0.0,0.0,0.0,PQ,onwind
+307 onwind,0.0,0.0,0.0,PQ,onwind
+308 onwind,0.0,0.0,0.0,PQ,onwind
+309 onwind,0.0,0.0,0.0,PQ,onwind
+310 onwind,0.0,0.0,0.0,PQ,onwind
+311 onwind,0.0,0.0,0.0,PQ,onwind
+312 onwind,0.0,0.0,0.0,PQ,onwind
+313 onwind,0.0,0.0,0.0,PQ,onwind
+315 onwind,0.0,0.0,0.0,PQ,onwind
+316 onwind,0.0,0.0,0.0,PQ,onwind
+317 onwind,0.0,0.0,0.0,PQ,onwind
+319 onwind,0.0,0.0,0.0,PQ,onwind
+320 onwind,0.0,0.0,0.0,PQ,onwind
+321 onwind,0.0,0.0,0.0,PQ,onwind
+322 onwind,0.0,0.0,0.0,PQ,onwind
+323 onwind,0.0,0.0,0.0,PQ,onwind
+324 onwind,0.0,0.0,0.0,PQ,onwind
+325 onwind,0.0,0.0,0.0,PQ,onwind
+326 onwind,0.0,0.0,0.0,PQ,onwind
+327 onwind,0.0,0.0,0.0,PQ,onwind
+328 onwind,0.0,0.0,0.0,PQ,onwind
+329 onwind,0.0,0.0,0.0,PQ,onwind
+331 onwind,0.0,0.0,0.0,PQ,onwind
+332 onwind,0.0,0.0,0.0,PQ,onwind
+333 onwind,0.0,0.0,0.0,PQ,onwind
+334 onwind,0.0,0.0,0.0,PQ,onwind
+335 onwind,0.0,0.0,0.0,PQ,onwind
+336 onwind,0.0,0.0,0.0,PQ,onwind
+337 onwind,0.0,0.0,0.0,PQ,onwind
+338 onwind,0.0,0.0,0.0,PQ,onwind
+339 onwind,0.0,0.0,0.0,PQ,onwind
+340 onwind,0.0,0.0,0.0,PQ,onwind
+473 onwind,0.0,0.0,0.0,PQ,onwind
+474 onwind,0.0,0.0,0.0,PQ,onwind
+475 onwind,0.0,0.0,0.0,PQ,onwind
+476 onwind,0.0,0.0,0.0,PQ,onwind
+477 onwind,0.0,0.0,0.0,PQ,onwind
+478 onwind,0.0,0.0,0.0,PQ,onwind
+479 onwind,0.0,0.0,0.0,PQ,onwind
+480 onwind,0.0,0.0,0.0,PQ,onwind
+481 onwind,0.0,0.0,0.0,PQ,onwind
+483 onwind,0.0,0.0,0.0,PQ,onwind
+484 onwind,0.0,0.0,0.0,PQ,onwind
+485 onwind,0.0,0.0,0.0,PQ,onwind
+486 onwind,0.0,0.0,0.0,PQ,onwind
+487 onwind,0.0,0.0,0.0,PQ,onwind
+488 onwind,0.0,0.0,0.0,PQ,onwind
+489 onwind,0.0,0.0,0.0,PQ,onwind
+490 onwind,0.0,0.0,0.0,PQ,onwind
+491 onwind,0.0,0.0,0.0,PQ,onwind
+492 onwind,0.0,0.0,0.0,PQ,onwind
+493 onwind,0.0,0.0,0.0,PQ,onwind
+128 onwind,0.0,0.0,0.0,PQ,onwind
+129 onwind,0.0,0.0,0.0,PQ,onwind
+130 onwind,0.0,0.0,0.0,PQ,onwind
+342 onwind,0.0,0.0,0.0,PQ,onwind
+13 onwind,0.0,0.0,0.0,PQ,onwind
+15 onwind,0.0,0.0,0.0,PQ,onwind
+16 onwind,0.0,0.0,0.0,PQ,onwind
+17 onwind,0.0,0.0,0.0,PQ,onwind
+254 onwind,0.0,0.0,0.0,PQ,onwind
+255 onwind,0.0,0.0,0.0,PQ,onwind
+256 onwind,0.0,0.0,0.0,PQ,onwind
+258 onwind,0.0,0.0,0.0,PQ,onwind
+470 onwind,0.0,0.0,0.0,PQ,onwind
+471 onwind,0.0,0.0,0.0,PQ,onwind
+7 onwind,0.0,0.0,0.0,PQ,onwind
+231 onwind,0.0,0.0,0.0,PQ,onwind
+232 onwind,0.0,0.0,0.0,PQ,onwind
+233 onwind,0.0,0.0,0.0,PQ,onwind
+234 onwind,0.0,0.0,0.0,PQ,onwind
+235 onwind,0.0,0.0,0.0,PQ,onwind
+236 onwind,0.0,0.0,0.0,PQ,onwind
+238 onwind,0.0,0.0,0.0,PQ,onwind
+239 onwind,0.0,0.0,0.0,PQ,onwind
+240 onwind,0.0,0.0,0.0,PQ,onwind
+241 onwind,0.0,0.0,0.0,PQ,onwind
+463 onwind,0.0,0.0,0.0,PQ,onwind
+465 onwind,0.0,0.0,0.0,PQ,onwind
+200 onwind,0.0,0.0,0.0,PQ,onwind
+217 onwind,0.0,0.0,0.0,PQ,onwind
+218 onwind,0.0,0.0,0.0,PQ,onwind
+219 onwind,0.0,0.0,0.0,PQ,onwind
+221 onwind,0.0,0.0,0.0,PQ,onwind
+223 onwind,0.0,0.0,0.0,PQ,onwind
+225 onwind,0.0,0.0,0.0,PQ,onwind
+227 onwind,0.0,0.0,0.0,PQ,onwind
+429 onwind,0.0,0.0,0.0,PQ,onwind
+460 onwind,0.0,0.0,0.0,PQ,onwind
+461 onwind,0.0,0.0,0.0,PQ,onwind
+142 onwind,0.0,0.0,0.0,PQ,onwind
+144 onwind,0.0,0.0,0.0,PQ,onwind
+146 onwind,0.0,0.0,0.0,PQ,onwind
+148 onwind,0.0,0.0,0.0,PQ,onwind
+149 onwind,0.0,0.0,0.0,PQ,onwind
+151 onwind,0.0,0.0,0.0,PQ,onwind
+153 onwind,0.0,0.0,0.0,PQ,onwind
+155 onwind,0.0,0.0,0.0,PQ,onwind
+158 onwind,0.0,0.0,0.0,PQ,onwind
+160 onwind,0.0,0.0,0.0,PQ,onwind
+259 onwind,0.0,0.0,0.0,PQ,onwind
+353 onwind,0.0,0.0,0.0,PQ,onwind
+354 onwind,0.0,0.0,0.0,PQ,onwind
+356 onwind,0.0,0.0,0.0,PQ,onwind
+357 onwind,0.0,0.0,0.0,PQ,onwind
+359 onwind,0.0,0.0,0.0,PQ,onwind
+361 onwind,0.0,0.0,0.0,PQ,onwind
+363 onwind,0.0,0.0,0.0,PQ,onwind
+365 onwind,0.0,0.0,0.0,PQ,onwind
+366 onwind,0.0,0.0,0.0,PQ,onwind
+369 onwind,0.0,0.0,0.0,PQ,onwind
+370 onwind,0.0,0.0,0.0,PQ,onwind
+371 onwind,0.0,0.0,0.0,PQ,onwind
+372 onwind,0.0,0.0,0.0,PQ,onwind
+373 onwind,0.0,0.0,0.0,PQ,onwind
+375 onwind,0.0,0.0,0.0,PQ,onwind
+376 onwind,0.0,0.0,0.0,PQ,onwind
+377 onwind,0.0,0.0,0.0,PQ,onwind
+379 onwind,0.0,0.0,0.0,PQ,onwind
+380 onwind,0.0,0.0,0.0,PQ,onwind
+381 onwind,0.0,0.0,0.0,PQ,onwind
+382 onwind,0.0,0.0,0.0,PQ,onwind
+383 onwind,0.0,0.0,0.0,PQ,onwind
+384 onwind,0.0,0.0,0.0,PQ,onwind
+385 onwind,0.0,0.0,0.0,PQ,onwind
+386 onwind,0.0,0.0,0.0,PQ,onwind
+387 onwind,0.0,0.0,0.0,PQ,onwind
+388 onwind,0.0,0.0,0.0,PQ,onwind
+390 onwind,0.0,0.0,0.0,PQ,onwind
+391 onwind,0.0,0.0,0.0,PQ,onwind
+392 onwind,0.0,0.0,0.0,PQ,onwind
+393 onwind,0.0,0.0,0.0,PQ,onwind
+394 onwind,0.0,0.0,0.0,PQ,onwind
+395 onwind,0.0,0.0,0.0,PQ,onwind
+396 onwind,0.0,0.0,0.0,PQ,onwind
+398 onwind,0.0,0.0,0.0,PQ,onwind
+399 onwind,0.0,0.0,0.0,PQ,onwind
+400 onwind,0.0,0.0,0.0,PQ,onwind
+401 onwind,0.0,0.0,0.0,PQ,onwind
+403 onwind,0.0,0.0,0.0,PQ,onwind
+405 onwind,0.0,0.0,0.0,PQ,onwind
+406 onwind,0.0,0.0,0.0,PQ,onwind
+497 onwind,0.0,0.0,0.0,PQ,onwind
+498 onwind,0.0,0.0,0.0,PQ,onwind
+499 onwind,0.0,0.0,0.0,PQ,onwind
+500 onwind,0.0,0.0,0.0,PQ,onwind
+501 onwind,0.0,0.0,0.0,PQ,onwind
+502 onwind,0.0,0.0,0.0,PQ,onwind
+503 onwind,0.0,0.0,0.0,PQ,onwind
+504 onwind,0.0,0.0,0.0,PQ,onwind
+505 onwind,0.0,0.0,0.0,PQ,onwind
+506 onwind,0.0,0.0,0.0,PQ,onwind
+507 onwind,0.0,0.0,0.0,PQ,onwind
+508 onwind,0.0,0.0,0.0,PQ,onwind
+509 onwind,0.0,0.0,0.0,PQ,onwind
+510 onwind,0.0,0.0,0.0,PQ,onwind
+511 onwind,0.0,0.0,0.0,PQ,onwind
+512 onwind,0.0,0.0,0.0,PQ,onwind
+513 onwind,0.0,0.0,0.0,PQ,onwind
+0 onwind,0.0,0.0,0.0,PQ,onwind
+1 onwind,0.0,0.0,0.0,PQ,onwind
+3 onwind,0.0,0.0,0.0,PQ,onwind
+4 onwind,0.0,0.0,0.0,PQ,onwind
+5 onwind,0.0,0.0,0.0,PQ,onwind
+6 onwind,0.0,0.0,0.0,PQ,onwind
+224 onwind,0.0,0.0,0.0,PQ,onwind
+228 onwind,0.0,0.0,0.0,PQ,onwind
+229 onwind,0.0,0.0,0.0,PQ,onwind
+230 onwind,0.0,0.0,0.0,PQ,onwind
+462 onwind,0.0,0.0,0.0,PQ,onwind
+8 onwind,0.0,0.0,0.0,PQ,onwind
+10 onwind,0.0,0.0,0.0,PQ,onwind
+12 onwind,0.0,0.0,0.0,PQ,onwind
+243 onwind,0.0,0.0,0.0,PQ,onwind
+244 onwind,0.0,0.0,0.0,PQ,onwind
+245 onwind,0.0,0.0,0.0,PQ,onwind
+246 onwind,0.0,0.0,0.0,PQ,onwind
+247 onwind,0.0,0.0,0.0,PQ,onwind
+248 onwind,0.0,0.0,0.0,PQ,onwind
+249 onwind,0.0,0.0,0.0,PQ,onwind
+467 onwind,0.0,0.0,0.0,PQ,onwind
+468 onwind,0.0,0.0,0.0,PQ,onwind
+469 onwind,0.0,0.0,0.0,PQ,onwind
+131 onwind,0.0,0.0,0.0,PQ,onwind
+133 onwind,0.0,0.0,0.0,PQ,onwind
+134 onwind,0.9306910580528635,0.0,1.5262192585938457,PV,onwind
+135 onwind,8.939437337849014,0.0,14.65958150985384,PV,onwind
+136 onwind,0.0,0.0,0.0,PQ,onwind
+137 onwind,2.852686641785395,20.98264628056986,4.678056433178898,PV,onwind
+138 onwind,0.1672252523225967,-107828.46129578738,0.27422891668468746,PV,onwind
+139 onwind,14.364436891603683,51730135.04266362,23.55591582526649,PV,onwind
+141 onwind,1.3571452445466456,-2.621511425185526,2.2255518531247076,PV,onwind
+242 onwind,20.265276218026486,4152.787097257872,33.2325690432486,PV,onwind
+341 onwind,1.6284105569179892,-8.527141024264292,2.6703937158968585,PV,onwind
+343 onwind,12.331758236386335,5705.576060243595,20.22257198008565,PV,onwind
+344 onwind,8.60870907516192,3170989.7488693865,14.117227697053316,PV,onwind
+345 onwind,0.46486732827073746,0.0,0.7623254386715808,PV,onwind
+347 onwind,0.40573441380450476,1.7938696220845431,0.6653547069832779,PV,onwind
+348 onwind,0.37295757261590096,-21.549541118948255,0.6116047049551315,PV,onwind
+349 onwind,12.265656412602834,-9539072.750420649,20.114173091309794,PV,onwind
+350 onwind,1.3822909808951842,0.0,2.266787778574507,PV,onwind
+351 onwind,3.907744317797896,-54.97038868590063,6.408221701368338,PV,onwind
+494 onwind,0.25803259090844005,0.0,0.42314182153339197,PV,onwind
+495 onwind,1.6171704109149663,0.0,2.6519612541784547,PV,onwind
+496 onwind,4.583021996668405,1504.6182772602606,7.515594324617697,PV,onwind
+18 onwind,0.0,0.0,0.0,PQ,onwind
+20 onwind,0.0,0.0,0.0,PQ,onwind
+21 onwind,0.0,0.0,0.0,PQ,onwind
+22 onwind,0.0,0.0,0.0,PQ,onwind
+23 onwind,0.0,0.0,0.0,PQ,onwind
+257 onwind,0.0,0.0,0.0,PQ,onwind
+261 onwind,0.0,0.0,0.0,PQ,onwind
+156 onwind,0.0,0.0,0.0,PQ,onwind
+184 onwind,0.0,0.0,0.0,PQ,onwind
+185 onwind,0.0,0.0,0.0,PQ,onwind
+186 onwind,0.0,0.0,0.0,PQ,onwind
+187 onwind,0.0,0.0,0.0,PQ,onwind
+188 onwind,0.0,0.0,0.0,PQ,onwind
+189 onwind,0.0,0.0,0.0,PQ,onwind
+191 onwind,0.0,0.0,0.0,PQ,onwind
+192 onwind,0.0,0.0,0.0,PQ,onwind
+193 onwind,0.0,0.0,0.0,PQ,onwind
+194 onwind,0.0,0.0,0.0,PQ,onwind
+195 onwind,0.0,0.0,0.0,PQ,onwind
+196 onwind,0.0,0.0,0.0,PQ,onwind
+197 onwind,0.0,0.0,0.0,PQ,onwind
+198 onwind,0.0,0.0,0.0,PQ,onwind
+199 onwind,0.0,0.0,0.0,PQ,onwind
+201 onwind,0.0,0.0,0.0,PQ,onwind
+202 onwind,0.0,0.0,0.0,PQ,onwind
+203 onwind,0.0,0.0,0.0,PQ,onwind
+204 onwind,0.0,0.0,0.0,PQ,onwind
+205 onwind,0.0,0.0,0.0,PQ,onwind
+207 onwind,0.0,0.0,0.0,PQ,onwind
+208 onwind,0.0,0.0,0.0,PQ,onwind
+209 onwind,0.0,0.0,0.0,PQ,onwind
+210 onwind,0.0,0.0,0.0,PQ,onwind
+211 onwind,0.0,0.0,0.0,PQ,onwind
+212 onwind,0.0,0.0,0.0,PQ,onwind
+213 onwind,0.0,0.0,0.0,PQ,onwind
+214 onwind,0.0,0.0,0.0,PQ,onwind
+216 onwind,0.0,0.0,0.0,PQ,onwind
+251 onwind,0.0,0.0,0.0,PQ,onwind
+358 onwind,0.0,0.0,0.0,PQ,onwind
+368 onwind,0.0,0.0,0.0,PQ,onwind
+417 onwind,0.0,0.0,0.0,PQ,onwind
+418 onwind,0.0,0.0,0.0,PQ,onwind
+419 onwind,0.0,0.0,0.0,PQ,onwind
+420 onwind,0.0,0.0,0.0,PQ,onwind
+421 onwind,0.0,0.0,0.0,PQ,onwind
+422 onwind,0.0,0.0,0.0,PQ,onwind
+423 onwind,0.0,0.0,0.0,PQ,onwind
+425 onwind,0.0,0.0,0.0,PQ,onwind
+426 onwind,0.0,0.0,0.0,PQ,onwind
+427 onwind,0.0,0.0,0.0,PQ,onwind
+428 onwind,0.0,0.0,0.0,PQ,onwind
+430 onwind,0.0,0.0,0.0,PQ,onwind
+432 onwind,0.0,0.0,0.0,PQ,onwind
+433 onwind,0.0,0.0,0.0,PQ,onwind
+434 onwind,0.0,0.0,0.0,PQ,onwind
+435 onwind,0.0,0.0,0.0,PQ,onwind
+436 onwind,0.0,0.0,0.0,PQ,onwind
+438 onwind,0.0,0.0,0.0,PQ,onwind
+439 onwind,0.0,0.0,0.0,PQ,onwind
+440 onwind,0.0,0.0,0.0,PQ,onwind
+441 onwind,0.0,0.0,0.0,PQ,onwind
+442 onwind,0.0,0.0,0.0,PQ,onwind
+443 onwind,0.0,0.0,0.0,PQ,onwind
+445 onwind,0.0,0.0,0.0,PQ,onwind
+446 onwind,0.0,0.0,0.0,PQ,onwind
+447 onwind,0.0,0.0,0.0,PQ,onwind
+448 onwind,0.0,0.0,0.0,PQ,onwind
+449 onwind,0.0,0.0,0.0,PQ,onwind
+450 onwind,0.0,0.0,0.0,PQ,onwind
+451 onwind,0.0,0.0,0.0,PQ,onwind
+452 onwind,0.0,0.0,0.0,PQ,onwind
+453 onwind,0.0,0.0,0.0,PQ,onwind
+454 onwind,0.0,0.0,0.0,PQ,onwind
+455 onwind,0.0,0.0,0.0,PQ,onwind
+456 onwind,0.0,0.0,0.0,PQ,onwind
+457 onwind,0.0,0.0,0.0,PQ,onwind
+458 onwind,0.0,0.0,0.0,PQ,onwind
+459 onwind,0.0,0.0,0.0,PQ,onwind
+517 onwind,0.0,0.0,0.0,PQ,onwind
+518 onwind,0.0,0.0,0.0,PQ,onwind
+519 onwind,0.0,0.0,0.0,PQ,onwind
+520 onwind,0.0,0.0,0.0,PQ,onwind
+521 onwind,0.0,0.0,0.0,PQ,onwind
+522 onwind,0.0,0.0,0.0,PQ,onwind
+523 onwind,0.0,0.0,0.0,PQ,onwind
+524 onwind,0.0,0.0,0.0,PQ,onwind
+161 csp,0.0,0.0,0.0,PQ,csp
+162 csp,0.0,0.0,0.0,PQ,csp
+163 csp,0.0,0.0,0.0,PQ,csp
+164 csp,0.0,0.0,0.0,PQ,csp
+166 csp,0.0,0.0,0.0,PQ,csp
+167 csp,0.0,0.0,0.0,PQ,csp
+168 csp,0.0,0.0,0.0,PQ,csp
+170 csp,0.0,0.0,0.0,PQ,csp
+171 csp,0.0,0.0,0.0,PQ,csp
+173 csp,0.0,0.0,0.0,PQ,csp
+407 csp,0.0,0.0,0.0,PQ,csp
+408 csp,0.0,0.0,0.0,PQ,csp
+409 csp,0.0,0.0,0.0,PQ,csp
+411 csp,0.0,0.0,0.0,PQ,csp
+412 csp,0.0,0.0,0.0,PQ,csp
+174 csp,0.0,0.0,0.0,PQ,csp
+175 csp,0.0,0.0,0.0,PQ,csp
+176 csp,0.0,0.0,0.0,PQ,csp
+177 csp,0.0,0.0,0.0,PQ,csp
+178 csp,0.0,0.0,0.0,PQ,csp
+179 csp,0.0,0.0,0.0,PQ,csp
+181 csp,0.0,0.0,0.0,PQ,csp
+183 csp,0.0,0.0,0.0,PQ,csp
+352 csp,0.0,0.0,0.0,PQ,csp
+413 csp,0.0,0.0,0.0,PQ,csp
+414 csp,0.0,0.0,0.0,PQ,csp
+415 csp,0.0,0.0,0.0,PQ,csp
+416 csp,0.0,0.0,0.0,PQ,csp
+472 csp,0.0,0.0,0.0,PQ,csp
+514 csp,0.0,0.0,0.0,PQ,csp
+515 csp,0.0,0.0,0.0,PQ,csp
+516 csp,0.0,0.0,0.0,PQ,csp
+24 csp,0.0,0.0,0.0,PQ,csp
+26 csp,0.0,0.0,0.0,PQ,csp
+28 csp,0.0,0.0,0.0,PQ,csp
+29 csp,0.0,0.0,0.0,PQ,csp
+31 csp,0.0,0.0,0.0,PQ,csp
+33 csp,0.0,0.0,0.0,PQ,csp
+34 csp,0.0,0.0,0.0,PQ,csp
+36 csp,0.0,0.0,0.0,PQ,csp
+38 csp,0.0,0.0,0.0,PQ,csp
+40 csp,0.0,0.0,0.0,PQ,csp
+41 csp,0.0,0.0,0.0,PQ,csp
+42 csp,0.0,0.0,0.0,PQ,csp
+44 csp,0.0,0.0,0.0,PQ,csp
+45 csp,0.0,0.0,0.0,PQ,csp
+46 csp,0.0,0.0,0.0,PQ,csp
+48 csp,0.0,0.0,0.0,PQ,csp
+49 csp,0.0,0.0,0.0,PQ,csp
+51 csp,0.0,0.0,0.0,PQ,csp
+53 csp,0.0,0.0,0.0,PQ,csp
+54 csp,0.0,0.0,0.0,PQ,csp
+55 csp,0.0,0.0,0.0,PQ,csp
+56 csp,0.0,0.0,0.0,PQ,csp
+58 csp,0.0,0.0,0.0,PQ,csp
+60 csp,0.0,0.0,0.0,PQ,csp
+61 csp,0.0,0.0,0.0,PQ,csp
+62 csp,0.0,0.0,0.0,PQ,csp
+63 csp,0.0,0.0,0.0,PQ,csp
+64 csp,0.0,0.0,0.0,PQ,csp
+66 csp,0.0,0.0,0.0,PQ,csp
+67 csp,0.0,0.0,0.0,PQ,csp
+69 csp,0.0,0.0,0.0,PQ,csp
+70 csp,0.0,0.0,0.0,PQ,csp
+71 csp,0.0,0.0,0.0,PQ,csp
+72 csp,0.0,0.0,0.0,PQ,csp
+74 csp,0.0,0.0,0.0,PQ,csp
+75 csp,0.0,0.0,0.0,PQ,csp
+77 csp,0.0,0.0,0.0,PQ,csp
+79 csp,0.0,0.0,0.0,PQ,csp
+81 csp,0.0,0.0,0.0,PQ,csp
+82 csp,0.0,0.0,0.0,PQ,csp
+83 csp,0.0,0.0,0.0,PQ,csp
+85 csp,0.0,0.0,0.0,PQ,csp
+86 csp,0.0,0.0,0.0,PQ,csp
+88 csp,0.0,0.0,0.0,PQ,csp
+89 csp,0.0,0.0,0.0,PQ,csp
+90 csp,0.0,0.0,0.0,PQ,csp
+92 csp,0.0,0.0,0.0,PQ,csp
+94 csp,0.0,0.0,0.0,PQ,csp
+95 csp,0.0,0.0,0.0,PQ,csp
+96 csp,0.0,0.0,0.0,PQ,csp
+97 csp,0.0,0.0,0.0,PQ,csp
+98 csp,0.0,0.0,0.0,PQ,csp
+99 csp,0.0,0.0,0.0,PQ,csp
+101 csp,0.0,0.0,0.0,PQ,csp
+102 csp,0.0,0.0,0.0,PQ,csp
+103 csp,0.0,0.0,0.0,PQ,csp
+104 csp,0.0,0.0,0.0,PQ,csp
+105 csp,0.0,0.0,0.0,PQ,csp
+107 csp,0.0,0.0,0.0,PQ,csp
+108 csp,0.0,0.0,0.0,PQ,csp
+109 csp,0.0,0.0,0.0,PQ,csp
+111 csp,0.0,0.0,0.0,PQ,csp
+113 csp,0.0,0.0,0.0,PQ,csp
+114 csp,0.0,0.0,0.0,PQ,csp
+115 csp,0.0,0.0,0.0,PQ,csp
+117 csp,0.0,0.0,0.0,PQ,csp
+119 csp,0.0,0.0,0.0,PQ,csp
+120 csp,0.0,0.0,0.0,PQ,csp
+121 csp,0.0,0.0,0.0,PQ,csp
+122 csp,0.0,0.0,0.0,PQ,csp
+123 csp,0.0,0.0,0.0,PQ,csp
+125 csp,0.0,0.0,0.0,PQ,csp
+127 csp,0.0,0.0,0.0,PQ,csp
+262 csp,0.0,0.0,0.0,PQ,csp
+264 csp,0.0,0.0,0.0,PQ,csp
+265 csp,0.0,0.0,0.0,PQ,csp
+266 csp,0.0,0.0,0.0,PQ,csp
+268 csp,0.0,0.0,0.0,PQ,csp
+270 csp,0.0,0.0,0.0,PQ,csp
+272 csp,0.0,0.0,0.0,PQ,csp
+273 csp,0.0,0.0,0.0,PQ,csp
+275 csp,0.0,0.0,0.0,PQ,csp
+277 csp,0.0,0.0,0.0,PQ,csp
+279 csp,0.0,0.0,0.0,PQ,csp
+280 csp,0.0,0.0,0.0,PQ,csp
+281 csp,0.0,0.0,0.0,PQ,csp
+282 csp,0.0,0.0,0.0,PQ,csp
+283 csp,0.0,0.0,0.0,PQ,csp
+284 csp,0.0,0.0,0.0,PQ,csp
+285 csp,0.0,0.0,0.0,PQ,csp
+286 csp,0.0,0.0,0.0,PQ,csp
+288 csp,0.0,0.0,0.0,PQ,csp
+289 csp,0.0,0.0,0.0,PQ,csp
+290 csp,0.0,0.0,0.0,PQ,csp
+291 csp,0.0,0.0,0.0,PQ,csp
+292 csp,0.0,0.0,0.0,PQ,csp
+293 csp,0.0,0.0,0.0,PQ,csp
+295 csp,0.0,0.0,0.0,PQ,csp
+296 csp,0.0,0.0,0.0,PQ,csp
+297 csp,0.0,0.0,0.0,PQ,csp
+299 csp,0.0,0.0,0.0,PQ,csp
+300 csp,0.0,0.0,0.0,PQ,csp
+301 csp,0.0,0.0,0.0,PQ,csp
+302 csp,0.0,0.0,0.0,PQ,csp
+303 csp,0.0,0.0,0.0,PQ,csp
+304 csp,0.0,0.0,0.0,PQ,csp
+305 csp,0.0,0.0,0.0,PQ,csp
+306 csp,0.0,0.0,0.0,PQ,csp
+307 csp,0.0,0.0,0.0,PQ,csp
+308 csp,0.0,0.0,0.0,PQ,csp
+309 csp,0.0,0.0,0.0,PQ,csp
+310 csp,0.0,0.0,0.0,PQ,csp
+311 csp,0.0,0.0,0.0,PQ,csp
+312 csp,0.0,0.0,0.0,PQ,csp
+313 csp,0.0,0.0,0.0,PQ,csp
+315 csp,0.0,0.0,0.0,PQ,csp
+316 csp,0.0,0.0,0.0,PQ,csp
+317 csp,0.0,0.0,0.0,PQ,csp
+319 csp,0.0,0.0,0.0,PQ,csp
+320 csp,0.0,0.0,0.0,PQ,csp
+321 csp,0.0,0.0,0.0,PQ,csp
+322 csp,0.0,0.0,0.0,PQ,csp
+323 csp,0.0,0.0,0.0,PQ,csp
+324 csp,0.0,0.0,0.0,PQ,csp
+325 csp,0.0,0.0,0.0,PQ,csp
+326 csp,0.0,0.0,0.0,PQ,csp
+327 csp,0.0,0.0,0.0,PQ,csp
+328 csp,0.0,0.0,0.0,PQ,csp
+329 csp,0.0,0.0,0.0,PQ,csp
+331 csp,0.0,0.0,0.0,PQ,csp
+332 csp,0.0,0.0,0.0,PQ,csp
+333 csp,0.0,0.0,0.0,PQ,csp
+334 csp,0.0,0.0,0.0,PQ,csp
+335 csp,0.0,0.0,0.0,PQ,csp
+336 csp,0.0,0.0,0.0,PQ,csp
+337 csp,0.0,0.0,0.0,PQ,csp
+338 csp,0.0,0.0,0.0,PQ,csp
+339 csp,0.0,0.0,0.0,PQ,csp
+340 csp,0.0,0.0,0.0,PQ,csp
+473 csp,0.0,0.0,0.0,PQ,csp
+474 csp,0.0,0.0,0.0,PQ,csp
+475 csp,0.0,0.0,0.0,PQ,csp
+476 csp,0.0,0.0,0.0,PQ,csp
+477 csp,0.0,0.0,0.0,PQ,csp
+478 csp,0.0,0.0,0.0,PQ,csp
+479 csp,0.0,0.0,0.0,PQ,csp
+480 csp,0.0,0.0,0.0,PQ,csp
+481 csp,0.0,0.0,0.0,PQ,csp
+483 csp,0.0,0.0,0.0,PQ,csp
+484 csp,0.0,0.0,0.0,PQ,csp
+485 csp,0.0,0.0,0.0,PQ,csp
+486 csp,0.0,0.0,0.0,PQ,csp
+487 csp,0.0,0.0,0.0,PQ,csp
+488 csp,0.0,0.0,0.0,PQ,csp
+489 csp,0.0,0.0,0.0,PQ,csp
+490 csp,0.0,0.0,0.0,PQ,csp
+491 csp,0.0,0.0,0.0,PQ,csp
+492 csp,0.0,0.0,0.0,PQ,csp
+493 csp,0.0,0.0,0.0,PQ,csp
+128 csp,0.0,0.0,0.0,PQ,csp
+129 csp,0.0,0.0,0.0,PQ,csp
+130 csp,0.0,0.0,0.0,PQ,csp
+342 csp,0.0,0.0,0.0,PQ,csp
+13 csp,0.0,0.0,0.0,PQ,csp
+15 csp,0.0,0.0,0.0,PQ,csp
+16 csp,0.0,0.0,0.0,PQ,csp
+17 csp,0.0,0.0,0.0,PQ,csp
+254 csp,0.0,0.0,0.0,PQ,csp
+255 csp,0.0,0.0,0.0,PQ,csp
+256 csp,0.0,0.0,0.0,PQ,csp
+258 csp,0.0,0.0,0.0,PQ,csp
+470 csp,0.0,0.0,0.0,PQ,csp
+471 csp,0.0,0.0,0.0,PQ,csp
+7 csp,0.0,0.0,0.0,PQ,csp
+231 csp,0.0,0.0,0.0,PQ,csp
+232 csp,0.0,0.0,0.0,PQ,csp
+233 csp,0.0,0.0,0.0,PQ,csp
+234 csp,0.0,0.0,0.0,PQ,csp
+235 csp,0.0,0.0,0.0,PQ,csp
+236 csp,0.0,0.0,0.0,PQ,csp
+238 csp,0.0,0.0,0.0,PQ,csp
+239 csp,0.0,0.0,0.0,PQ,csp
+240 csp,0.0,0.0,0.0,PQ,csp
+241 csp,0.0,0.0,0.0,PQ,csp
+463 csp,0.0,0.0,0.0,PQ,csp
+465 csp,0.0,0.0,0.0,PQ,csp
+200 csp,0.0,0.0,0.0,PQ,csp
+217 csp,0.0,0.0,0.0,PQ,csp
+218 csp,0.0,0.0,0.0,PQ,csp
+219 csp,0.0,0.0,0.0,PQ,csp
+221 csp,0.0,0.0,0.0,PQ,csp
+223 csp,0.0,0.0,0.0,PQ,csp
+225 csp,0.0,0.0,0.0,PQ,csp
+227 csp,0.0,0.0,0.0,PQ,csp
+429 csp,0.0,0.0,0.0,PQ,csp
+460 csp,0.0,0.0,0.0,PQ,csp
+461 csp,0.0,0.0,0.0,PQ,csp
+142 csp,0.0,0.0,0.0,PQ,csp
+144 csp,0.0,0.0,0.0,PQ,csp
+146 csp,0.0,0.0,0.0,PQ,csp
+148 csp,0.0,0.0,0.0,PQ,csp
+149 csp,0.0,0.0,0.0,PQ,csp
+151 csp,0.0,0.0,0.0,PQ,csp
+153 csp,0.0,0.0,0.0,PQ,csp
+155 csp,0.0,0.0,0.0,PQ,csp
+158 csp,0.0,0.0,0.0,PQ,csp
+160 csp,0.0,0.0,0.0,PQ,csp
+259 csp,0.0,0.0,0.0,PQ,csp
+353 csp,0.0,0.0,0.0,PQ,csp
+354 csp,0.0,0.0,0.0,PQ,csp
+356 csp,0.0,0.0,0.0,PQ,csp
+357 csp,0.0,0.0,0.0,PQ,csp
+359 csp,0.0,0.0,0.0,PQ,csp
+361 csp,0.0,0.0,0.0,PQ,csp
+363 csp,0.0,0.0,0.0,PQ,csp
+365 csp,0.0,0.0,0.0,PQ,csp
+366 csp,0.0,0.0,0.0,PQ,csp
+369 csp,0.0,0.0,0.0,PQ,csp
+370 csp,0.0,0.0,0.0,PQ,csp
+371 csp,0.0,0.0,0.0,PQ,csp
+372 csp,0.0,0.0,0.0,PQ,csp
+373 csp,0.0,0.0,0.0,PQ,csp
+375 csp,0.0,0.0,0.0,PQ,csp
+376 csp,0.0,0.0,0.0,PQ,csp
+377 csp,0.0,0.0,0.0,PQ,csp
+379 csp,0.0,0.0,0.0,PQ,csp
+380 csp,0.0,0.0,0.0,PQ,csp
+381 csp,0.0,0.0,0.0,PQ,csp
+382 csp,0.0,0.0,0.0,PQ,csp
+383 csp,0.0,0.0,0.0,PQ,csp
+384 csp,0.0,0.0,0.0,PQ,csp
+385 csp,0.0,0.0,0.0,PQ,csp
+386 csp,0.0,0.0,0.0,PQ,csp
+387 csp,0.0,0.0,0.0,PQ,csp
+388 csp,0.0,0.0,0.0,PQ,csp
+390 csp,0.0,0.0,0.0,PQ,csp
+391 csp,0.0,0.0,0.0,PQ,csp
+392 csp,0.0,0.0,0.0,PQ,csp
+393 csp,0.0,0.0,0.0,PQ,csp
+394 csp,0.0,0.0,0.0,PQ,csp
+395 csp,0.0,0.0,0.0,PQ,csp
+396 csp,0.0,0.0,0.0,PQ,csp
+398 csp,0.0,0.0,0.0,PQ,csp
+399 csp,0.0,0.0,0.0,PQ,csp
+400 csp,0.0,0.0,0.0,PQ,csp
+401 csp,0.0,0.0,0.0,PQ,csp
+403 csp,0.0,0.0,0.0,PQ,csp
+405 csp,0.0,0.0,0.0,PQ,csp
+406 csp,0.0,0.0,0.0,PQ,csp
+497 csp,0.0,0.0,0.0,PQ,csp
+498 csp,0.0,0.0,0.0,PQ,csp
+499 csp,0.0,0.0,0.0,PQ,csp
+500 csp,0.0,0.0,0.0,PQ,csp
+501 csp,0.0,0.0,0.0,PQ,csp
+502 csp,0.0,0.0,0.0,PQ,csp
+503 csp,0.0,0.0,0.0,PQ,csp
+504 csp,0.0,0.0,0.0,PQ,csp
+505 csp,0.0,0.0,0.0,PQ,csp
+506 csp,0.0,0.0,0.0,PQ,csp
+507 csp,0.0,0.0,0.0,PQ,csp
+508 csp,0.0,0.0,0.0,PQ,csp
+509 csp,0.0,0.0,0.0,PQ,csp
+510 csp,0.0,0.0,0.0,PQ,csp
+511 csp,0.0,0.0,0.0,PQ,csp
+512 csp,0.0,0.0,0.0,PQ,csp
+513 csp,0.0,0.0,0.0,PQ,csp
+0 csp,0.0,0.0,0.0,PQ,csp
+1 csp,0.0,0.0,0.0,PQ,csp
+3 csp,0.0,0.0,0.0,PQ,csp
+4 csp,0.0,0.0,0.0,PQ,csp
+5 csp,0.0,0.0,0.0,PQ,csp
+6 csp,0.0,0.0,0.0,PQ,csp
+224 csp,0.0,0.0,0.0,PQ,csp
+228 csp,0.0,0.0,0.0,PQ,csp
+229 csp,0.0,0.0,0.0,PQ,csp
+230 csp,0.0,0.0,0.0,PQ,csp
+462 csp,0.0,0.0,0.0,PQ,csp
+8 csp,0.0,0.0,0.0,PQ,csp
+10 csp,0.0,0.0,0.0,PQ,csp
+12 csp,0.0,0.0,0.0,PQ,csp
+243 csp,0.0,0.0,0.0,PQ,csp
+244 csp,0.0,0.0,0.0,PQ,csp
+245 csp,0.0,0.0,0.0,PQ,csp
+246 csp,0.0,0.0,0.0,PQ,csp
+247 csp,0.0,0.0,0.0,PQ,csp
+248 csp,0.0,0.0,0.0,PQ,csp
+249 csp,0.0,0.0,0.0,PQ,csp
+467 csp,0.0,0.0,0.0,PQ,csp
+468 csp,0.0,0.0,0.0,PQ,csp
+469 csp,0.0,0.0,0.0,PQ,csp
+131 csp,0.0,0.0,0.0,PQ,csp
+133 csp,0.0,0.0,0.0,PQ,csp
+134 csp,0.0,0.0,0.0,PQ,csp
+135 csp,0.0,0.0,0.0,PQ,csp
+136 csp,0.0,0.0,0.0,PQ,csp
+137 csp,0.0,0.0,0.0,PQ,csp
+138 csp,0.0,0.0,0.0,PQ,csp
+139 csp,0.0,0.0,0.0,PQ,csp
+141 csp,0.0,0.0,0.0,PQ,csp
+242 csp,0.0,0.0,0.0,PQ,csp
+341 csp,0.0,0.0,0.0,PQ,csp
+343 csp,0.0,0.0,0.0,PQ,csp
+344 csp,0.0,0.0,0.0,PQ,csp
+345 csp,0.0,0.0,0.0,PQ,csp
+347 csp,0.0,0.0,0.0,PQ,csp
+348 csp,0.0,0.0,0.0,PQ,csp
+349 csp,0.0,0.0,0.0,PQ,csp
+350 csp,0.0,0.0,0.0,PQ,csp
+351 csp,0.0,0.0,0.0,PQ,csp
+494 csp,0.0,0.0,0.0,PQ,csp
+495 csp,0.0,0.0,0.0,PQ,csp
+496 csp,0.0,0.0,0.0,PQ,csp
+18 csp,0.0,0.0,0.0,PQ,csp
+20 csp,0.0,0.0,0.0,PQ,csp
+21 csp,0.0,0.0,0.0,PQ,csp
+22 csp,0.0,0.0,0.0,PQ,csp
+23 csp,0.0,0.0,0.0,PQ,csp
+257 csp,0.0,0.0,0.0,PQ,csp
+261 csp,0.0,0.0,0.0,PQ,csp
+156 csp,0.0,0.0,0.0,PQ,csp
+184 csp,0.0,0.0,0.0,PQ,csp
+185 csp,0.0,0.0,0.0,PQ,csp
+186 csp,0.0,0.0,0.0,PQ,csp
+187 csp,0.0,0.0,0.0,PQ,csp
+188 csp,0.0,0.0,0.0,PQ,csp
+189 csp,0.0,0.0,0.0,PQ,csp
+191 csp,0.0,0.0,0.0,PQ,csp
+192 csp,0.0,0.0,0.0,PQ,csp
+193 csp,0.0,0.0,0.0,PQ,csp
+194 csp,0.0,0.0,0.0,PQ,csp
+195 csp,0.0,0.0,0.0,PQ,csp
+196 csp,0.0,0.0,0.0,PQ,csp
+197 csp,0.0,0.0,0.0,PQ,csp
+198 csp,0.0,0.0,0.0,PQ,csp
+199 csp,0.0,0.0,0.0,PQ,csp
+201 csp,0.0,0.0,0.0,PQ,csp
+202 csp,0.0,0.0,0.0,PQ,csp
+203 csp,0.0,0.0,0.0,PQ,csp
+204 csp,0.0,0.0,0.0,PQ,csp
+205 csp,0.0,0.0,0.0,PQ,csp
+207 csp,0.0,0.0,0.0,PQ,csp
+208 csp,0.0,0.0,0.0,PQ,csp
+209 csp,0.0,0.0,0.0,PQ,csp
+210 csp,0.0,0.0,0.0,PQ,csp
+211 csp,0.0,0.0,0.0,PQ,csp
+212 csp,0.0,0.0,0.0,PQ,csp
+213 csp,0.0,0.0,0.0,PQ,csp
+214 csp,0.0,0.0,0.0,PQ,csp
+216 csp,0.0,0.0,0.0,PQ,csp
+251 csp,0.0,0.0,0.0,PQ,csp
+358 csp,0.0,0.0,0.0,PQ,csp
+368 csp,0.0,0.0,0.0,PQ,csp
+417 csp,0.0,0.0,0.0,PQ,csp
+418 csp,0.0,0.0,0.0,PQ,csp
+419 csp,0.0,0.0,0.0,PQ,csp
+420 csp,0.0,0.0,0.0,PQ,csp
+421 csp,0.0,0.0,0.0,PQ,csp
+422 csp,0.0,0.0,0.0,PQ,csp
+423 csp,0.0,0.0,0.0,PQ,csp
+425 csp,0.0,0.0,0.0,PQ,csp
+426 csp,0.0,0.0,0.0,PQ,csp
+427 csp,0.0,0.0,0.0,PQ,csp
+428 csp,0.0,0.0,0.0,PQ,csp
+430 csp,0.0,0.0,0.0,PQ,csp
+432 csp,0.0,0.0,0.0,PQ,csp
+433 csp,0.0,0.0,0.0,PQ,csp
+434 csp,0.0,0.0,0.0,PQ,csp
+435 csp,0.0,0.0,0.0,PQ,csp
+436 csp,0.0,0.0,0.0,PQ,csp
+438 csp,0.0,0.0,0.0,PQ,csp
+439 csp,0.0,0.0,0.0,PQ,csp
+440 csp,0.0,0.0,0.0,PQ,csp
+441 csp,0.0,0.0,0.0,PQ,csp
+442 csp,0.0,0.0,0.0,PQ,csp
+443 csp,0.0,0.0,0.0,PQ,csp
+445 csp,0.0,0.0,0.0,PQ,csp
+446 csp,0.0,0.0,0.0,PQ,csp
+447 csp,0.0,0.0,0.0,PQ,csp
+448 csp,0.0,0.0,0.0,PQ,csp
+449 csp,0.0,0.0,0.0,PQ,csp
+450 csp,0.0,0.0,0.0,PQ,csp
+451 csp,0.0,0.0,0.0,PQ,csp
+452 csp,0.0,0.0,0.0,PQ,csp
+453 csp,0.0,0.0,0.0,PQ,csp
+454 csp,0.0,0.0,0.0,PQ,csp
+455 csp,0.0,0.0,0.0,PQ,csp
+456 csp,0.0,0.0,0.0,PQ,csp
+457 csp,0.0,0.0,0.0,PQ,csp
+458 csp,0.0,0.0,0.0,PQ,csp
+459 csp,0.0,0.0,0.0,PQ,csp
+517 csp,0.0,0.0,0.0,PQ,csp
+518 csp,0.0,0.0,0.0,PQ,csp
+519 csp,0.0,0.0,0.0,PQ,csp
+520 csp,0.0,0.0,0.0,PQ,csp
+521 csp,0.0,0.0,0.0,PQ,csp
+522 csp,0.0,0.0,0.0,PQ,csp
+523 csp,0.0,0.0,0.0,PQ,csp
+524 csp,0.0,0.0,0.0,PQ,csp
+183 offwind-dc,0.0,0.0,0.0,PQ,offwind-dc
+413 offwind-dc,0.0,0.0,0.0,PQ,offwind-dc
+416 offwind-dc,0.0,0.0,0.0,PQ,offwind-dc
+514 offwind-dc,0.0,0.0,0.0,PQ,offwind-dc
+515 offwind-dc,0.0,0.0,0.0,PQ,offwind-dc
+516 offwind-dc,0.0,0.0,0.0,PQ,offwind-dc
+53 offwind-dc,0.0,0.0,0.0,PQ,offwind-dc
+58 offwind-dc,0.0,0.0,0.0,PQ,offwind-dc
+59 offwind-dc,0.0,0.0,0.0,PQ,offwind-dc
+75 offwind-dc,0.0,0.0,0.0,PQ,offwind-dc
+81 offwind-dc,0.0,0.0,0.0,PQ,offwind-dc
+96 offwind-dc,0.0,0.0,0.0,PQ,offwind-dc
+116 offwind-dc,0.0,0.0,0.0,PQ,offwind-dc
+123 offwind-dc,0.0,0.0,0.0,PQ,offwind-dc
+272 offwind-dc,0.0,0.0,0.0,PQ,offwind-dc
+304 offwind-dc,0.0,0.0,0.0,PQ,offwind-dc
+305 offwind-dc,0.0,0.0,0.0,PQ,offwind-dc
+306 offwind-dc,0.0,0.0,0.0,PQ,offwind-dc
+326 offwind-dc,0.0,0.0,0.0,PQ,offwind-dc
+336 offwind-dc,0.0,0.0,0.0,PQ,offwind-dc
+337 offwind-dc,0.0,0.0,0.0,PQ,offwind-dc
+338 offwind-dc,0.0,0.0,0.0,PQ,offwind-dc
+339 offwind-dc,0.0,0.0,0.0,PQ,offwind-dc
+128 offwind-dc,0.0,0.0,0.0,PQ,offwind-dc
+129 offwind-dc,0.0,0.0,0.0,PQ,offwind-dc
+130 offwind-dc,0.0,0.0,0.0,PQ,offwind-dc
+342 offwind-dc,0.0,0.0,0.0,PQ,offwind-dc
+254 offwind-dc,0.0,0.0,0.0,PQ,offwind-dc
+258 offwind-dc,0.0,0.0,0.0,PQ,offwind-dc
+471 offwind-dc,0.0,0.0,0.0,PQ,offwind-dc
+200 offwind-dc,0.0,0.0,0.0,PQ,offwind-dc
+218 offwind-dc,0.0,0.0,0.0,PQ,offwind-dc
+225 offwind-dc,0.0,0.0,0.0,PQ,offwind-dc
+144 offwind-dc,0.0,0.0,0.0,PQ,offwind-dc
+153 offwind-dc,0.0,0.0,0.0,PQ,offwind-dc
+154 offwind-dc,0.0,0.0,0.0,PQ,offwind-dc
+359 offwind-dc,0.0,0.0,0.0,PQ,offwind-dc
+360 offwind-dc,0.0,0.0,0.0,PQ,offwind-dc
+380 offwind-dc,0.0,0.0,0.0,PQ,offwind-dc
+381 offwind-dc,0.0,0.0,0.0,PQ,offwind-dc
+399 offwind-dc,0.0,0.0,0.0,PQ,offwind-dc
+497 offwind-dc,0.0,0.0,0.0,PQ,offwind-dc
+500 offwind-dc,0.0,0.0,0.0,PQ,offwind-dc
+503 offwind-dc,0.0,0.0,0.0,PQ,offwind-dc
+511 offwind-dc,0.0,0.0,0.0,PQ,offwind-dc
+4 offwind-dc,0.0,0.0,0.0,PQ,offwind-dc
+5 offwind-dc,0.0,0.0,0.0,PQ,offwind-dc
+6 offwind-dc,0.0,0.0,0.0,PQ,offwind-dc
+228 offwind-dc,0.0,0.0,0.0,PQ,offwind-dc
+131 offwind-dc,0.0,0.0,0.0,PQ,offwind-dc
+132 offwind-dc,0.0,0.0,0.0,PQ,offwind-dc
+133 offwind-dc,0.0,0.0,0.0,PQ,offwind-dc
+134 offwind-dc,0.0,0.0,0.0,PQ,offwind-dc
+135 offwind-dc,0.0,0.0,0.0,PQ,offwind-dc
+136 offwind-dc,0.0,0.0,0.0,PQ,offwind-dc
+137 offwind-dc,0.0,0.0,0.0,PQ,offwind-dc
+138 offwind-dc,0.0,0.0,0.0,PQ,offwind-dc
+141 offwind-dc,0.0,0.0,0.0,PQ,offwind-dc
+345 offwind-dc,0.0,0.0,0.0,PQ,offwind-dc
+347 offwind-dc,0.0,0.0,0.0,PQ,offwind-dc
+350 offwind-dc,0.0,0.0,0.0,PQ,offwind-dc
+494 offwind-dc,0.0,0.0,0.0,PQ,offwind-dc
+495 offwind-dc,0.0,0.0,0.0,PQ,offwind-dc
+20 offwind-dc,0.0,0.0,0.0,PQ,offwind-dc
+21 offwind-dc,0.0,0.0,0.0,PQ,offwind-dc
+22 offwind-dc,0.0,0.0,0.0,PQ,offwind-dc
+257 offwind-dc,0.0,0.0,0.0,PQ,offwind-dc
+189 offwind-dc,0.0,0.0,0.0,PQ,offwind-dc
+190 offwind-dc,0.0,0.0,0.0,PQ,offwind-dc
+203 offwind-dc,0.0,0.0,0.0,PQ,offwind-dc
+204 offwind-dc,0.0,0.0,0.0,PQ,offwind-dc
+205 offwind-dc,0.0,0.0,0.0,PQ,offwind-dc
+206 offwind-dc,0.0,0.0,0.0,PQ,offwind-dc
+207 offwind-dc,0.0,0.0,0.0,PQ,offwind-dc
+208 offwind-dc,0.0,0.0,0.0,PQ,offwind-dc
+212 offwind-dc,0.0,0.0,0.0,PQ,offwind-dc
+213 offwind-dc,0.0,0.0,0.0,PQ,offwind-dc
+216 offwind-dc,0.0,0.0,0.0,PQ,offwind-dc
+358 offwind-dc,0.0,0.0,0.0,PQ,offwind-dc
+368 offwind-dc,0.0,0.0,0.0,PQ,offwind-dc
+417 offwind-dc,0.0,0.0,0.0,PQ,offwind-dc
+430 offwind-dc,0.0,0.0,0.0,PQ,offwind-dc
+431 offwind-dc,0.0,0.0,0.0,PQ,offwind-dc
+432 offwind-dc,0.0,0.0,0.0,PQ,offwind-dc
+434 offwind-dc,0.0,0.0,0.0,PQ,offwind-dc
+445 offwind-dc,0.0,0.0,0.0,PQ,offwind-dc
+446 offwind-dc,0.0,0.0,0.0,PQ,offwind-dc
+447 offwind-dc,0.0,0.0,0.0,PQ,offwind-dc
+448 offwind-dc,0.0,0.0,0.0,PQ,offwind-dc
+449 offwind-dc,0.0,0.0,0.0,PQ,offwind-dc
+450 offwind-dc,0.0,0.0,0.0,PQ,offwind-dc
+451 offwind-dc,0.0,0.0,0.0,PQ,offwind-dc
+452 offwind-dc,0.0,0.0,0.0,PQ,offwind-dc
+161 solar,0.1881854607088807,9.443192872445403,0.30860108930469116,PV,solar
+162 solar,0.06908163836805703,1.9920656062734565,0.11328541945285941,PV,solar
+163 solar,2.1248127050731407,15.700649086575297,3.484432393894681,PV,solar
+164 solar,1.9762792288703939,10.428104338913606,1.9762792288703939,Slack,solar
+166 solar,0.07749476320094054,-0.9828710561027078,0.12708191296571705,PV,solar
+167 solar,0.10197954545895119,10.911674804733435,0.16723395472147892,PV,solar
+168 solar,0.0,0.0,0.0,PQ,solar
+170 solar,0.8569703754407866,0.0,1.405326375197468,PV,solar
+171 solar,0.5713437427358623,-305.10673359265377,0.9369337073732056,PV,solar
+173 solar,1.5129634553502331,0.0,2.4810746199014817,PV,solar
+407 solar,1.8054708165848765,0.0,5.6661499735830505,PV,solar
+408 solar,0.14277108158306684,26.260744716295708,0.23412707406712077,PV,solar
+409 solar,0.0939777974965639,-50.2192000416274,0.15411206885297207,PV,solar
+411 solar,0.43135758260063095,18.885589031062743,0.7073735631272976,PV,solar
+412 solar,2.9442761723833577,0.0,9.240088625706623,PV,solar
+174 solar,1.2996540297583241,46.71553070348649,2.131273307681857,PV,solar
+175 solar,0.14949804339639153,18407.432897919924,0.2451584669041822,PV,solar
+176 solar,0.0633110489083156,0.7524941821038243,0.1038223600512553,PV,solar
+177 solar,0.11608411593132334,12794.89061384881,0.19036372147153804,PV,solar
+178 solar,0.20976545144941094,-2.21704588391232,0.3439896290177302,PV,solar
+179 solar,0.15331403143430833,16525.055848985732,0.2514162195532912,PV,solar
+181 solar,0.0960578484464813,-13303583.551744172,0.15752309745494672,PV,solar
+183 solar,0.7687211720756718,0.0,1.2606084985551498,PV,solar
+352 solar,2.3526442843030595,3024.90610689558,3.8580482580720297,PV,solar
+413 solar,0.09054645243264206,933.6096301045566,0.1484850835347775,PV,solar
+414 solar,0.40527713177964275,-893782.6207304421,0.6646048205124513,PV,solar
+415 solar,0.9912615565056435,732971.5543032205,1.6255474518126216,PV,solar
+416 solar,0.40366080939337673,0.0,0.661954249914753,PV,solar
+472 solar,1.5552023331497773,23.741938653468836,2.5503412021913423,PV,solar
+514 solar,0.10246746107295561,5.562520745846085,0.16803407652368052,PV,solar
+515 solar,0.0,0.0,0.0,PQ,solar
+516 solar,0.20252569323736366,-4.634699593973393,0.3321173129412155,PV,solar
+24 solar,0.13350971822858443,480717781049163.4,0.21893957334908604,PV,solar
+26 solar,0.11881401161678169,318132078287.5745,0.1948404157870669,PV,solar
+28 solar,0.0,0.0,0.0,PQ,solar
+29 solar,0.0,0.0,0.0,PQ,solar
+31 solar,0.39630827148744346,-1233032158474808.8,0.6498969889638917,PV,solar
+33 solar,0.8738441889628006,3065.3443512863896,1.432997361117434,PV,solar
+34 solar,0.7516919695051408,21376.24646549504,1.2326826936419537,PV,solar
+36 solar,0.5842647770517769,1081.9723700336979,0.9581226198950027,PV,solar
+38 solar,0.0,0.0,0.0,PQ,solar
+40 solar,0.0,0.0,0.0,PQ,solar
+41 solar,0.7905449680738653,-319887407.0203609,1.296396849007072,PV,solar
+42 solar,0.0,0.0,0.0,PQ,solar
+44 solar,0.0,0.0,0.0,PQ,solar
+45 solar,0.6654517342091327,572.4268814831267,1.0912592783898476,PV,solar
+46 solar,0.0,0.0,0.0,PQ,solar
+48 solar,0.19347338172037798,-185645526055.01343,0.3172726316127852,PV,solar
+49 solar,0.0,0.0,0.0,PQ,solar
+51 solar,0.0,0.0,0.0,PQ,solar
+53 solar,0.06602511292353223,0.0,0.10827309236810635,PV,solar
+54 solar,0.41969636854866565,2120255694.3631208,0.6882506014197577,PV,solar
+55 solar,1.4040573855993852,66.53527913202838,2.3024820143388443,PV,solar
+56 solar,0.17717251965206965,-553118.1948132458,0.2905412158491226,PV,solar
+58 solar,0.0,0.0,0.0,PQ,solar
+60 solar,0.0631912953907981,-231438374959.11057,0.10362597896094812,PV,solar
+61 solar,0.18202947068082856,-2833909093.963812,0.2985060202103546,PV,solar
+62 solar,0.0,0.0,0.0,PQ,solar
+63 solar,0.3189560190378203,685.9330872470637,0.5230487761625152,PV,solar
+64 solar,1.2630214560365844,11693.746091390887,2.0712003769040024,PV,solar
+66 solar,0.0,0.0,0.0,PQ,solar
+67 solar,0.0,0.0,0.0,PQ,solar
+69 solar,0.2275423244238024,4440.254724613004,0.373141521749842,PV,solar
+70 solar,0.3384796303653436,24.562825041349747,0.5550651056926466,PV,solar
+71 solar,0.6917045571257094,36.63456267263325,1.134310690113476,PV,solar
+72 solar,1.1449952789493216,-1268343294121.26,1.8776519131789362,PV,solar
+74 solar,0.0,0.0,0.0,PQ,solar
+75 solar,0.0,0.0,0.0,PQ,solar
+77 solar,0.0,0.0,0.0,PQ,solar
+79 solar,0.0,0.0,0.0,PQ,solar
+81 solar,0.0,0.0,0.0,PQ,solar
+82 solar,0.0,0.0,0.0,PQ,solar
+83 solar,0.48845489196577135,0.0,0.8010061519578848,PV,solar
+85 solar,0.0,0.0,0.0,PQ,solar
+86 solar,0.2553099751218938,93393674.26605575,0.41867706535976756,PV,solar
+88 solar,0.0,0.0,0.0,PQ,solar
+89 solar,0.0,0.0,0.0,PQ,solar
+90 solar,0.17978935960105402,402778121954.404,0.2948325126142956,PV,solar
+92 solar,0.0,0.0,0.0,PQ,solar
+94 solar,0.3341169384809194,45.91764719452726,0.547910825745819,PV,solar
+95 solar,0.0,0.0,0.0,PQ,solar
+96 solar,0.0,0.0,0.0,PQ,solar
+97 solar,1.0757189080335303,2217.249588993283,1.7640471562165392,PV,solar
+98 solar,0.300838150930953,38.55837021989426,0.49333769320957965,PV,solar
+99 solar,0.0,0.0,0.0,PQ,solar
+101 solar,1.2731729430112977,59.93808102068866,2.0878475712550326,PV,solar
+102 solar,0.424361533859882,97.1146706280114,0.424361533859882,Slack,solar
+103 solar,0.0,0.0,0.0,PQ,solar
+104 solar,0.4568338060234553,1080.146678172577,0.7491514468704823,PV,solar
+105 solar,0.0,0.0,0.0,PQ,solar
+107 solar,0.0,0.0,0.0,PQ,solar
+108 solar,0.0,0.0,0.0,PQ,solar
+109 solar,0.32382794923744873,10814.327643022161,0.5310381445279472,PV,solar
+111 solar,0.0,0.0,0.0,PQ,solar
+113 solar,0.5089473826927234,67.54438239921073,0.8346113249456474,PV,solar
+114 solar,0.6078289517715137,25.566685759713113,0.9967649781286518,PV,solar
+115 solar,0.0,0.0,0.0,PQ,solar
+117 solar,0.0,0.0,0.0,PQ,solar
+119 solar,0.25957560418352993,248.87743415108648,0.4256721741744016,PV,solar
+120 solar,0.0,0.0,0.0,PQ,solar
+121 solar,0.0,0.0,0.0,PQ,solar
+122 solar,0.1913424235994351,26.195179266545004,0.31377812149011963,PV,solar
+123 solar,0.0,0.0,0.0,PQ,solar
+125 solar,0.0,0.0,0.0,PQ,solar
+127 solar,0.43559418523719073,1480.458787101579,0.7143210721626317,PV,solar
+262 solar,0.446635734671778,3617.0827725131267,0.7324278598511688,PV,solar
+264 solar,0.0,0.0,0.0,PQ,solar
+265 solar,0.0,0.0,0.0,PQ,solar
+266 solar,0.1975566348011731,1330.0496873698405,0.32396866617301856,PV,solar
+268 solar,0.0,0.0,0.0,PQ,solar
+270 solar,0.0,0.0,0.0,PQ,solar
+272 solar,0.06357702761719858,-67.27011329739915,0.1042585325322958,PV,solar
+273 solar,0.0,0.0,0.0,PQ,solar
+275 solar,0.0,0.0,0.0,PQ,solar
+277 solar,0.492168564990826,-2.5384473184303916e+16,0.80709612052685,PV,solar
+279 solar,0.0,0.0,0.0,PQ,solar
+280 solar,0.0,0.0,0.0,PQ,solar
+281 solar,0.24094021701178162,-78524.6261727357,0.3951124233883792,PV,solar
+282 solar,0.0,0.0,0.0,PQ,solar
+283 solar,0.0,0.0,0.0,PQ,solar
+284 solar,0.0,0.0,0.0,PQ,solar
+285 solar,0.0,0.0,0.0,PQ,solar
+286 solar,0.07314790341226556,-1404641200139.6826,0.11995359571534747,PV,solar
+288 solar,0.0,0.0,0.0,PQ,solar
+289 solar,0.7194089052845738,1802.375528425665,1.1797424253181845,PV,solar
+290 solar,0.0,0.0,0.0,PQ,solar
+291 solar,0.0,0.0,0.0,PQ,solar
+292 solar,0.0,0.0,0.0,PQ,solar
+293 solar,0.0,0.0,0.0,PQ,solar
+295 solar,0.0,0.0,0.0,PQ,solar
+296 solar,0.0,0.0,0.0,PQ,solar
+297 solar,0.0,0.0,0.0,PQ,solar
+299 solar,0.5902737611282266,5957.469867785569,0.9679766172475166,PV,solar
+300 solar,0.0,0.0,0.0,PQ,solar
+301 solar,0.0,0.0,0.0,PQ,solar
+302 solar,0.0,0.0,0.0,PQ,solar
+303 solar,0.0,0.0,0.0,PQ,solar
+304 solar,0.0,0.0,0.0,PQ,solar
+305 solar,0.0,0.0,0.0,PQ,solar
+306 solar,0.0,0.0,0.0,PQ,solar
+307 solar,0.0,0.0,0.0,PQ,solar
+308 solar,0.0,0.0,0.0,PQ,solar
+309 solar,0.0,0.0,0.0,PQ,solar
+310 solar,0.3556860210415341,12.3296955996572,0.3556860210415341,PV,solar
+311 solar,0.24569103046581534,5321557090.071004,0.40290317513655083,PV,solar
+312 solar,0.43633904878392493,8.72103727922323,0.43633904878392493,PV,solar
+313 solar,0.13419739705217418,-176450839.40404952,0.2200672823296425,PV,solar
+315 solar,0.5115322757340646,63.946725387035684,0.8388502326980798,PV,solar
+316 solar,0.07765595370218098,-1160287691973968.2,0.12734624563031818,PV,solar
+317 solar,0.0,0.0,0.0,PQ,solar
+319 solar,0.26930112107777165,18.673251924770017,0.44162082980543965,PV,solar
+320 solar,0.5408710236375283,775.2682343937745,0.8869621831523763,PV,solar
+321 solar,0.0,0.0,0.0,PQ,solar
+322 solar,0.0,0.0,0.0,PQ,solar
+323 solar,0.0,0.0,0.0,PQ,solar
+324 solar,0.18182639702294823,219.9765405610846,0.298173004302564,PV,solar
+325 solar,0.0,0.0,0.0,PQ,solar
+326 solar,0.0,0.0,0.0,PQ,solar
+327 solar,0.0,0.0,0.0,PQ,solar
+328 solar,0.0,0.0,0.0,PQ,solar
+329 solar,0.0,0.0,0.0,PQ,solar
+331 solar,0.0,0.0,0.0,PQ,solar
+332 solar,0.0938235317784394,-933532623644.8898,0.15385909198389697,PV,solar
+333 solar,0.17980289695753657,-10079020.392940694,0.2948547122196269,PV,solar
+334 solar,0.0,0.0,0.0,PQ,solar
+335 solar,0.0,0.0,0.0,PQ,solar
+336 solar,0.0,0.0,0.0,PQ,solar
+337 solar,0.0,0.0,0.0,PQ,solar
+338 solar,0.0,0.0,0.0,PQ,solar
+339 solar,0.0,0.0,0.0,PQ,solar
+340 solar,0.2811383735015733,-2723436.2021561237,0.46103247286542537,PV,solar
+473 solar,1.2571978635678243,49.17195351158538,2.0616503990642894,PV,solar
+474 solar,0.0,0.0,0.0,PQ,solar
+475 solar,0.20606872138332638,19.660440377420358,0.33792744482474457,PV,solar
+476 solar,0.0,0.0,0.0,PQ,solar
+477 solar,0.18653497933326266,3.436539509078357,0.30589450215138936,PV,solar
+478 solar,0.2845195847957884,4618.02651402374,0.4665772449462947,PV,solar
+479 solar,2.167593584799243,0.0,3.5545877929098673,PV,solar
+480 solar,0.0,0.0,0.0,PQ,solar
+481 solar,0.0,0.0,0.0,PQ,solar
+483 solar,0.0,0.0,0.0,PQ,solar
+484 solar,1.061234320901372,86.47998608248336,1.7402942087238118,PV,solar
+485 solar,0.16758815710650035,6.614215684985318,0.16758815710650035,PV,solar
+486 solar,1.39609012514519,-4.67191102914364,1.3960901251452043,Slack,solar
+487 solar,0.0,0.0,0.0,PQ,solar
+488 solar,0.4457035814232542,54.165396284176666,0.7308992427794261,PV,solar
+489 solar,0.0,0.0,0.0,PQ,solar
+490 solar,0.0,0.0,0.0,PQ,solar
+491 solar,0.0,0.0,0.0,PQ,solar
+492 solar,0.0,0.0,0.0,PQ,solar
+493 solar,0.0,0.0,0.0,PQ,solar
+128 solar,0.08964608358250219,-14.886866259110942,0.14700858898050898,PV,solar
+129 solar,0.3097094196099802,0.0,0.5078854864745307,PV,solar
+130 solar,0.20821635495625637,-8.72089834576791,0.34144930064472634,PV,solar
+342 solar,0.10528629819911513,-13.213157792861104,0.17265662390023395,PV,solar
+13 solar,0.0,0.0,0.0,PQ,solar
+15 solar,0.19003938896200573,-543033.4812323204,0.3116413044002249,PV,solar
+16 solar,0.0949643790276225,-431409.4783288264,0.15572994163669138,PV,solar
+17 solar,0.21528167922257635,-768281.1783783241,0.3530355664309562,PV,solar
+254 solar,1.057901501089975,0.0,1.057901501089975,PV,solar
+255 solar,0.13501933324165658,-2.644042186606372,0.13501933324165658,PV,solar
+256 solar,0.37684968756837967,-15.254115146272746,0.37684968756837967,PV,solar
+258 solar,0.5832282200761575,1594.2041237309977,0.9564227935077911,PV,solar
+470 solar,0.10450633682517005,0.6991204647312199,0.10450633682517006,PV,solar
+471 solar,0.8636828672984611,0.0,0.8636828672984612,PV,solar
+7 solar,1.248335792645764,12085292.08487558,2.047117688993377,PV,solar
+231 solar,0.43210295726665104,3728.2537025565994,0.7085958862175482,PV,solar
+232 solar,0.5210394390933766,1794.380584802094,0.8544408152958506,PV,solar
+233 solar,1.310135684054874,-37337.206289729875,2.1484619359714485,PV,solar
+234 solar,0.1261016289499302,13.457740720248923,0.20679121495600208,PV,solar
+235 solar,0.3608641668479502,-2082480.730703802,0.5917730018079547,PV,solar
+236 solar,25.23774077161447,-119242305.34845859,41.386801426482876,PV,solar
+238 solar,7.099872499840595,-7268842.430515556,11.64292065455953,PV,solar
+239 solar,0.0,0.0,0.0,PQ,solar
+240 solar,0.12856290475093882,6.261647113268086,0.210827405586295,PV,solar
+241 solar,0.6186115285179202,45.82531817006912,1.0144470823513583,PV,solar
+463 solar,0.1116828050685552,17022103.699090544,0.18314611113382973,PV,solar
+465 solar,0.2858940003959775,324.2533970417678,0.46883111806581185,PV,solar
+200 solar,0.0,0.0,0.0,PQ,solar
+217 solar,0.9727096580531432,-39.074835628664104,1.5951246122927913,PV,solar
+218 solar,0.0,0.0,0.0,PQ,solar
+219 solar,0.2516133858385084,402439210511.0666,0.41261511203315254,PV,solar
+221 solar,0.0,0.0,0.0,PQ,solar
+223 solar,0.8225709317180716,9.387776756076889,0.8225709317180716,Slack,solar
+225 solar,0.19435609863912362,74160831000.62776,0.3187201791631987,PV,solar
+227 solar,0.43859001993162133,9404.677149629879,0.7192338738562135,PV,solar
+429 solar,1.1788627690610582,17.885158352166773,1.9331904457580606,PV,solar
+460 solar,0.6888269551385114,-2.0422342491645793,1.1295917755677427,PV,solar
+461 solar,0.0,0.0,0.0,PQ,solar
+142 solar,0.0,0.0,0.0,PQ,solar
+144 solar,0.0,0.0,0.0,PQ,solar
+146 solar,0.0,0.0,0.0,PQ,solar
+148 solar,0.0,0.0,0.0,PQ,solar
+149 solar,0.12162638424922134,-23654959515.566933,0.1994523621862853,PV,solar
+151 solar,0.18942458179982416,-5103214648.994172,0.3106330960123566,PV,solar
+153 solar,0.0,0.0,0.0,PQ,solar
+155 solar,0.0,0.0,0.0,PQ,solar
+158 solar,0.0,0.0,0.0,PQ,solar
+160 solar,0.12926875477616345,41892538.33856801,0.21198491311025314,PV,solar
+259 solar,0.0,0.0,0.0,PQ,solar
+353 solar,0.0,0.0,0.0,PQ,solar
+354 solar,0.06349160459875482,-433609226.41749537,0.10411844925251351,PV,solar
+356 solar,0.0,0.0,0.0,PQ,solar
+357 solar,0.0,0.0,0.0,PQ,solar
+359 solar,0.0,0.0,0.0,PQ,solar
+361 solar,0.06302119815241661,1343167402.1935968,0.10334704033915175,PV,solar
+363 solar,0.06927392847705763,15307689893.87694,0.11360075166224781,PV,solar
+365 solar,0.10522560850334563,-694184651.7592937,0.172557100238026,PV,solar
+366 solar,0.08863615210309478,1178143052.744894,0.1453524251435462,PV,solar
+369 solar,0.0,0.0,0.0,PQ,solar
+370 solar,0.0,0.0,0.0,PQ,solar
+371 solar,0.0,0.0,0.0,PQ,solar
+372 solar,0.0,0.0,0.0,PQ,solar
+373 solar,0.06418939068964061,526266830.123856,0.10526273291256812,PV,solar
+375 solar,0.09167451949225303,14125226.113994824,0.1503349752431663,PV,solar
+376 solar,0.0,0.0,0.0,PQ,solar
+377 solar,0.0,0.0,0.0,PQ,solar
+379 solar,0.10518661216683503,5.8360472346708265,0.1724931510260054,PV,solar
+380 solar,0.0,0.0,0.0,PQ,solar
+381 solar,0.0,0.0,0.0,PQ,solar
+382 solar,0.0,0.0,0.0,PQ,solar
+383 solar,0.0,0.0,0.0,PQ,solar
+384 solar,0.10897034084681928,10.4146746084891,0.17869800228219726,PV,solar
+385 solar,0.0,0.0,0.0,PQ,solar
+386 solar,0.0,0.0,0.0,PQ,solar
+387 solar,0.0,0.0,0.0,PQ,solar
+388 solar,0.0,0.0,0.0,PQ,solar
+390 solar,0.19452706299553016,-20999648.77809706,0.31900053975227183,PV,solar
+391 solar,0.06147238207035176,428.8397078103007,0.10080717180596449,PV,solar
+392 solar,0.07757672590496413,-10945452.625923472,0.12721632175398773,PV,solar
+393 solar,0.0,0.0,0.0,PQ,solar
+394 solar,0.0,0.0,0.0,PQ,solar
+395 solar,0.0,0.0,0.0,PQ,solar
+396 solar,0.08509551894928138,50071359.230555,0.1395462207535832,PV,solar
+398 solar,0.0,0.0,0.0,PQ,solar
+399 solar,0.0,0.0,0.0,PQ,solar
+400 solar,0.0,0.0,0.0,PQ,solar
+401 solar,0.0,0.0,0.0,PQ,solar
+403 solar,0.0,0.0,0.0,PQ,solar
+405 solar,0.0,0.0,0.0,PQ,solar
+406 solar,0.09272705676169286,1417.0566644640644,0.1520610073535077,PV,solar
+497 solar,0.0,0.0,0.0,PQ,solar
+498 solar,0.0,0.0,0.0,PQ,solar
+499 solar,0.08477696456446353,-1323917.7898356922,0.13902383060831233,PV,solar
+500 solar,0.0,0.0,0.0,PQ,solar
+501 solar,0.0964142747649235,519.7397909456756,0.15810759292932494,PV,solar
+502 solar,0.0,0.0,0.0,PQ,solar
+503 solar,0.0,0.0,0.0,PQ,solar
+504 solar,0.0,0.0,0.0,PQ,solar
+505 solar,0.0,0.0,0.0,PQ,solar
+506 solar,0.2730511942591767,8.647702585350666,0.4477704901691814,PV,solar
+507 solar,0.0,0.0,0.0,PQ,solar
+508 solar,0.3327396000580386,19.257978837986336,0.5456521595553434,PV,solar
+509 solar,0.0,0.0,0.0,PQ,solar
+510 solar,0.360821458616689,21.201913329350816,0.5917029655435172,PV,solar
+511 solar,0.0,0.0,0.0,PQ,solar
+512 solar,0.08298410988206249,2.1483839293288245,0.1360837686828595,PV,solar
+513 solar,0.0,0.0,0.0,PQ,solar
+0 solar,0.19711258254111447,-25.812922775450765,0.32324047489487145,PV,solar
+1 solar,0.0,0.0,0.0,PQ,solar
+3 solar,0.3015225297801276,27.708692062050254,0.4944599906365795,PV,solar
+4 solar,0.0,0.0,0.0,PQ,solar
+5 solar,0.0,0.0,0.0,PQ,solar
+6 solar,0.0,0.0,0.0,PQ,solar
+224 solar,0.8808010643402667,24.77753274743357,1.4444057840187348,PV,solar
+228 solar,0.0,0.0,0.0,PQ,solar
+229 solar,0.0,0.0,0.0,PQ,solar
+230 solar,0.09437895655490554,5.036048345472473,0.15476992053780647,PV,solar
+462 solar,0.19743834309573208,-456444784039.9733,0.3237746822753396,PV,solar
+8 solar,0.5277929555396894,608365840.7410734,0.8655157544761597,PV,solar
+10 solar,2.9973490920433083,-189.39545968439805,4.915285120044031,PV,solar
+12 solar,1.4562854065802437,3.0005577761434346,2.3881295670573555,PV,solar
+243 solar,1.102952423569275,0.0,1.8087067836302018,PV,solar
+244 solar,3.881329158505247,0.0,6.364904077885836,PV,solar
+245 solar,5.872639051078669,-13.565460762215167,9.630408222980321,PV,solar
+246 solar,2.485413481978724,11.924127107695883,4.075773468481372,PV,solar
+247 solar,1.0021190950155103,287.23408115752534,1.6433524841391938,PV,solar
+248 solar,0.374637568066891,-4.317858016972007,0.6143596915744458,PV,solar
+249 solar,2.4357885947881366,1060192659.1123346,3.994394736107734,PV,solar
+467 solar,3.397728220012962,0.4866755640308309,5.571857814665951,PV,solar
+468 solar,5.146085152880077,33.898313156596245,8.438948885058823,PV,solar
+469 solar,3.417550176627832,9.924352078467646,5.604363393898569,PV,solar
+131 solar,0.18840635906950962,0.0,0.3089633355401809,PV,solar
+133 solar,0.08518921154218258,216.9829157909123,0.13969986512185784,PV,solar
+134 solar,1.3861308532484933,0.0,2.2730846985733124,PV,solar
+135 solar,8.217237932888114,0.0,13.475263007103452,PV,solar
+136 solar,0.0856365816576436,0.0,0.14043349727618887,PV,solar
+137 solar,3.941082304789877,0.0,6.462891913733289,PV,solar
+138 solar,0.29380527667841866,0.0,0.48180464146849683,PV,solar
+139 solar,15.173985606539155,0.0,24.88347648980039,PV,solar
+141 solar,2.731169474192214,0.0,4.478783172921621,PV,solar
+242 solar,20.552769772400595,0.0,33.70402323377811,PV,solar
+341 solar,0.9033937420502337,0.0,1.481455006234639,PV,solar
+343 solar,9.690179342546227,0.0,15.890706377649826,PV,solar
+344 solar,11.1614793825175,0.0,18.303458103095657,PV,solar
+345 solar,0.746420338292856,0.0,1.224037864607896,PV,solar
+347 solar,0.45574770765432215,0.0,0.7473703786702931,PV,solar
+348 solar,0.984464396908325,0.0,1.6144009432140891,PV,solar
+349 solar,10.753087827009645,0.0,17.63374600940991,PV,solar
+350 solar,3.5028346873710223,0.0,5.744219538029072,PV,solar
+351 solar,2.723947345886858,0.0,4.466939767731148,PV,solar
+494 solar,0.391704055950098,0.0,0.6423466398302972,PV,solar
+495 solar,1.9302368328839563,0.0,3.165351813047454,PV,solar
+496 solar,9.59678048732284,0.0,15.737543703162785,PV,solar
+18 solar,0.20600728899232607,148807927.56520218,0.3378267032333917,PV,solar
+20 solar,0.306916343875303,0.5522874294775464,0.5033051846223844,PV,solar
+21 solar,0.15608921280310173,0.0,0.25596717683873527,PV,solar
+22 solar,0.5330615441037182,-8452560.158966418,0.874155593940021,PV,solar
+23 solar,0.20581134340292992,10.474155580384453,0.20581134340292992,Slack,solar
+257 solar,0.105876050246751,-11402558.81373122,0.17362374497130142,PV,solar
+261 solar,0.14166318105050163,-1147136584.9279423,0.23231025299123656,PV,solar
+156 solar,0.0,0.0,0.0,PQ,solar
+184 solar,0.2343726763977249,7456.3850959887695,0.3843424617775509,PV,solar
+185 solar,0.0,0.0,0.0,PQ,solar
+186 solar,2.6182290115013176,3669.7936238053217,4.2935746574406926,PV,solar
+187 solar,1.1833917192307888,129770.9681786493,1.9406173689141895,PV,solar
+188 solar,0.7202792297903862,13005.68658552088,1.1811696508303497,PV,solar
+189 solar,0.12441228393278778,0.0,0.20402089619419242,PV,solar
+191 solar,0.0,0.0,0.0,PQ,solar
+192 solar,0.08081006382679543,-1092623497.1736965,0.13251859962927426,PV,solar
+193 solar,0.1959170299216676,580507969.8991767,0.32127991514018805,PV,solar
+194 solar,3.4861980113839577,4355.863136048032,5.716937428600014,PV,solar
+195 solar,1.5746748942926185,-4.001358750268949,2.5822738156759155,PV,solar
+196 solar,1.2080506165215474,5491.786854701469,1.98105493798204,PV,solar
+197 solar,0.0,0.0,0.0,PQ,solar
+198 solar,2.6722596461048607,5932.624224972683,4.382178275550549,PV,solar
+199 solar,2.3079817687060036,5193.567135182311,3.784807206864248,PV,solar
+201 solar,0.6537299018485617,74992451799.48245,1.0720369100862983,PV,solar
+202 solar,9.952102829220431,65.16555446207532,16.32022879132441,PV,solar
+203 solar,0.2399563241610931,80807.65320986064,0.39349895971091015,PV,solar
+204 solar,0.17913851666471117,-310706.58776186465,0.2937652099737777,PV,solar
+205 solar,0.0,0.0,0.0,PQ,solar
+207 solar,0.20815607404205907,143905.3968977448,0.3413504473341916,PV,solar
+208 solar,0.26692011215186673,122528.49001039528,0.43771626701184985,PV,solar
+209 solar,1.735990481661362,-56.83188110224533,2.8468116061954096,PV,solar
+210 solar,1.0154699143974777,11096.763589207198,1.6652461914897259,PV,solar
+211 solar,0.0,0.0,0.0,PQ,solar
+212 solar,0.0,0.0,0.0,PQ,solar
+213 solar,0.0,0.0,0.0,PQ,solar
+214 solar,0.24474374532342397,89282239434.00972,0.40134974361361103,PV,solar
+216 solar,0.4103088077350391,67564.21220652891,0.6728561523369946,PV,solar
+251 solar,1.358577409914425,628222713.5915618,2.2279004287845714,PV,solar
+358 solar,0.0,0.0,0.0,PQ,solar
+368 solar,0.0,0.0,0.0,PQ,solar
+417 solar,0.3627649532861214,137206.1833121169,0.5948900585834653,PV,solar
+418 solar,0.29448379549702935,111505.88578530817,0.4829173291636473,PV,solar
+419 solar,0.14440292847434893,-26264.91535310876,0.2368031029501766,PV,solar
+420 solar,0.0,0.0,0.0,PQ,solar
+421 solar,0.8569040150355519,13163.004247594776,1.4052175522668071,PV,solar
+422 solar,0.06620476097303556,291466.3746817513,0.10856769314948102,PV,solar
+423 solar,2.1084854921986023,4078.9861264347774,3.4576577660386705,PV,solar
+425 solar,0.38347400197557896,13638.418454547456,0.6288503600858061,PV,solar
+426 solar,0.0,0.0,0.0,PQ,solar
+427 solar,0.0,0.0,0.0,PQ,solar
+428 solar,0.15821169054258946,-57.93513239656136,0.25944778017527115,PV,solar
+430 solar,0.08977000848423207,0.0,0.14721181062962976,PV,solar
+432 solar,1.1313186788378566,26836013220.683655,1.8552239653636051,PV,solar
+433 solar,0.12093117101467489,363436.4064381102,0.1983122976952672,PV,solar
+434 solar,0.6313077612136136,236164553759.76675,1.0352673477703642,PV,solar
+435 solar,0.40608579040233755,2761.8484449142666,0.6659309215348108,PV,solar
+436 solar,1.8483936904557072,-101794588692.39375,3.031139091138249,PV,solar
+438 solar,0.0,0.0,0.0,PQ,solar
+439 solar,0.0,0.0,0.0,PQ,solar
+440 solar,0.0,0.0,0.0,PQ,solar
+441 solar,0.0,0.0,0.0,PQ,solar
+442 solar,0.0,0.0,0.0,PQ,solar
+443 solar,0.0,0.0,0.0,PQ,solar
+445 solar,0.0,0.0,0.0,PQ,solar
+446 solar,0.0,0.0,0.0,PQ,solar
+447 solar,0.0,0.0,0.0,PQ,solar
+448 solar,0.0,0.0,0.0,PQ,solar
+449 solar,0.0,0.0,0.0,PQ,solar
+450 solar,0.0,0.0,0.0,PQ,solar
+451 solar,0.0,0.0,0.0,PQ,solar
+452 solar,0.0,0.0,0.0,PQ,solar
+453 solar,0.0719818419329093,897660556.226413,0.11804139781562632,PV,solar
+454 solar,0.0,0.0,0.0,PQ,solar
+455 solar,3.1229457951758417,689.9899298732428,5.121248318549241,PV,solar
+456 solar,3.517973694304553,-30.898023853379158,5.769045653782542,PV,solar
+457 solar,3.2211181042486077,17.090360445043807,5.282238872257744,PV,solar
+458 solar,2.5863039234560423,516.0956925645933,4.2412214261665655,PV,solar
+459 solar,2.500623738967078,204.49528066416084,4.100716425591494,PV,solar
+517 solar,0.34422691490758456,8227.045126267574,0.5644899478860789,PV,solar
+518 solar,0.11279275200189848,4389.977357164237,0.18496628805615864,PV,solar
+519 solar,0.0,0.0,0.0,PQ,solar
+520 solar,0.0,0.0,0.0,PQ,solar
+521 solar,3.779763789621165,3767.9009074499704,6.1983493219807135,PV,solar
+522 solar,0.7782742241545958,-14.51284271017977,1.2762743330284145,PV,solar
+523 solar,2.0759868835229396,-35758296812.48941,3.4043640312282473,PV,solar
+524 solar,1.3086800507626102,1.4247957500709911,2.146074875791939,PV,solar
+183 offwind-ac,0.0,0.0,0.0,PQ,offwind-ac
+413 offwind-ac,0.0,0.0,0.0,PQ,offwind-ac
+416 offwind-ac,0.0,0.0,0.0,PQ,offwind-ac
+514 offwind-ac,0.0,0.0,0.0,PQ,offwind-ac
+515 offwind-ac,0.0,0.0,0.0,PQ,offwind-ac
+516 offwind-ac,0.0,0.0,0.0,PQ,offwind-ac
+53 offwind-ac,0.0,0.0,0.0,PQ,offwind-ac
+58 offwind-ac,0.0,0.0,0.0,PQ,offwind-ac
+59 offwind-ac,0.0,0.0,0.0,PQ,offwind-ac
+75 offwind-ac,0.0,0.0,0.0,PQ,offwind-ac
+81 offwind-ac,0.0,0.0,0.0,PQ,offwind-ac
+96 offwind-ac,0.0,0.0,0.0,PQ,offwind-ac
+116 offwind-ac,0.0,0.0,0.0,PQ,offwind-ac
+123 offwind-ac,0.0,0.0,0.0,PQ,offwind-ac
+272 offwind-ac,0.0,0.0,0.0,PQ,offwind-ac
+304 offwind-ac,0.0,0.0,0.0,PQ,offwind-ac
+305 offwind-ac,0.0,0.0,0.0,PQ,offwind-ac
+306 offwind-ac,0.0,0.0,0.0,PQ,offwind-ac
+326 offwind-ac,0.0,0.0,0.0,PQ,offwind-ac
+336 offwind-ac,0.0,0.0,0.0,PQ,offwind-ac
+337 offwind-ac,0.0,0.0,0.0,PQ,offwind-ac
+338 offwind-ac,0.0,0.0,0.0,PQ,offwind-ac
+339 offwind-ac,0.0,0.0,0.0,PQ,offwind-ac
+128 offwind-ac,0.0,0.0,0.0,PQ,offwind-ac
+129 offwind-ac,0.0,0.0,0.0,PQ,offwind-ac
+130 offwind-ac,0.0,0.0,0.0,PQ,offwind-ac
+342 offwind-ac,0.0,0.0,0.0,PQ,offwind-ac
+254 offwind-ac,0.0,0.0,0.0,PQ,offwind-ac
+258 offwind-ac,0.0,0.0,0.0,PQ,offwind-ac
+471 offwind-ac,0.0,0.0,0.0,PQ,offwind-ac
+200 offwind-ac,0.0,0.0,0.0,PQ,offwind-ac
+218 offwind-ac,0.0,0.0,0.0,PQ,offwind-ac
+225 offwind-ac,0.0,0.0,0.0,PQ,offwind-ac
+144 offwind-ac,0.0,0.0,0.0,PQ,offwind-ac
+153 offwind-ac,0.0,0.0,0.0,PQ,offwind-ac
+154 offwind-ac,0.0,0.0,0.0,PQ,offwind-ac
+359 offwind-ac,0.0,0.0,0.0,PQ,offwind-ac
+360 offwind-ac,0.0,0.0,0.0,PQ,offwind-ac
+380 offwind-ac,0.0,0.0,0.0,PQ,offwind-ac
+381 offwind-ac,0.0,0.0,0.0,PQ,offwind-ac
+399 offwind-ac,0.0,0.0,0.0,PQ,offwind-ac
+497 offwind-ac,0.0,0.0,0.0,PQ,offwind-ac
+500 offwind-ac,0.0,0.0,0.0,PQ,offwind-ac
+503 offwind-ac,0.0,0.0,0.0,PQ,offwind-ac
+511 offwind-ac,0.0,0.0,0.0,PQ,offwind-ac
+4 offwind-ac,0.0,0.0,0.0,PQ,offwind-ac
+5 offwind-ac,0.0,0.0,0.0,PQ,offwind-ac
+6 offwind-ac,0.0,0.0,0.0,PQ,offwind-ac
+228 offwind-ac,0.0,0.0,0.0,PQ,offwind-ac
+131 offwind-ac,0.0,0.0,0.0,PQ,offwind-ac
+132 offwind-ac,0.0,0.0,0.0,PQ,offwind-ac
+133 offwind-ac,0.0,0.0,0.0,PQ,offwind-ac
+134 offwind-ac,0.0,0.0,0.0,PQ,offwind-ac
+135 offwind-ac,0.0,0.0,0.0,PQ,offwind-ac
+136 offwind-ac,0.0,0.0,0.0,PQ,offwind-ac
+137 offwind-ac,0.0,0.0,0.0,PQ,offwind-ac
+138 offwind-ac,0.0,0.0,0.0,PQ,offwind-ac
+141 offwind-ac,0.0,0.0,0.0,PQ,offwind-ac
+345 offwind-ac,0.0,0.0,0.0,PQ,offwind-ac
+347 offwind-ac,0.0,0.0,0.0,PQ,offwind-ac
+350 offwind-ac,0.0,0.0,0.0,PQ,offwind-ac
+494 offwind-ac,0.0,0.0,0.0,PQ,offwind-ac
+495 offwind-ac,0.0,0.0,0.0,PQ,offwind-ac
+20 offwind-ac,0.0,0.0,0.0,PQ,offwind-ac
+21 offwind-ac,0.0,0.0,0.0,PQ,offwind-ac
+22 offwind-ac,0.0,0.0,0.0,PQ,offwind-ac
+257 offwind-ac,0.0,0.0,0.0,PQ,offwind-ac
+189 offwind-ac,0.0,0.0,0.0,PQ,offwind-ac
+190 offwind-ac,0.0,0.0,0.0,PQ,offwind-ac
+203 offwind-ac,0.0,0.0,0.0,PQ,offwind-ac
+204 offwind-ac,0.0,0.0,0.0,PQ,offwind-ac
+205 offwind-ac,0.0,0.0,0.0,PQ,offwind-ac
+206 offwind-ac,0.0,0.0,0.0,PQ,offwind-ac
+207 offwind-ac,0.0,0.0,0.0,PQ,offwind-ac
+208 offwind-ac,0.0,0.0,0.0,PQ,offwind-ac
+212 offwind-ac,0.0,0.0,0.0,PQ,offwind-ac
+213 offwind-ac,0.0,0.0,0.0,PQ,offwind-ac
+216 offwind-ac,0.0,0.0,0.0,PQ,offwind-ac
+358 offwind-ac,0.0,0.0,0.0,PQ,offwind-ac
+368 offwind-ac,0.0,0.0,0.0,PQ,offwind-ac
+417 offwind-ac,0.0,0.0,0.0,PQ,offwind-ac
+430 offwind-ac,0.0,0.0,0.0,PQ,offwind-ac
+431 offwind-ac,0.0,0.0,0.0,PQ,offwind-ac
+432 offwind-ac,0.0,0.0,0.0,PQ,offwind-ac
+434 offwind-ac,0.0,0.0,0.0,PQ,offwind-ac
+445 offwind-ac,0.0,0.0,0.0,PQ,offwind-ac
+446 offwind-ac,0.0,0.0,0.0,PQ,offwind-ac
+447 offwind-ac,0.0,0.0,0.0,PQ,offwind-ac
+448 offwind-ac,0.0,0.0,0.0,PQ,offwind-ac
+449 offwind-ac,0.0,0.0,0.0,PQ,offwind-ac
+450 offwind-ac,0.0,0.0,0.0,PQ,offwind-ac
+451 offwind-ac,0.0,0.0,0.0,PQ,offwind-ac
+452 offwind-ac,0.0,0.0,0.0,PQ,offwind-ac
+2 hydro,97.56826776360704,0.0,160.0,PV,ror
+15 hydro,53.66254726998387,0.0,88.0,PV,ror
+16 hydro,42.011199381164076,11.388750651966197,50.22363159954889,Slack,ror
+17 hydro,28.406530313850258,0.0,46.58322787105321,PV,ror
+18 hydro,2.1643070715314487,0.0,3.5491983139850065,PV,ror
+19 hydro,7.214356905104828,0.0,11.830661046616688,PV,ror
+21 hydro,2.3446659941590693,0.0,3.844964840150424,PV,ror
+22 hydro,9.756826776360704,0.0,16.0,PV,ror
+23 hydro,27.44107530851448,0.0,45.0,PV,ror
+24 hydro,9.14702510283816,0.0,15.0,PV,ror
+25 hydro,17.269583394158445,0.0,28.32,PV,ror
+26 hydro,8.537223429315615,0.0,14.0,PV,ror
+27 hydro,9.14702510283816,0.0,15.0,PV,ror
+load_shedding_0,0.0,0.0,30.24684531497984,PQ,load_shedding
+load_shedding_1,0.0,0.0,35.77599257851021,PQ,load_shedding
+load_shedding_10,0.0,0.0,68.9766487124534,PQ,load_shedding
+load_shedding_101,0.0,0.0,145.43362809927956,PQ,load_shedding
+load_shedding_102,295.04070385213913,0.0,443.19759807899857,PQ,load_shedding
+load_shedding_103,0.0,0.0,90.28817836161156,PQ,load_shedding
+load_shedding_104,0.0,0.0,153.16717082118976,PQ,load_shedding
+load_shedding_105,0.0,0.0,7.495228250607658,PQ,load_shedding
+load_shedding_107,0.0,0.0,140.45159842378047,PQ,load_shedding
+load_shedding_108,0.0,0.0,60.523074046468906,PQ,load_shedding
+load_shedding_109,0.0,0.0,22.482717987666486,PQ,load_shedding
+load_shedding_111,0.0,0.0,59.43157270261137,PQ,load_shedding
+load_shedding_113,0.0,0.0,70.50946133202689,PQ,load_shedding
+load_shedding_114,0.0,0.0,59.642611509348114,PQ,load_shedding
+load_shedding_115,0.0,0.0,414.74188032472887,PQ,load_shedding
+load_shedding_117,0.0,0.0,92.0018343018809,PQ,load_shedding
+load_shedding_119,0.0,0.0,83.24984130276117,PQ,load_shedding
+load_shedding_12,0.0,0.0,26.930324999701156,PQ,load_shedding
+load_shedding_120,93.86604773557698,-13.229100598990023,57.99944484230093,Slack,load_shedding
+load_shedding_121,0.0,0.0,171.70893465559627,PQ,load_shedding
+load_shedding_122,0.0,0.0,87.37537322301853,PQ,load_shedding
+load_shedding_123,0.0,0.0,56.68391408491509,PQ,load_shedding
+load_shedding_125,0.0,0.0,88.15603075579155,PQ,load_shedding
+load_shedding_127,0.0,0.0,208.21305462510762,PQ,load_shedding
+load_shedding_128,0.0,0.0,12.597473799200134,PQ,load_shedding
+load_shedding_129,0.0,0.0,61.64335682716836,PQ,load_shedding
+load_shedding_13,0.0,0.0,10.048853970794587,PQ,load_shedding
+load_shedding_130,0.0,0.0,17.115770995475323,PQ,load_shedding
+load_shedding_131,0.0,0.0,81.92984092004032,PQ,load_shedding
+load_shedding_133,0.0,0.0,33.42677586079401,PQ,load_shedding
+load_shedding_134,0.0,0.0,30.209173953632785,PQ,load_shedding
+load_shedding_135,0.0,0.0,27.972362258053916,PQ,load_shedding
+load_shedding_136,0.0,0.0,34.41621668106325,PQ,load_shedding
+load_shedding_137,0.0,0.0,54.54741004767792,PQ,load_shedding
+load_shedding_138,0.0,0.0,33.34122464482988,PQ,load_shedding
+load_shedding_139,0.0,0.0,24.04235835693853,PQ,load_shedding
+load_shedding_141,0.0,0.0,56.67048315569835,PQ,load_shedding
+load_shedding_142,0.0,0.0,37.633431980332695,PQ,load_shedding
+load_shedding_144,0.0,0.0,37.765066361386445,PQ,load_shedding
+load_shedding_146,0.0,0.0,75.86138463452663,PQ,load_shedding
+load_shedding_148,0.0,0.0,59.85455508709033,PQ,load_shedding
+load_shedding_149,0.0,0.0,22.147846816811228,PQ,load_shedding
+load_shedding_15,0.0,0.0,32.2214651454472,PQ,load_shedding
+load_shedding_151,0.0,0.0,22.6029111267176,PQ,load_shedding
+load_shedding_153,0.0,0.0,29.9081270946332,PQ,load_shedding
+load_shedding_155,0.0,0.0,38.81400259758725,PQ,load_shedding
+load_shedding_156,0.0,0.0,35.23921930988486,PQ,load_shedding
+load_shedding_158,0.0,0.0,29.222106744124588,PQ,load_shedding
+load_shedding_16,0.0,0.0,45.28080531112234,PQ,load_shedding
+load_shedding_160,0.0,0.0,32.3479284929132,PQ,load_shedding
+load_shedding_161,0.0,0.0,23.691183282697097,PQ,load_shedding
+load_shedding_162,0.0,0.0,10.299134497743404,PQ,load_shedding
+load_shedding_163,0.0,0.0,45.122643283371346,PQ,load_shedding
+load_shedding_164,29.750549585193625,0.0,47.590243221096024,PQ,load_shedding
+load_shedding_166,0.0,0.0,4.459674890634444,PQ,load_shedding
+load_shedding_167,0.0,0.0,9.548093964278669,PQ,load_shedding
+load_shedding_168,0.0,0.0,17.971994655257596,PQ,load_shedding
+load_shedding_17,0.0,0.0,95.42038085672331,PQ,load_shedding
+load_shedding_170,0.0,0.0,64.83261073320476,PQ,load_shedding
+load_shedding_171,0.0,0.0,58.99268915296588,PQ,load_shedding
+load_shedding_173,0.0,0.0,67.53311392455008,PQ,load_shedding
+load_shedding_174,0.0,0.0,99.89249773487329,PQ,load_shedding
+load_shedding_175,0.0,0.0,16.44046694309426,PQ,load_shedding
+load_shedding_176,0.0,0.0,7.25007142077542,PQ,load_shedding
+load_shedding_177,0.0,0.0,14.505303098547397,PQ,load_shedding
+load_shedding_178,0.0,0.0,17.922755611725343,PQ,load_shedding
+load_shedding_179,0.0,0.0,17.589748012012954,PQ,load_shedding
+load_shedding_18,0.0,0.0,55.68705156716743,PQ,load_shedding
+load_shedding_181,0.0,0.0,14.335210228886748,PQ,load_shedding
+load_shedding_183,0.0,0.0,29.711975254942388,PQ,load_shedding
+load_shedding_184,0.0,0.0,113.28003119831354,PQ,load_shedding
+load_shedding_185,0.0,0.0,56.942306156466856,PQ,load_shedding
+load_shedding_186,0.0,0.0,17.20208602602127,PQ,load_shedding
+load_shedding_187,0.0,0.0,141.2324625560646,PQ,load_shedding
+load_shedding_188,0.0,0.0,71.55927942086217,PQ,load_shedding
+load_shedding_189,0.0,0.0,28.011656155776627,PQ,load_shedding
+load_shedding_191,0.0,0.0,38.1488871025428,PQ,load_shedding
+load_shedding_192,0.0,0.0,87.19077703358927,PQ,load_shedding
+load_shedding_193,0.0,0.0,26.435466927746596,PQ,load_shedding
+load_shedding_194,0.0,0.0,28.30457042534838,PQ,load_shedding
+load_shedding_195,0.0,0.0,38.60039958689337,PQ,load_shedding
+load_shedding_196,0.0,0.0,34.20866406285978,PQ,load_shedding
+load_shedding_197,0.0,0.0,22.560669692293764,PQ,load_shedding
+load_shedding_198,0.0,0.0,20.91973128679866,PQ,load_shedding
+load_shedding_199,0.0,0.0,27.528380667899313,PQ,load_shedding
+load_shedding_20,0.0,0.0,7.99735059562701,PQ,load_shedding
+load_shedding_200,0.0,0.0,3.168541491422886,PQ,load_shedding
+load_shedding_201,0.0,0.0,115.84650543931897,PQ,load_shedding
+load_shedding_202,0.0,0.0,181.59500114478934,PQ,load_shedding
+load_shedding_203,0.0,0.0,45.362109167642295,PQ,load_shedding
+load_shedding_204,0.0,0.0,23.39212308352513,PQ,load_shedding
+load_shedding_205,0.0,0.0,4.5204439320193055,PQ,load_shedding
+load_shedding_207,0.0,0.0,44.54798341540744,PQ,load_shedding
+load_shedding_208,0.0,0.0,58.99447513885332,PQ,load_shedding
+load_shedding_209,0.0,0.0,32.981127725356615,PQ,load_shedding
+load_shedding_21,0.0,0.0,5.404839809225528,PQ,load_shedding
+load_shedding_210,0.0,0.0,204.0356349768815,PQ,load_shedding
+load_shedding_211,0.0,0.0,21.048303990880797,PQ,load_shedding
+load_shedding_212,0.0,0.0,6.109272153700617,PQ,load_shedding
+load_shedding_213,0.0,0.0,24.40945241068616,PQ,load_shedding
+load_shedding_214,0.0,0.0,66.20217367152213,PQ,load_shedding
+load_shedding_216,0.0,0.0,58.692402274349256,PQ,load_shedding
+load_shedding_217,0.0,0.0,45.55677533175352,PQ,load_shedding
+load_shedding_218,0.0,0.0,6.823523938925116,PQ,load_shedding
+load_shedding_219,0.0,0.0,65.60803361983588,PQ,load_shedding
+load_shedding_22,0.0,0.0,15.757498825831426,PQ,load_shedding
+load_shedding_221,0.0,0.0,13.102828244703456,PQ,load_shedding
+load_shedding_223,27.739128913695055,0.0,42.84254976811969,PQ,load_shedding
+load_shedding_224,0.0,0.0,73.53436537359778,PQ,load_shedding
+load_shedding_225,0.0,0.0,57.298581563933126,PQ,load_shedding
+load_shedding_227,0.0,0.0,25.768304090562722,PQ,load_shedding
+load_shedding_228,0.0,0.0,63.53268820569808,PQ,load_shedding
+load_shedding_229,0.0,0.0,14.089253466051524,PQ,load_shedding
+load_shedding_23,31.66112537592711,0.0,47.80040507899506,PQ,load_shedding
+load_shedding_230,0.0,0.0,30.981716007939205,PQ,load_shedding
+load_shedding_231,0.0,0.0,46.81660952534479,PQ,load_shedding
+load_shedding_232,0.0,0.0,27.976140550134595,PQ,load_shedding
+load_shedding_233,0.0,0.0,47.422954254673954,PQ,load_shedding
+load_shedding_234,0.0,0.0,25.970514905555333,PQ,load_shedding
+load_shedding_235,0.0,0.0,39.28537773426047,PQ,load_shedding
+load_shedding_236,0.0,0.0,311.647598874865,PQ,load_shedding
+load_shedding_238,0.0,0.0,154.38163133372507,PQ,load_shedding
+load_shedding_239,0.0,0.0,16.254824794124293,PQ,load_shedding
+load_shedding_24,0.0,0.0,59.60887124869005,PQ,load_shedding
+load_shedding_240,0.0,0.0,29.74763903098482,PQ,load_shedding
+load_shedding_241,0.0,0.0,77.01943864235358,PQ,load_shedding
+load_shedding_242,0.0,0.0,66.83899776203853,PQ,load_shedding
+load_shedding_243,0.0,0.0,30.718788864256716,PQ,load_shedding
+load_shedding_244,0.0,0.0,60.67330545396898,PQ,load_shedding
+load_shedding_245,0.0,0.0,53.899537102348596,PQ,load_shedding
+load_shedding_246,0.0,0.0,30.715023533658965,PQ,load_shedding
+load_shedding_247,0.0,0.0,24.584587820208295,PQ,load_shedding
+load_shedding_248,0.0,0.0,4.3693714557593895,PQ,load_shedding
+load_shedding_249,0.0,0.0,28.9980365144256,PQ,load_shedding
+load_shedding_251,0.0,0.0,37.20464188504751,PQ,load_shedding
+load_shedding_254,9.9112223042886,0.0,132.26143507880127,PQ,load_shedding
+load_shedding_255,0.0,0.0,13.00377517307268,PQ,load_shedding
+load_shedding_256,0.0,0.0,16.019747094610402,PQ,load_shedding
+load_shedding_257,0.0,0.0,10.73890031829889,PQ,load_shedding
+load_shedding_258,0.0,0.0,125.35472167044415,PQ,load_shedding
+load_shedding_259,0.0,0.0,32.432495284438836,PQ,load_shedding
+load_shedding_26,0.0,0.0,13.652527252403182,PQ,load_shedding
+load_shedding_261,0.0,0.0,23.11395380485464,PQ,load_shedding
+load_shedding_262,0.0,0.0,50.76846052680751,PQ,load_shedding
+load_shedding_264,0.0,0.0,35.074541620386775,PQ,load_shedding
+load_shedding_265,0.0,0.0,25.3521602728952,PQ,load_shedding
+load_shedding_266,0.0,0.0,19.627565428162956,PQ,load_shedding
+load_shedding_268,0.0,0.0,25.02717373719242,PQ,load_shedding
+load_shedding_270,0.0,0.0,47.76376752763907,PQ,load_shedding
+load_shedding_272,0.0,0.0,159.01843938265299,PQ,load_shedding
+load_shedding_273,0.0,0.0,82.9501261344748,PQ,load_shedding
+load_shedding_275,0.0,0.0,60.707819731719994,PQ,load_shedding
+load_shedding_277,0.0,0.0,226.70511595815537,PQ,load_shedding
+load_shedding_279,0.0,0.0,41.43813145388623,PQ,load_shedding
+load_shedding_28,0.0,0.0,52.2288343496469,PQ,load_shedding
+load_shedding_280,0.0,0.0,173.55080648435248,PQ,load_shedding
+load_shedding_281,0.0,0.0,35.35347113638431,PQ,load_shedding
+load_shedding_282,0.0,0.0,54.75579066827291,PQ,load_shedding
+load_shedding_283,0.0,0.0,5.100260113718833,PQ,load_shedding
+load_shedding_284,0.0,0.0,41.16558038573663,PQ,load_shedding
+load_shedding_285,0.0,0.0,44.750074569876716,PQ,load_shedding
+load_shedding_286,0.0,0.0,16.51748714731741,PQ,load_shedding
+load_shedding_288,0.0,0.0,19.67730881932485,PQ,load_shedding
+load_shedding_289,0.0,0.0,57.11716598966283,PQ,load_shedding
+load_shedding_29,0.0,0.0,64.46338309022028,PQ,load_shedding
+load_shedding_290,0.0,0.0,10.378852507651095,PQ,load_shedding
+load_shedding_291,0.0,0.0,12.009591810882934,PQ,load_shedding
+load_shedding_292,0.0,0.0,59.4838862669228,PQ,load_shedding
+load_shedding_293,0.0,0.0,48.78625764193225,PQ,load_shedding
+load_shedding_295,0.0,0.0,19.877441213508796,PQ,load_shedding
+load_shedding_296,0.0,0.0,27.181818947703242,PQ,load_shedding
+load_shedding_297,0.0,0.0,48.854557803457496,PQ,load_shedding
+load_shedding_299,0.0,0.0,45.57148817543,PQ,load_shedding
+load_shedding_3,0.0,0.0,30.366255738042526,PQ,load_shedding
+load_shedding_300,0.0,3.4583253695198506,9.038850899674424,PV,load_shedding
+load_shedding_301,0.0,3.438628195250746,8.829893567983131,PV,load_shedding
+load_shedding_302,0.0,2.8252246589077012,8.353870551503563,PV,load_shedding
+load_shedding_303,0.0,3.129668628907133,8.534841831437987,PV,load_shedding
+load_shedding_304,0.0,0.0,263.1205103537961,PQ,load_shedding
+load_shedding_305,0.0,0.0,43.40762948795713,PQ,load_shedding
+load_shedding_306,0.0,0.0,124.11292950220121,PQ,load_shedding
+load_shedding_307,0.0,0.0,23.50380042745634,PQ,load_shedding
+load_shedding_308,0.0,0.0,90.09191752455499,PQ,load_shedding
+load_shedding_309,0.0,0.0,107.24082939868295,PQ,load_shedding
+load_shedding_31,0.0,0.0,99.754487223552,PQ,load_shedding
+load_shedding_310,0.0,0.0,30.194475699581755,PQ,load_shedding
+load_shedding_311,0.0,0.0,46.23245906197894,PQ,load_shedding
+load_shedding_312,0.0,0.0,22.225822767585306,PQ,load_shedding
+load_shedding_313,0.0,0.0,45.61981229005287,PQ,load_shedding
+load_shedding_315,0.0,0.0,117.72196461619782,PQ,load_shedding
+load_shedding_316,0.0,0.0,75.39072041451897,PQ,load_shedding
+load_shedding_317,0.0,0.0,30.09768334960504,PQ,load_shedding
+load_shedding_319,0.0,0.0,52.13101737706973,PQ,load_shedding
+load_shedding_320,0.0,0.0,64.47578619247479,PQ,load_shedding
+load_shedding_321,0.0,0.0,210.02546216694512,PQ,load_shedding
+load_shedding_322,0.0,0.0,71.42393580178701,PQ,load_shedding
+load_shedding_323,0.0,0.0,99.3216263997978,PQ,load_shedding
+load_shedding_324,0.0,0.0,222.18641211366804,PQ,load_shedding
+load_shedding_325,0.0,0.0,45.14845786094575,PQ,load_shedding
+load_shedding_326,0.0,0.0,185.79490136129152,PQ,load_shedding
+load_shedding_327,0.0,0.0,70.94362012293946,PQ,load_shedding
+load_shedding_328,0.0,0.0,121.75807834573476,PQ,load_shedding
+load_shedding_329,0.0,0.0,92.10192148470279,PQ,load_shedding
+load_shedding_33,0.0,0.0,120.25050671130727,PQ,load_shedding
+load_shedding_331,0.0,24.35613798985697,56.676314151040046,PV,load_shedding
+load_shedding_332,0.0,0.0,16.619108339758917,PQ,load_shedding
+load_shedding_333,0.0,0.0,60.69957882725768,PQ,load_shedding
+load_shedding_334,0.0,0.0,223.35567256398298,PQ,load_shedding
+load_shedding_335,0.0,0.0,11.444327243811276,PQ,load_shedding
+load_shedding_336,188.10933042740578,12.82526544394377,184.43821728044819,Slack,load_shedding
+load_shedding_337,0.0,6.316274990694566,16.932115242956282,PV,load_shedding
+load_shedding_338,0.0,17.61773578534804,47.659123302636644,PV,load_shedding
+load_shedding_339,0.0,12.612062403009089,33.13453981506755,PV,load_shedding
+load_shedding_34,0.0,0.0,111.44307783184559,PQ,load_shedding
+load_shedding_340,0.0,0.0,109.95726717132274,PQ,load_shedding
+load_shedding_341,0.0,0.0,29.06231659230362,PQ,load_shedding
+load_shedding_342,0.0,0.0,25.643398378156157,PQ,load_shedding
+load_shedding_343,0.0,0.0,50.89738954276321,PQ,load_shedding
+load_shedding_344,0.0,0.0,106.61446751304915,PQ,load_shedding
+load_shedding_345,0.0,0.0,16.428296147719863,PQ,load_shedding
+load_shedding_347,0.0,0.0,10.337795149781927,PQ,load_shedding
+load_shedding_348,0.0,0.0,22.447146830848816,PQ,load_shedding
+load_shedding_349,0.0,0.0,45.268768179038304,PQ,load_shedding
+load_shedding_350,0.0,0.0,54.66631461194822,PQ,load_shedding
+load_shedding_351,0.0,0.0,37.09238366293131,PQ,load_shedding
+load_shedding_352,0.0,0.0,84.18651790949885,PQ,load_shedding
+load_shedding_353,0.0,0.0,21.84009482651872,PQ,load_shedding
+load_shedding_354,0.0,0.0,11.112394583018844,PQ,load_shedding
+load_shedding_356,0.0,0.0,47.382702909689435,PQ,load_shedding
+load_shedding_357,0.0,0.0,39.32721961713084,PQ,load_shedding
+load_shedding_358,0.0,0.0,18.9305505248969,PQ,load_shedding
+load_shedding_359,0.0,0.0,29.04329971545196,PQ,load_shedding
+load_shedding_36,0.0,0.0,73.35130840980958,PQ,load_shedding
+load_shedding_361,0.0,0.0,18.64750114207974,PQ,load_shedding
+load_shedding_363,0.0,0.0,25.212276178537746,PQ,load_shedding
+load_shedding_365,0.0,0.0,13.88730227315669,PQ,load_shedding
+load_shedding_366,0.0,0.0,53.69353302153432,PQ,load_shedding
+load_shedding_368,0.0,0.0,2.7801265731217204,PQ,load_shedding
+load_shedding_369,0.0,0.0,49.161859286030875,PQ,load_shedding
+load_shedding_370,0.0,0.0,81.8573134183329,PQ,load_shedding
+load_shedding_371,0.0,0.0,24.40619899770155,PQ,load_shedding
+load_shedding_372,0.0,0.0,20.418866163019,PQ,load_shedding
+load_shedding_373,0.0,0.0,28.787275854339995,PQ,load_shedding
+load_shedding_375,0.0,0.0,27.050699191269032,PQ,load_shedding
+load_shedding_376,0.0,0.0,23.101127464411796,PQ,load_shedding
+load_shedding_377,0.0,0.0,20.4169830909471,PQ,load_shedding
+load_shedding_379,0.0,0.0,20.37159827273915,PQ,load_shedding
+load_shedding_38,0.0,0.0,47.69588673047464,PQ,load_shedding
+load_shedding_380,0.0,0.0,5.770132129039847,PQ,load_shedding
+load_shedding_381,0.0,0.0,1.5,PQ,load_shedding
+load_shedding_382,0.0,0.0,53.30901742381367,PQ,load_shedding
+load_shedding_383,0.0,0.0,12.96993655716868,PQ,load_shedding
+load_shedding_384,0.0,0.0,19.20018565643392,PQ,load_shedding
+load_shedding_385,0.0,0.0,38.00494954679124,PQ,load_shedding
+load_shedding_386,3.663499592036215,1.2041340852315536,5.495249388054322,Slack,load_shedding
+load_shedding_387,0.0,0.0,29.700979429711545,PQ,load_shedding
+load_shedding_388,0.0,0.0,48.564473737106994,PQ,load_shedding
+load_shedding_390,0.0,0.0,19.396388427621492,PQ,load_shedding
+load_shedding_391,0.0,0.0,37.58472885007119,PQ,load_shedding
+load_shedding_392,0.0,0.0,43.104788441165766,PQ,load_shedding
+load_shedding_393,0.0,0.0,18.141621056498668,PQ,load_shedding
+load_shedding_394,0.0,0.0,38.35488479459664,PQ,load_shedding
+load_shedding_395,0.0,0.0,4.339129759387015,PQ,load_shedding
+load_shedding_396,0.0,0.0,15.859655360945627,PQ,load_shedding
+load_shedding_398,0.0,0.0,38.84571409631271,PQ,load_shedding
+load_shedding_399,0.0,0.0,81.40660494359929,PQ,load_shedding
+load_shedding_4,0.0,0.0,22.570804851625823,PQ,load_shedding
+load_shedding_40,0.0,0.0,159.09749993643845,PQ,load_shedding
+load_shedding_400,0.0,0.0,3.365619408876479,PQ,load_shedding
+load_shedding_401,0.0,0.0,27.117498685464327,PQ,load_shedding
+load_shedding_403,0.0,0.0,134.6436425924486,PQ,load_shedding
+load_shedding_405,0.0,0.0,8.204725870345273,PQ,load_shedding
+load_shedding_406,0.0,0.0,32.26459878158402,PQ,load_shedding
+load_shedding_407,0.0,0.0,22.97266341479431,PQ,load_shedding
+load_shedding_408,0.0,0.0,20.537458334339814,PQ,load_shedding
+load_shedding_409,0.0,0.0,9.286474446638948,PQ,load_shedding
+load_shedding_41,0.0,0.0,195.81133569228658,PQ,load_shedding
+load_shedding_411,0.0,0.0,38.3631207409461,PQ,load_shedding
+load_shedding_412,0.0,0.0,14.79890145748153,PQ,load_shedding
+load_shedding_413,0.0,0.0,27.623381411131387,PQ,load_shedding
+load_shedding_414,0.0,0.0,32.67391851732489,PQ,load_shedding
+load_shedding_415,0.0,0.0,50.4522897320489,PQ,load_shedding
+load_shedding_416,0.0,0.0,20.452654074984366,PQ,load_shedding
+load_shedding_417,0.0,0.0,84.10053508409531,PQ,load_shedding
+load_shedding_418,0.0,0.0,71.28379889223783,PQ,load_shedding
+load_shedding_419,0.0,0.0,48.51693486907044,PQ,load_shedding
+load_shedding_42,0.0,0.0,20.760778693603168,PQ,load_shedding
+load_shedding_420,0.0,0.0,60.31817923590232,PQ,load_shedding
+load_shedding_421,0.0,0.0,36.535257000619346,PQ,load_shedding
+load_shedding_422,0.0,0.0,3.7253289269175625,PQ,load_shedding
+load_shedding_423,0.0,0.0,16.12594010156534,PQ,load_shedding
+load_shedding_425,0.0,0.0,59.22738600433638,PQ,load_shedding
+load_shedding_426,0.0,0.0,31.50785656489789,PQ,load_shedding
+load_shedding_427,0.0,0.0,44.4410893681,PQ,load_shedding
+load_shedding_428,0.0,0.0,39.284854398119165,PQ,load_shedding
+load_shedding_429,0.0,0.0,46.58607678060399,PQ,load_shedding
+load_shedding_430,0.0,0.0,17.53844120894616,PQ,load_shedding
+load_shedding_432,0.0,0.0,148.45656722209756,PQ,load_shedding
+load_shedding_433,0.0,0.0,19.977408951597035,PQ,load_shedding
+load_shedding_434,0.0,0.0,36.84202102653306,PQ,load_shedding
+load_shedding_435,0.0,0.0,18.378044982484848,PQ,load_shedding
+load_shedding_436,0.0,0.0,52.923669778507,PQ,load_shedding
+load_shedding_438,0.0,0.0,47.36146071134859,PQ,load_shedding
+load_shedding_439,0.0,0.0,23.49652693677319,PQ,load_shedding
+load_shedding_44,0.0,0.0,24.643104898474327,PQ,load_shedding
+load_shedding_440,0.0,0.0,16.165271358647274,PQ,load_shedding
+load_shedding_441,0.0,0.0,10.222434844045173,PQ,load_shedding
+load_shedding_442,0.0,0.0,5.733361630880682,PQ,load_shedding
+load_shedding_443,0.0,0.0,32.49994371363633,PQ,load_shedding
+load_shedding_445,0.0,0.0,15.622371718098805,PQ,load_shedding
+load_shedding_446,0.0,0.0,14.038262806972384,PQ,load_shedding
+load_shedding_447,0.0,0.0,6.408264746223955,PQ,load_shedding
+load_shedding_448,0.0,0.0,12.939426860918527,PQ,load_shedding
+load_shedding_449,0.0,0.0,18.479150711411975,PQ,load_shedding
+load_shedding_45,0.0,0.0,92.8078841064495,PQ,load_shedding
+load_shedding_450,0.0,0.0,18.943362033870226,PQ,load_shedding
+load_shedding_451,0.0,0.0,23.96161327045437,PQ,load_shedding
+load_shedding_452,0.0,0.0,19.163609920959953,PQ,load_shedding
+load_shedding_453,0.0,0.0,17.722874516479322,PQ,load_shedding
+load_shedding_454,0.0,0.0,62.05701094399627,PQ,load_shedding
+load_shedding_455,0.0,0.0,38.13128504277438,PQ,load_shedding
+load_shedding_456,0.0,0.0,18.661055007383695,PQ,load_shedding
+load_shedding_457,0.0,0.0,40.286609999700694,PQ,load_shedding
+load_shedding_458,0.0,0.0,18.405752063544945,PQ,load_shedding
+load_shedding_459,0.0,0.0,20.543891321847966,PQ,load_shedding
+load_shedding_46,0.0,0.0,48.83899565430082,PQ,load_shedding
+load_shedding_460,0.0,0.0,57.86892865147898,PQ,load_shedding
+load_shedding_461,0.0,0.0,14.87585651866064,PQ,load_shedding
+load_shedding_462,0.0,0.0,46.51717404103378,PQ,load_shedding
+load_shedding_463,0.0,0.0,12.664504145848253,PQ,load_shedding
+load_shedding_465,0.0,0.0,26.83821959632386,PQ,load_shedding
+load_shedding_467,0.0,0.0,34.42781937572094,PQ,load_shedding
+load_shedding_468,0.0,0.0,66.20814991545195,PQ,load_shedding
+load_shedding_469,0.0,0.0,25.997879395751237,PQ,load_shedding
+load_shedding_470,0.0,0.0,14.015447275538548,PQ,load_shedding
+load_shedding_471,0.0,0.0,59.373368423445484,PQ,load_shedding
+load_shedding_472,0.0,0.0,153.69311957480767,PQ,load_shedding
+load_shedding_473,0.0,0.0,170.09169270356756,PQ,load_shedding
+load_shedding_474,0.0,0.0,172.50492917269662,PQ,load_shedding
+load_shedding_475,0.0,0.0,53.997928476316424,PQ,load_shedding
+load_shedding_476,0.0,0.0,70.8788786070777,PQ,load_shedding
+load_shedding_477,0.0,0.0,12.172685902741055,PQ,load_shedding
+load_shedding_478,0.0,0.0,22.82618330579103,PQ,load_shedding
+load_shedding_479,0.0,0.0,155.31833772905054,PQ,load_shedding
+load_shedding_48,0.0,0.0,93.03488822051723,PQ,load_shedding
+load_shedding_480,0.0,0.0,11.527473399118874,PQ,load_shedding
+load_shedding_481,0.0,0.0,40.89664246279301,PQ,load_shedding
+load_shedding_483,33.13060078240201,-5.503715949483133,14.9384443230039,Slack,load_shedding
+load_shedding_484,0.0,0.0,149.77435682361602,PQ,load_shedding
+load_shedding_485,0.0,0.0,15.029198209720008,PQ,load_shedding
+load_shedding_486,79.77398371259858,0.0,55.74503392012653,PQ,load_shedding
+load_shedding_487,0.0,0.0,8.044598431686286,PQ,load_shedding
+load_shedding_488,0.0,0.0,100.08339042717284,PQ,load_shedding
+load_shedding_489,0.0,0.0,13.392287649112967,PQ,load_shedding
+load_shedding_49,0.0,0.0,30.643328569652105,PQ,load_shedding
+load_shedding_490,0.0,0.0,168.34146390142325,PQ,load_shedding
+load_shedding_491,0.0,0.0,23.067935112177892,PQ,load_shedding
+load_shedding_492,0.0,8.879622303421609,26.12331261002449,PV,load_shedding
+load_shedding_493,0.0,0.0,60.51835335776656,PQ,load_shedding
+load_shedding_494,0.0,0.0,38.2377436417469,PQ,load_shedding
+load_shedding_495,0.0,0.0,50.65388232861714,PQ,load_shedding
+load_shedding_496,0.0,0.0,78.89865215848421,PQ,load_shedding
+load_shedding_497,0.0,0.0,47.30299702608887,PQ,load_shedding
+load_shedding_498,0.0,0.0,27.3775767175162,PQ,load_shedding
+load_shedding_499,0.0,0.0,34.7243124477739,PQ,load_shedding
+load_shedding_5,0.0,0.0,31.820329444354442,PQ,load_shedding
+load_shedding_500,0.0,0.0,63.58294191570036,PQ,load_shedding
+load_shedding_501,0.0,0.0,24.65571687421476,PQ,load_shedding
+load_shedding_502,0.0,0.0,23.332583261104716,PQ,load_shedding
+load_shedding_503,0.0,0.0,6.73067725688508,PQ,load_shedding
+load_shedding_504,0.0,0.0,32.934381616041726,PQ,load_shedding
+load_shedding_505,0.0,0.0,9.29436485323866,PQ,load_shedding
+load_shedding_506,0.0,0.0,21.80200049430161,PQ,load_shedding
+load_shedding_507,0.0,0.0,6.181142853581358,PQ,load_shedding
+load_shedding_508,0.0,0.0,27.766490788054583,PQ,load_shedding
+load_shedding_509,0.0,0.0,6.219701738297612,PQ,load_shedding
+load_shedding_51,0.0,0.0,20.802419482739992,PQ,load_shedding
+load_shedding_510,0.0,0.0,43.35878457026842,PQ,load_shedding
+load_shedding_511,0.0,0.0,25.39007029094721,PQ,load_shedding
+load_shedding_512,0.0,0.0,23.007200525754456,PQ,load_shedding
+load_shedding_513,0.0,0.0,15.032299206931402,PQ,load_shedding
+load_shedding_514,0.0,0.0,29.119608695594664,PQ,load_shedding
+load_shedding_515,0.0,0.0,2.695148180606281,PQ,load_shedding
+load_shedding_516,0.0,0.0,12.955333599145225,PQ,load_shedding
+load_shedding_517,0.0,0.0,53.08759790720666,PQ,load_shedding
+load_shedding_518,0.0,0.0,109.5592680734049,PQ,load_shedding
+load_shedding_519,0.0,0.0,23.47788650347366,PQ,load_shedding
+load_shedding_520,0.0,0.0,64.84711765118998,PQ,load_shedding
+load_shedding_521,0.0,0.0,44.93644333866176,PQ,load_shedding
+load_shedding_522,0.0,0.0,6.360593748781166,PQ,load_shedding
+load_shedding_523,0.0,0.0,21.52625192586564,PQ,load_shedding
+load_shedding_524,0.0,0.0,9.661071958059116,PQ,load_shedding
+load_shedding_53,0.0,0.0,122.94663738049596,PQ,load_shedding
+load_shedding_54,0.0,0.0,148.7648630865512,PQ,load_shedding
+load_shedding_55,0.0,0.0,168.67575813495534,PQ,load_shedding
+load_shedding_56,0.0,0.0,41.263140679816686,PQ,load_shedding
+load_shedding_58,0.0,0.0,62.735938239954095,PQ,load_shedding
+load_shedding_6,0.0,0.0,34.564574978166796,PQ,load_shedding
+load_shedding_60,0.0,0.0,56.62736466030859,PQ,load_shedding
+load_shedding_61,0.0,0.0,87.74589043147587,PQ,load_shedding
+load_shedding_62,0.0,0.0,8.279013450113611,PQ,load_shedding
+load_shedding_63,0.0,0.0,70.10782249837008,PQ,load_shedding
+load_shedding_64,0.0,0.0,74.16639078752955,PQ,load_shedding
+load_shedding_66,0.0,0.0,60.48876306629194,PQ,load_shedding
+load_shedding_67,0.0,0.0,56.28200005901162,PQ,load_shedding
+load_shedding_69,0.0,0.0,22.52195617607734,PQ,load_shedding
+load_shedding_7,0.0,0.0,35.974546611805906,PQ,load_shedding
+load_shedding_70,0.0,0.0,53.403417147346616,PQ,load_shedding
+load_shedding_71,0.0,0.0,90.3297578224124,PQ,load_shedding
+load_shedding_72,0.0,0.0,157.9072069774342,PQ,load_shedding
+load_shedding_74,0.0,0.0,101.53618634090404,PQ,load_shedding
+load_shedding_75,0.0,0.0,55.99173199418949,PQ,load_shedding
+load_shedding_77,0.0,0.0,62.09056132243947,PQ,load_shedding
+load_shedding_79,0.0,0.0,36.552147661860474,PQ,load_shedding
+load_shedding_8,0.0,0.0,20.5005268562948,PQ,load_shedding
+load_shedding_81,0.0,0.0,90.34342600968672,PQ,load_shedding
+load_shedding_82,0.0,0.0,13.037784889352759,PQ,load_shedding
+load_shedding_83,0.0,0.0,114.78456445355948,PQ,load_shedding
+load_shedding_85,0.0,0.0,16.692691281338394,PQ,load_shedding
+load_shedding_86,0.0,0.0,88.88903227881474,PQ,load_shedding
+load_shedding_88,0.0,0.0,105.00005199767806,PQ,load_shedding
+load_shedding_89,0.0,0.0,53.49984612009635,PQ,load_shedding
+load_shedding_90,0.0,0.0,106.20804553201489,PQ,load_shedding
+load_shedding_92,0.0,0.0,18.615480525566177,PQ,load_shedding
+load_shedding_94,0.0,0.0,93.15086246977883,PQ,load_shedding
+load_shedding_95,0.0,0.0,72.22417511839052,PQ,load_shedding
+load_shedding_96,0.0,0.0,133.07592067968645,PQ,load_shedding
+load_shedding_97,0.0,0.0,145.88246661523348,PQ,load_shedding
+load_shedding_98,0.0,0.0,31.719396531307275,PQ,load_shedding
+load_shedding_99,0.0,0.0,22.03367885635417,PQ,load_shedding

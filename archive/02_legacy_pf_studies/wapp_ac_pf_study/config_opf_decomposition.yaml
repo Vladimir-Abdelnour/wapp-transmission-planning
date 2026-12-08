@@ -1,0 +1,94 @@
+# OPF shedding decomposition: unconstrained vs constrained vs constrained+project.
+# GEM + Master Plan peak, hydro dispatch_generators, DC OPF (HiGHS).
+# See scripts/run_opf_decomposition.py and OPF_DECOMPOSITION.md.
+study_name: wapp_opf_shedding_decomposition
+seed: 42
+
+peak_snapshot: "2013-03-16 18:00:00"
+
+base_network_candidates:
+  - "../model_inputs_bundle/wapp_elec.nc"
+  - "../../Transmission planning in SSA/pypsa-earth-outputs/wapp-v3/networks/elec.nc"
+
+pypsa_earth:
+  repo_url: "https://github.com/pypsa-meets-earth/pypsa-earth.git"
+  git_ref: null
+  clone_dir: "data/external/pypsa-earth"
+  wapp_countries:
+    - BJ
+    - BF
+    - CI
+    - GH
+    - GN
+    - GW
+    - LR
+    - ML
+    - NE
+    - NG
+    - SN
+    - SL
+    - TG
+
+# Fixed factorial slice for this diagnostic
+generation_datasets:
+  - gem
+
+load_datasets:
+  - masterplan
+
+transmission_scenarios:
+  - baseline
+  - ci_ghana
+  - ghana_togo_benin
+  - nigeria_niger_benin_togo_burkina
+  - clsg
+  - all_upgrades
+
+paths:
+  projects_yaml: data/wapp_projects.yaml
+  national_peaks_yaml: data/national_peak_mw.yaml
+  custom_powerplants_csv: data/custom_powerplants.csv
+  outputs_dir: outputs_opf_decomposition
+  logs_dir: logs_opf_decomposition
+  processed_dir: outputs_opf_decomposition/processed
+  cases_dir: outputs_opf_decomposition/cases
+  tables_dir: outputs_opf_decomposition/tables
+  figures_dir: outputs_opf_decomposition/figures
+
+primary_case: gen_gem__load_masterplan__tx_baseline
+
+network_physics:
+  correct_num_parallel: true
+
+hydro:
+  treatment: dispatch_generators
+  soc_initial_frac: 0.5
+  opportunity_cost_eur_per_mwh: 0.0
+
+power_flow:
+  method: dc_opf
+  fallback_lpf: false
+  voltage_min_pu: 0.9
+  voltage_max_pu: 1.1
+  congestion_threshold: 0.85
+  overload_threshold: 1.0
+  balance_method: slack_and_shedding
+  voll_eur_per_mwh: 8000.0
+  default_load_pf: 0.95
+  generator_q_fraction_of_p_nom: 0.3
+  opf_s_max_pu: 1.0
+  opf_solver: highs
+  # Unconstrained runs override this via run_opf_decomposition.py
+  opf_unconstrained_s_max_pu: 10000.0
+
+gem:
+  max_bus_distance_km: 150.0
+  marginal_cost_vre: 0.0
+  marginal_cost_thermal: 50.0
+
+evidence_tags:
+  source_data: fact_from_source
+  paper_project: paper_definition
+  notebook_impl: notebook_inherited
+  inferred: inferred_from_comparable
+  assumption: assumption_missing_data

@@ -1,0 +1,10 @@
+{
+  "proxy_projects": [
+    "ghana_togo_benin",
+    "clsg"
+  ],
+  "placeholder_transformers": "x=0.1 pu, s_nom=2000 MVA unsourced",
+  "gem_vs_paper": "GEM geographic assignment \u2260 paper Sadeghian 30,572 MW method",
+  "stochastic_notebook": "Athari/Sadeghian random x,r,s_nom_max from explorer notebook NOT used (deterministic study).",
+  "dc_opf": "Sensitivity solver is dispatch-only DC OPF (n.optimize). Line/transformer flow limits are s_nom \u00b7 s_max_pu (s_max_pu=1.0). Not capacity expansion. Failed solves are not silently replaced by LPF."
+}

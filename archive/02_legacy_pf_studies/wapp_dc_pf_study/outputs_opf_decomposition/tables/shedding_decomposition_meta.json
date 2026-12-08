@@ -1,0 +1,7 @@
+{
+  "generated_at": "2026-08-24T16:26:03.465253+00:00",
+  "island_floor_mw": 775.42341033634,
+  "constrained_baseline_unmet_mw": 1554.2909400391127,
+  "transmission_congestion_shedding_mw": 778.8675297027727,
+  "interpretation": "island_floor_mw: topology/island shortfall (unconstrained OPF). transmission_congestion_shedding_mw = constrained_baseline - island_floor. restored_vs_constrained_baseline_mw = reduction in VOLL shedding when a project is added."
+}

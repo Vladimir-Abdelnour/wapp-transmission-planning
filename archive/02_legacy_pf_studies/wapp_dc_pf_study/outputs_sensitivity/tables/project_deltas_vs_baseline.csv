@@ -1,0 +1,6 @@
+generation_dataset,load_dataset,transmission_scenario,vs,delta_line_loading_mean,delta_line_loading_max,delta_pct_lines_gt_85pct,delta_pct_lines_gt_100pct,delta_v_mag_pu_min,delta_v_mag_pu_max,delta_n_buses_outside_voltage_limits,delta_total_p_losses_mw,delta_unmet_demand_mw,delta_n_islands,delta_convergence_status,convergence_status_baseline,convergence_status_case,reduces_congestion,introduces_overloads,improves_voltage,reduces_losses
+gem,masterplan,all_upgrades,baseline,-0.02157310390978201,-4.440892098500626e-16,-2.1954952126824674,-0.3799769790195153,0.0,0.0,0.0,0.0,0.0,0.0,,True,True,True,False,False,False
+gem,masterplan,ci_ghana,baseline,-0.00028717142684780983,-4.440892098500626e-16,0.18115942028985366,0.0,0.0,0.0,0.0,0.0,0.0,0.0,,True,True,False,False,False,False
+gem,masterplan,clsg,baseline,-0.003395780499226675,0.0,0.18115942028985366,0.18115942028985543,0.0,0.0,0.0,0.0,0.0,0.0,,True,True,False,True,False,False
+gem,masterplan,ghana_togo_benin,baseline,-0.0011785080058981379,-4.440892098500626e-16,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,,True,True,False,False,False,False
+gem,masterplan,nigeria_niger_benin_togo_burkina,baseline,-0.016075567949312475,0.0,-2.0149897975200126,-0.3799769790195153,0.0,0.0,0.0,0.0,0.0,0.0,,True,True,True,False,False,False

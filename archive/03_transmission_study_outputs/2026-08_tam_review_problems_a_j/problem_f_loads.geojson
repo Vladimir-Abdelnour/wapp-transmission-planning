@@ -1,0 +1,6885 @@
+{
+  "type": "FeatureCollection",
+  "features": [
+    {
+      "type": "Feature",
+      "properties": {
+        "load_id": "8",
+        "load_mw": 13.667017904196534,
+        "country": "BF",
+        "sub_network": "0"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -1.6411,
+          12.3092
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "load_id": "10",
+        "load_mw": 45.98443247496893,
+        "country": "BF",
+        "sub_network": "0"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -1.491,
+          12.34
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "load_id": "12",
+        "load_mw": 17.95354999980077,
+        "country": "BF",
+        "sub_network": "0"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -0.5455,
+          11.4771
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "load_id": "243",
+        "load_mw": 20.479192576171144,
+        "country": "BF",
+        "sub_network": "0"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -1.5515,
+          12.3704
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "load_id": "244",
+        "load_mw": 40.448870302645986,
+        "country": "BF",
+        "sub_network": "0"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -4.3275,
+          11.1195
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "load_id": "245",
+        "load_mw": 35.933024734899064,
+        "country": "BF",
+        "sub_network": "0"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -0.3727,
+          11.7012
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "load_id": "246",
+        "load_mw": 20.476682355772642,
+        "country": "BF",
+        "sub_network": "0"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -2.3801,
+          12.2353
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "load_id": "247",
+        "load_mw": 16.389725213472197,
+        "country": "BF",
+        "sub_network": "0"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -1.5742,
+          12.2639
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "load_id": "248",
+        "load_mw": 2.912914303839593,
+        "country": "BF",
+        "sub_network": "0"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -3.3156,
+          11.7593
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "load_id": "249",
+        "load_mw": 19.3320243429504,
+        "country": "BF",
+        "sub_network": "0"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -3.256,
+          11.5385
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "load_id": "467",
+        "load_mw": 22.95187958381396,
+        "country": "BF",
+        "sub_network": "0"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          0.7006,
+          11.0807
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "load_id": "468",
+        "load_mw": 44.1387666103013,
+        "country": "BF",
+        "sub_network": "0"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -2.391,
+          13.5661
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "load_id": "469",
+        "load_mw": 17.33191959716749,
+        "country": "BF",
+        "sub_network": "0"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -3.4236,
+          11.9801
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "load_id": "0",
+        "load_mw": 20.164563543319893,
+        "country": "BJ",
+        "sub_network": "0"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          2.5914,
+          9.3321
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "load_id": "1",
+        "load_mw": 23.85066171900681,
+        "country": "BJ",
+        "sub_network": "0"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          2.6479,
+          6.7394
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "load_id": "3",
+        "load_mw": 20.24417049202835,
+        "country": "BJ",
+        "sub_network": "0"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          1.6401,
+          9.6625
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "load_id": "4",
+        "load_mw": 15.047203234417216,
+        "country": "BJ",
+        "sub_network": "0"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          2.306,
+          6.4243
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "load_id": "5",
+        "load_mw": 21.213552962902963,
+        "country": "BJ",
+        "sub_network": "0"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          2.3862,
+          6.3783
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "load_id": "6",
+        "load_mw": 23.04304998544453,
+        "country": "BJ",
+        "sub_network": "0"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          2.6192,
+          6.5319
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "load_id": "224",
+        "load_mw": 49.02291024906519,
+        "country": "BJ",
+        "sub_network": "0"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          2.6594,
+          10.2042
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "load_id": "228",
+        "load_mw": 42.35512547046539,
+        "country": "BJ",
+        "sub_network": "0"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          2.0423,
+          6.6756
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "load_id": "229",
+        "load_mw": 9.39283564403435,
+        "country": "BJ",
+        "sub_network": "0"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          2.6506,
+          7.1435
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "load_id": "230",
+        "load_mw": 20.654477338626137,
+        "country": "BJ",
+        "sub_network": "0"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          2.6385,
+          7.2982
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "load_id": "462",
+        "load_mw": 31.01144936068919,
+        "country": "BJ",
+        "sub_network": "0"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          2.0334,
+          7.1859
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "load_id": "142",
+        "load_mw": 25.08895465355513,
+        "country": "CI",
+        "sub_network": "0"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -4.0823,
+          5.3937
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "load_id": "144",
+        "load_mw": 25.176710907590966,
+        "country": "CI",
+        "sub_network": "0"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -4.0483,
+          5.3456
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "load_id": "146",
+        "load_mw": 50.57425642301775,
+        "country": "CI",
+        "sub_network": "0"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -3.9375,
+          5.3695
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "load_id": "148",
+        "load_mw": 39.90303672472689,
+        "country": "CI",
+        "sub_network": "0"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -6.6255,
+          5.778
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "load_id": "149",
+        "load_mw": 14.765231211207485,
+        "country": "CI",
+        "sub_network": "0"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -6.4989,
+          9.56
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "load_id": "151",
+        "load_mw": 15.068607417811734,
+        "country": "CI",
+        "sub_network": "0"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -5.5903,
+          9.4891
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "load_id": "153",
+        "load_mw": 19.938751396422134,
+        "country": "CI",
+        "sub_network": "0"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -3.9937,
+          5.2668
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "load_id": "155",
+        "load_mw": 25.87600173172483,
+        "country": "CI",
+        "sub_network": "0"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -5.9503,
+          6.1512
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "load_id": "158",
+        "load_mw": 19.48140449608306,
+        "country": "CI",
+        "sub_network": "0"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -5.898,
+          6.1272
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "load_id": "160",
+        "load_mw": 21.565285661942134,
+        "country": "CI",
+        "sub_network": "0"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -4.5899,
+          9.1517
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "load_id": "259",
+        "load_mw": 21.621663522959224,
+        "country": "CI",
+        "sub_network": "0"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -7.5201,
+          7.3923
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "load_id": "353",
+        "load_mw": 14.560063217679145,
+        "country": "CI",
+        "sub_network": "0"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -6.6824,
+          7.9822
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "load_id": "354",
+        "load_mw": 7.408263055345896,
+        "country": "CI",
+        "sub_network": "0"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -5.2098,
+          9.5687
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "load_id": "356",
+        "load_mw": 31.588468606459625,
+        "country": "CI",
+        "sub_network": "0"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -6.4275,
+          6.8976
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "load_id": "357",
+        "load_mw": 26.218146411420555,
+        "country": "CI",
+        "sub_network": "0"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -3.8211,
+          6.6151
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "load_id": "359",
+        "load_mw": 19.362199810301306,
+        "country": "CI",
+        "sub_network": "0"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -6.6488,
+          4.8116
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "load_id": "361",
+        "load_mw": 12.43166742805316,
+        "country": "CI",
+        "sub_network": "0"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -7.2002,
+          8.4655
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "load_id": "363",
+        "load_mw": 16.808184119025164,
+        "country": "CI",
+        "sub_network": "0"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -5.0838,
+          6.2091
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "load_id": "365",
+        "load_mw": 9.258201515437793,
+        "country": "CI",
+        "sub_network": "0"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -5.1852,
+          9.6224
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "load_id": "366",
+        "load_mw": 35.79568868102288,
+        "country": "CI",
+        "sub_network": "0"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -5.4749,
+          7.0266
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "load_id": "369",
+        "load_mw": 32.77457285735392,
+        "country": "CI",
+        "sub_network": "11"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -3.1691,
+          5.5743
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "load_id": "370",
+        "load_mw": 54.57154227888859,
+        "country": "CI",
+        "sub_network": "0"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -3.9825,
+          5.4354
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "load_id": "371",
+        "load_mw": 16.270799331801033,
+        "country": "CI",
+        "sub_network": "0"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -3.2144,
+          7.1148
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "load_id": "372",
+        "load_mw": 13.612577442012666,
+        "country": "CI",
+        "sub_network": "0"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -3.7054,
+          6.6576
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "load_id": "373",
+        "load_mw": 19.191517236226662,
+        "country": "CI",
+        "sub_network": "0"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -5.0141,
+          7.6517
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "load_id": "375",
+        "load_mw": 18.033799460846023,
+        "country": "CI",
+        "sub_network": "0"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -5.4289,
+          8.0801
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "load_id": "376",
+        "load_mw": 15.400751642941199,
+        "country": "CI",
+        "sub_network": "0"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -3.5637,
+          5.4805
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "load_id": "377",
+        "load_mw": 13.611322060631398,
+        "country": "CI",
+        "sub_network": "0"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -7.3108,
+          6.7492
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "load_id": "379",
+        "load_mw": 13.581065515159434,
+        "country": "CI",
+        "sub_network": "0"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -7.6673,
+          8.2985
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "load_id": "380",
+        "load_mw": 3.846754752693231,
+        "country": "CI",
+        "sub_network": "11"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -3.4658,
+          5.2844
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "load_id": "381",
+        "load_mw": 0.902753599860206,
+        "country": "CI",
+        "sub_network": "11"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -3.5131,
+          5.2797
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "load_id": "382",
+        "load_mw": 35.53934494920912,
+        "country": "CI",
+        "sub_network": "0"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -4.2041,
+          5.9063
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "load_id": "383",
+        "load_mw": 8.646624371445787,
+        "country": "CI",
+        "sub_network": "0"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -5.0346,
+          7.6965
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "load_id": "384",
+        "load_mw": 12.800123770955947,
+        "country": "CI",
+        "sub_network": "0"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -5.9941,
+          9.5412
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "load_id": "385",
+        "load_mw": 25.336633031194157,
+        "country": "CI",
+        "sub_network": "0"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -8.1237,
+          7.2664
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "load_id": "386",
+        "load_mw": 3.663499592036215,
+        "country": "CI",
+        "sub_network": "12"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -5.2033,
+          6.2294
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "load_id": "387",
+        "load_mw": 19.80065295314103,
+        "country": "CI",
+        "sub_network": "0"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -5.5351,
+          6.2986
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "load_id": "388",
+        "load_mw": 32.37631582473799,
+        "country": "CI",
+        "sub_network": "0"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -4.005,
+          7.9334
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "load_id": "390",
+        "load_mw": 12.930925618414328,
+        "country": "CI",
+        "sub_network": "0"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -6.1754,
+          8.065
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "load_id": "391",
+        "load_mw": 25.05648590004746,
+        "country": "CI",
+        "sub_network": "0"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -6.0276,
+          7.433
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "load_id": "392",
+        "load_mw": 28.736525627443843,
+        "country": "CI",
+        "sub_network": "0"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -4.4119,
+          8.3637
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "load_id": "393",
+        "load_mw": 12.094414037665778,
+        "country": "CI",
+        "sub_network": "0"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -3.185,
+          7.7911
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "load_id": "394",
+        "load_mw": 25.569923196397763,
+        "country": "CI",
+        "sub_network": "0"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -6.4803,
+          7.3522
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "load_id": "395",
+        "load_mw": 2.8927531729246767,
+        "country": "CI",
+        "sub_network": "0"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -5.2928,
+          6.1235
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "load_id": "396",
+        "load_mw": 10.573103573963751,
+        "country": "CI",
+        "sub_network": "0"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -2.8145,
+          8.0146
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "load_id": "398",
+        "load_mw": 25.897142730875142,
+        "country": "CI",
+        "sub_network": "0"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -7.5283,
+          6.3322
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "load_id": "399",
+        "load_mw": 54.27106996239952,
+        "country": "CI",
+        "sub_network": "0"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -5.3569,
+          5.86
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "load_id": "400",
+        "load_mw": 2.2437462725843194,
+        "country": "CI",
+        "sub_network": "0"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -5.2784,
+          6.1957
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "load_id": "401",
+        "load_mw": 18.078332456976216,
+        "country": "CI",
+        "sub_network": "0"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -5.1217,
+          8.1111
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "load_id": "403",
+        "load_mw": 89.76242839496572,
+        "country": "CI",
+        "sub_network": "0"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -4.1391,
+          5.4725
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "load_id": "405",
+        "load_mw": 5.469817246896849,
+        "country": "CI",
+        "sub_network": "0"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -7.569,
+          7.1194
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "load_id": "406",
+        "load_mw": 21.509732521056012,
+        "country": "CI",
+        "sub_network": "0"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -4.9928,
+          6.7613
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "load_id": "497",
+        "load_mw": 31.53533135072591,
+        "country": "CI",
+        "sub_network": "0"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -4.392,
+          5.3311
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "load_id": "498",
+        "load_mw": 18.251717811677466,
+        "country": "CI",
+        "sub_network": "0"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -6.8984,
+          6.4023
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "load_id": "499",
+        "load_mw": 23.149541631849264,
+        "country": "CI",
+        "sub_network": "0"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -4.7412,
+          6.6551
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "load_id": "500",
+        "load_mw": 42.38862794380024,
+        "country": "CI",
+        "sub_network": "0"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -6.652,
+          4.9721
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "load_id": "501",
+        "load_mw": 16.43714458280984,
+        "country": "CI",
+        "sub_network": "0"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -7.54,
+          9.5102
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "load_id": "502",
+        "load_mw": 15.555055507403145,
+        "country": "CI",
+        "sub_network": "0"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -7.0232,
+          6.2439
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "load_id": "503",
+        "load_mw": 4.4871181712567205,
+        "country": "CI",
+        "sub_network": "11"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -3.5734,
+          5.2743
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "load_id": "504",
+        "load_mw": 21.956254410694484,
+        "country": "CI",
+        "sub_network": "0"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -3.5139,
+          6.7596
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "load_id": "505",
+        "load_mw": 6.19624323549244,
+        "country": "CI",
+        "sub_network": "0"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -3.3972,
+          5.3972
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "load_id": "506",
+        "load_mw": 14.534666996201071,
+        "country": "CI",
+        "sub_network": "0"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -5.6979,
+          9.931
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "load_id": "507",
+        "load_mw": 4.120761902387572,
+        "country": "CI",
+        "sub_network": "0"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -7.5997,
+          7.2638
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "load_id": "508",
+        "load_mw": 18.510993858703056,
+        "country": "CI",
+        "sub_network": "0"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -6.4158,
+          9.8854
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "load_id": "509",
+        "load_mw": 4.146467825531741,
+        "country": "CI",
+        "sub_network": "0"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -5.2398,
+          6.1094
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "load_id": "510",
+        "load_mw": 28.905856380178946,
+        "country": "CI",
+        "sub_network": "0"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -3.0059,
+          9.2505
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "load_id": "511",
+        "load_mw": 16.92671352729814,
+        "country": "CI",
+        "sub_network": "0"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -4.3196,
+          5.2457
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "load_id": "512",
+        "load_mw": 15.338133683836304,
+        "country": "CI",
+        "sub_network": "0"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -4.6644,
+          9.177
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "load_id": "513",
+        "load_mw": 10.021532804620934,
+        "country": "CI",
+        "sub_network": "0"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -7.4819,
+          6.9508
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "load_id": "156",
+        "load_mw": 23.49281287325657,
+        "country": "GH",
+        "sub_network": "0"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -2.7519,
+          5.2873
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "load_id": "184",
+        "load_mw": 75.52002079887569,
+        "country": "GH",
+        "sub_network": "0"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -1.2195,
+          6.6346
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "load_id": "185",
+        "load_mw": 37.96153743764457,
+        "country": "GH",
+        "sub_network": "0"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -2.3411,
+          7.0278
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "load_id": "186",
+        "load_mw": 11.468057350680846,
+        "country": "GH",
+        "sub_network": "0"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -1.45,
+          8.7803
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "load_id": "187",
+        "load_mw": 94.1549750373764,
+        "country": "GH",
+        "sub_network": "0"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          0.0586,
+          6.2952
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "load_id": "188",
+        "load_mw": 47.70618628057478,
+        "country": "GH",
+        "sub_network": "0"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -1.9268,
+          7.576
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "load_id": "189",
+        "load_mw": 18.67443743718442,
+        "country": "GH",
+        "sub_network": "0"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          0.0152,
+          5.6862
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "load_id": "191",
+        "load_mw": 25.432591401695202,
+        "country": "GH",
+        "sub_network": "0"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -1.6895,
+          6.1714
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "load_id": "192",
+        "load_mw": 58.12718468905951,
+        "country": "GH",
+        "sub_network": "0"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -0.8235,
+          6.0136
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "load_id": "193",
+        "load_mw": 17.623644618497732,
+        "country": "GH",
+        "sub_network": "0"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -1.618,
+          6.6743
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "load_id": "194",
+        "load_mw": 18.86971361689892,
+        "country": "GH",
+        "sub_network": "0"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -2.4884,
+          10.0706
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "load_id": "195",
+        "load_mw": 25.733599724595578,
+        "country": "GH",
+        "sub_network": "0"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -0.4603,
+          10.9478
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "load_id": "196",
+        "load_mw": 22.805776041906523,
+        "country": "GH",
+        "sub_network": "0"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -0.8703,
+          10.7945
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "load_id": "197",
+        "load_mw": 15.040446461529177,
+        "country": "GH",
+        "sub_network": "0"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -1.9962,
+          5.3341
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "load_id": "198",
+        "load_mw": 13.94648752453244,
+        "country": "GH",
+        "sub_network": "0"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -2.4235,
+          9.2603
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "load_id": "199",
+        "load_mw": 18.352253778599543,
+        "country": "GH",
+        "sub_network": "0"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -0.8537,
+          9.4195
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "load_id": "201",
+        "load_mw": 77.23100362621265,
+        "country": "GH",
+        "sub_network": "0"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          0.5524,
+          6.2599
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "load_id": "202",
+        "load_mw": 121.06333409652622,
+        "country": "GH",
+        "sub_network": "0"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -0.0154,
+          9.4572
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "load_id": "203",
+        "load_mw": 30.24140611176153,
+        "country": "GH",
+        "sub_network": "0"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -0.2012,
+          5.6106
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "load_id": "204",
+        "load_mw": 15.594748722350088,
+        "country": "GH",
+        "sub_network": "0"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -0.6612,
+          5.3799
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "load_id": "205",
+        "load_mw": 3.0136292880128703,
+        "country": "GH",
+        "sub_network": "0"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -1.6609,
+          4.9722
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "load_id": "207",
+        "load_mw": 29.698655610271626,
+        "country": "GH",
+        "sub_network": "0"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -0.1064,
+          5.6528
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "load_id": "208",
+        "load_mw": 39.329650092568876,
+        "country": "GH",
+        "sub_network": "0"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -0.295,
+          5.574
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "load_id": "209",
+        "load_mw": 21.987418483571076,
+        "country": "GH",
+        "sub_network": "0"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -0.2337,
+          11.057
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "load_id": "210",
+        "load_mw": 136.02375665125433,
+        "country": "GH",
+        "sub_network": "0"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -0.7825,
+          6.5643
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "load_id": "211",
+        "load_mw": 14.032202660587199,
+        "country": "GH",
+        "sub_network": "0"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -2.0515,
+          5.5218
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "load_id": "212",
+        "load_mw": 4.072848102467078,
+        "country": "GH",
+        "sub_network": "0"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -1.2446,
+          5.1186
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "load_id": "213",
+        "load_mw": 16.272968273790774,
+        "country": "GH",
+        "sub_network": "0"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -2.3443,
+          4.9429
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "load_id": "214",
+        "load_mw": 44.13478244768142,
+        "country": "GH",
+        "sub_network": "0"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -1.5099,
+          6.6988
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "load_id": "216",
+        "load_mw": 39.128268182899504,
+        "country": "GH",
+        "sub_network": "0"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -0.4426,
+          5.531
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "load_id": "251",
+        "load_mw": 24.80309459003167,
+        "country": "GH",
+        "sub_network": "0"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -1.062,
+          10.8769
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "load_id": "358",
+        "load_mw": 12.620367016597934,
+        "country": "GH",
+        "sub_network": "0"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -2.6443,
+          5.1324
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "load_id": "368",
+        "load_mw": 1.8534177154144802,
+        "country": "GH",
+        "sub_network": "0"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -3.0382,
+          5.0796
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "load_id": "417",
+        "load_mw": 56.06702338939687,
+        "country": "GH",
+        "sub_network": "0"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          0.0147,
+          5.8102
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "load_id": "418",
+        "load_mw": 47.52253259482522,
+        "country": "GH",
+        "sub_network": "0"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          0.0278,
+          5.9301
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "load_id": "419",
+        "load_mw": 32.34462324604696,
+        "country": "GH",
+        "sub_network": "0"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -2.3176,
+          7.3337
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "load_id": "420",
+        "load_mw": 40.212119490601545,
+        "country": "GH",
+        "sub_network": "0"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -2.2907,
+          6.9074
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "load_id": "421",
+        "load_mw": 24.356838000412896,
+        "country": "GH",
+        "sub_network": "0"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -2.2325,
+          8.2768
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "load_id": "422",
+        "load_mw": 2.483552617945042,
+        "country": "GH",
+        "sub_network": "0"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          0.0592,
+          6.1669
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "load_id": "423",
+        "load_mw": 10.750626734376894,
+        "country": "GH",
+        "sub_network": "0"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -0.9457,
+          9.3277
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "load_id": "425",
+        "load_mw": 39.48492400289092,
+        "country": "GH",
+        "sub_network": "0"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -0.3669,
+          6.2079
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "load_id": "426",
+        "load_mw": 21.005237709931926,
+        "country": "GH",
+        "sub_network": "0"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -1.9148,
+          5.9681
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "load_id": "427",
+        "load_mw": 29.627392912066668,
+        "country": "GH",
+        "sub_network": "0"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -1.7798,
+          5.967
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "load_id": "428",
+        "load_mw": 26.189902932079445,
+        "country": "GH",
+        "sub_network": "0"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -2.1336,
+          7.8065
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "load_id": "430",
+        "load_mw": 11.692294139297442,
+        "country": "GH",
+        "sub_network": "0"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -1.7261,
+          4.9553
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "load_id": "432",
+        "load_mw": 98.97104481473171,
+        "country": "GH",
+        "sub_network": "0"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          0.5077,
+          6.024
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "load_id": "433",
+        "load_mw": 13.318272634398024,
+        "country": "GH",
+        "sub_network": "0"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          0.0372,
+          6.0474
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "load_id": "434",
+        "load_mw": 24.561347351022043,
+        "country": "GH",
+        "sub_network": "0"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          1.0056,
+          6.2756
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "load_id": "435",
+        "load_mw": 12.252029988323232,
+        "country": "GH",
+        "sub_network": "0"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -0.0745,
+          6.2126
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "load_id": "436",
+        "load_mw": 35.282446519004665,
+        "country": "GH",
+        "sub_network": "0"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -1.706,
+          8.0876
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "load_id": "438",
+        "load_mw": 31.574307140899062,
+        "country": "GH",
+        "sub_network": "0"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -0.9953,
+          6.3778
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "load_id": "439",
+        "load_mw": 15.664351291182127,
+        "country": "GH",
+        "sub_network": "0"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -1.6575,
+          6.2806
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "load_id": "440",
+        "load_mw": 10.776847572431517,
+        "country": "GH",
+        "sub_network": "0"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -1.636,
+          6.3931
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "load_id": "441",
+        "load_mw": 6.814956562696782,
+        "country": "GH",
+        "sub_network": "0"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -1.6377,
+          6.4571
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "load_id": "442",
+        "load_mw": 3.822241087253788,
+        "country": "GH",
+        "sub_network": "0"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -1.6282,
+          6.5846
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "load_id": "443",
+        "load_mw": 21.666629142424217,
+        "country": "GH",
+        "sub_network": "0"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -2.1424,
+          5.4358
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "load_id": "445",
+        "load_mw": 10.414914478732536,
+        "country": "GH",
+        "sub_network": "0"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -1.4012,
+          5.1041
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "load_id": "446",
+        "load_mw": 9.358841871314922,
+        "country": "GH",
+        "sub_network": "0"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -1.4872,
+          5.0886
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "load_id": "447",
+        "load_mw": 4.272176497482636,
+        "country": "GH",
+        "sub_network": "0"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -0.7485,
+          5.3357
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "load_id": "448",
+        "load_mw": 8.626284573945684,
+        "country": "GH",
+        "sub_network": "0"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -0.8205,
+          5.3223
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "load_id": "449",
+        "load_mw": 12.319433807607982,
+        "country": "GH",
+        "sub_network": "0"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -0.8901,
+          5.3053
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "load_id": "450",
+        "load_mw": 12.62890802258015,
+        "country": "GH",
+        "sub_network": "0"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -0.9582,
+          5.2732
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "load_id": "451",
+        "load_mw": 15.974408846969581,
+        "country": "GH",
+        "sub_network": "0"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -1.0937,
+          5.2192
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "load_id": "452",
+        "load_mw": 12.775739947306635,
+        "country": "GH",
+        "sub_network": "0"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -1.1604,
+          5.1872
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "load_id": "453",
+        "load_mw": 11.815249677652883,
+        "country": "GH",
+        "sub_network": "0"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -1.7065,
+          6.5901
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "load_id": "454",
+        "load_mw": 41.371340629330845,
+        "country": "GH",
+        "sub_network": "0"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -2.0224,
+          6.7078
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "load_id": "455",
+        "load_mw": 25.42085669518292,
+        "country": "GH",
+        "sub_network": "0"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -1.6618,
+          10.8369
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "load_id": "456",
+        "load_mw": 12.440703338255796,
+        "country": "GH",
+        "sub_network": "0"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -1.1582,
+          9.1501
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "load_id": "457",
+        "load_mw": 26.85773999980046,
+        "country": "GH",
+        "sub_network": "0"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -0.826,
+          10.0185
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "load_id": "458",
+        "load_mw": 12.27050137569663,
+        "country": "GH",
+        "sub_network": "0"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -2.7196,
+          10.4201
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "load_id": "459",
+        "load_mw": 13.695927547898643,
+        "country": "GH",
+        "sub_network": "0"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -1.9909,
+          10.864
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "load_id": "517",
+        "load_mw": 35.391731938137774,
+        "country": "GH",
+        "sub_network": "0"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          0.1249,
+          6.1165
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "load_id": "518",
+        "load_mw": 73.0395120489366,
+        "country": "GH",
+        "sub_network": "0"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -2.2216,
+          6.2455
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "load_id": "519",
+        "load_mw": 15.651924335649106,
+        "country": "GH",
+        "sub_network": "0"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -2.2503,
+          7.2846
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "load_id": "520",
+        "load_mw": 43.23141176745998,
+        "country": "GH",
+        "sub_network": "0"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -1.7611,
+          5.5412
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "load_id": "521",
+        "load_mw": 29.95762889244117,
+        "country": "GH",
+        "sub_network": "0"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -0.8237,
+          10.2009
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "load_id": "522",
+        "load_mw": 4.240395832520777,
+        "country": "GH",
+        "sub_network": "0"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -1.5086,
+          8.6889
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "load_id": "523",
+        "load_mw": 14.35083461724376,
+        "country": "GH",
+        "sub_network": "0"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -1.569,
+          8.5718
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "load_id": "524",
+        "load_mw": 6.440714638706077,
+        "country": "GH",
+        "sub_network": "0"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -2.5341,
+          10.1704
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "load_id": "174",
+        "load_mw": 66.59499848991553,
+        "country": "GN",
+        "sub_network": "0"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -12.0875,
+          10.4156
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "load_id": "175",
+        "load_mw": 10.960311295396174,
+        "country": "GN",
+        "sub_network": "0"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -12.8786,
+          10.0109
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "load_id": "176",
+        "load_mw": 4.833380947183613,
+        "country": "GN",
+        "sub_network": "0"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -13.0068,
+          9.9559
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "load_id": "177",
+        "load_mw": 9.670202065698264,
+        "country": "GN",
+        "sub_network": "0"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -13.1124,
+          9.906
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "load_id": "178",
+        "load_mw": 11.948503741150228,
+        "country": "GN",
+        "sub_network": "0"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -12.6606,
+          10.5251
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "load_id": "179",
+        "load_mw": 11.726498674675303,
+        "country": "GN",
+        "sub_network": "0"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -13.4343,
+          9.7349
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "load_id": "181",
+        "load_mw": 9.556806819257831,
+        "country": "GN",
+        "sub_network": "0"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -12.4487,
+          10.2946
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "load_id": "183",
+        "load_mw": 19.807983503294924,
+        "country": "GN",
+        "sub_network": "0"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -14.298,
+          10.8929
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "load_id": "352",
+        "load_mw": 56.12434527299923,
+        "country": "GN",
+        "sub_network": "0"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -12.2741,
+          12.0658
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "load_id": "413",
+        "load_mw": 18.415587607420925,
+        "country": "GN",
+        "sub_network": "0"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -13.6016,
+          9.6072
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "load_id": "414",
+        "load_mw": 21.782612344883262,
+        "country": "GN",
+        "sub_network": "0"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -13.2735,
+          10.453
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "load_id": "415",
+        "load_mw": 33.63485982136593,
+        "country": "GN",
+        "sub_network": "0"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -12.3488,
+          11.2813
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "load_id": "416",
+        "load_mw": 13.635102716656244,
+        "country": "GN",
+        "sub_network": "0"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -13.8889,
+          10.6337
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "load_id": "472",
+        "load_mw": 102.46207971653845,
+        "country": "GN",
+        "sub_network": "0"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -8.7676,
+          7.7437
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "load_id": "514",
+        "load_mw": 19.413072463729776,
+        "country": "GN",
+        "sub_network": "0"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -13.5262,
+          9.6717
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "load_id": "515",
+        "load_mw": 1.7967654537375208,
+        "country": "GN",
+        "sub_network": "0"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -13.6985,
+          9.5204
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "load_id": "516",
+        "load_mw": 8.636889066096817,
+        "country": "GN",
+        "sub_network": "0"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -13.7923,
+          10.565
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "load_id": "128",
+        "load_mw": 8.398315866133423,
+        "country": "GW",
+        "sub_network": "0"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -15.3034,
+          12.0634
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "load_id": "129",
+        "load_mw": 41.09557121811224,
+        "country": "GW",
+        "sub_network": "0"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -15.5926,
+          11.9312
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "load_id": "130",
+        "load_mw": 11.410513996983548,
+        "country": "GW",
+        "sub_network": "0"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -14.6755,
+          11.6091
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "load_id": "342",
+        "load_mw": 17.095598918770772,
+        "country": "GW",
+        "sub_network": "0"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -14.846,
+          12.0511
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "load_id": "18",
+        "load_mw": 37.124701044778284,
+        "country": "LR",
+        "sub_network": "0"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -10.6545,
+          6.4922
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "load_id": "20",
+        "load_mw": 5.33156706375134,
+        "country": "LR",
+        "sub_network": "0"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -10.6941,
+          6.2692
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "load_id": "21",
+        "load_mw": 3.6032265394836855,
+        "country": "LR",
+        "sub_network": "0"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -10.7883,
+          6.3591
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "load_id": "22",
+        "load_mw": 10.50499921722095,
+        "country": "LR",
+        "sub_network": "0"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -9.9926,
+          5.9256
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "load_id": "23",
+        "load_mw": 31.86693671933004,
+        "country": "LR",
+        "sub_network": "1"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -9.3858,
+          6.6551
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "load_id": "257",
+        "load_mw": 7.159266878865927,
+        "country": "LR",
+        "sub_network": "0"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -11.2993,
+          6.987
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "load_id": "261",
+        "load_mw": 15.409302536569758,
+        "country": "LR",
+        "sub_network": "0"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -8.6673,
+          7.3936
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "load_id": "7",
+        "load_mw": 23.983031074537273,
+        "country": "ML",
+        "sub_network": "0"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -11.3781,
+          14.3776
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "load_id": "231",
+        "load_mw": 31.211073016896524,
+        "country": "ML",
+        "sub_network": "0"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -5.7356,
+          11.3044
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "load_id": "232",
+        "load_mw": 18.650760366756398,
+        "country": "ML",
+        "sub_network": "0"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -10.4313,
+          13.1993
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "load_id": "233",
+        "load_mw": 31.615302836449303,
+        "country": "ML",
+        "sub_network": "0"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -9.5136,
+          13.0244
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "load_id": "234",
+        "load_mw": 17.313676603703556,
+        "country": "ML",
+        "sub_network": "0"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -8.1954,
+          10.7838
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "load_id": "235",
+        "load_mw": 26.190251822840313,
+        "country": "ML",
+        "sub_network": "0"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -7.8942,
+          12.5728
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "load_id": "236",
+        "load_mw": 207.7650659165767,
+        "country": "ML",
+        "sub_network": "0"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -6.2331,
+          13.4195
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "load_id": "238",
+        "load_mw": 102.92108755581671,
+        "country": "ML",
+        "sub_network": "0"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -5.5035,
+          12.4004
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "load_id": "239",
+        "load_mw": 10.836549862749528,
+        "country": "ML",
+        "sub_network": "0"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -8.0241,
+          12.5411
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "load_id": "240",
+        "load_mw": 19.83175935398988,
+        "country": "ML",
+        "sub_network": "0"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -8.045,
+          12.6169
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "load_id": "241",
+        "load_mw": 51.346292428235714,
+        "country": "ML",
+        "sub_network": "0"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -7.961,
+          12.6445
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "load_id": "463",
+        "load_mw": 8.443002763898836,
+        "country": "ML",
+        "sub_network": "0"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -8.0763,
+          12.5746
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "load_id": "465",
+        "load_mw": 17.89214639754924,
+        "country": "ML",
+        "sub_network": "0"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -8.2279,
+          11.6391
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "load_id": "161",
+        "load_mw": 15.794122188464732,
+        "country": "NE",
+        "sub_network": "0"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          7.894,
+          13.5098
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "load_id": "162",
+        "load_mw": 6.86608966516227,
+        "country": "NE",
+        "sub_network": "0"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          7.0895,
+          13.5155
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "load_id": "163",
+        "load_mw": 30.081762188914233,
+        "country": "NE",
+        "sub_network": "0"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          8.9527,
+          13.8115
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "load_id": "164",
+        "load_mw": 31.726828814064017,
+        "country": "NE",
+        "sub_network": "5"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          5.5198,
+          13.9624
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "load_id": "166",
+        "load_mw": 2.973116593756296,
+        "country": "NE",
+        "sub_network": "0"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          2.3358,
+          13.3182
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "load_id": "167",
+        "load_mw": 6.36539597618578,
+        "country": "NE",
+        "sub_network": "0"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          2.3336,
+          13.1303
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "load_id": "168",
+        "load_mw": 11.981329770171731,
+        "country": "NE",
+        "sub_network": "0"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          2.1424,
+          13.4917
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "load_id": "170",
+        "load_mw": 43.22174048880317,
+        "country": "NE",
+        "sub_network": "0"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          2.0868,
+          13.555
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "load_id": "171",
+        "load_mw": 39.328459435310585,
+        "country": "NE",
+        "sub_network": "0"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          3.1834,
+          13.043
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "load_id": "173",
+        "load_mw": 45.02207594970005,
+        "country": "NE",
+        "sub_network": "0"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          8.7709,
+          14.1891
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "load_id": "407",
+        "load_mw": 15.315108943196208,
+        "country": "NE",
+        "sub_network": "13"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          7.8393,
+          17.2898
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "load_id": "408",
+        "load_mw": 13.691638889559876,
+        "country": "NE",
+        "sub_network": "0"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          7.1668,
+          13.5248
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "load_id": "409",
+        "load_mw": 6.190982964425965,
+        "country": "NE",
+        "sub_network": "0"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          2.1143,
+          13.4263
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "load_id": "411",
+        "load_mw": 25.5754138272974,
+        "country": "NE",
+        "sub_network": "0"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          6.4316,
+          13.8382
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "load_id": "412",
+        "load_mw": 9.865934304987688,
+        "country": "NE",
+        "sub_network": "13"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          7.3558,
+          18.7114
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "load_id": "24",
+        "load_mw": 39.7392474991267,
+        "country": "NG",
+        "sub_network": "0"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          7.4117,
+          10.5921
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "load_id": "26",
+        "load_mw": 9.101684834935455,
+        "country": "NG",
+        "sub_network": "0"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          4.6123,
+          9.8609
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "load_id": "28",
+        "load_mw": 34.819222899764604,
+        "country": "NG",
+        "sub_network": "0"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          3.2467,
+          6.6037
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "load_id": "29",
+        "load_mw": 42.97558872681352,
+        "country": "NG",
+        "sub_network": "0"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          6.6566,
+          7.4847
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "load_id": "31",
+        "load_mw": 66.502991482368,
+        "country": "NG",
+        "sub_network": "0"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          8.8456,
+          9.9881
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "load_id": "33",
+        "load_mw": 80.16700447420484,
+        "country": "NG",
+        "sub_network": "0"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          9.8499,
+          10.2851
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "load_id": "34",
+        "load_mw": 74.29538522123039,
+        "country": "NG",
+        "sub_network": "0"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          11.1407,
+          10.326
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "load_id": "36",
+        "load_mw": 48.90087227320638,
+        "country": "NG",
+        "sub_network": "0"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          12.3925,
+          9.2716
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "load_id": "38",
+        "load_mw": 31.797257820316425,
+        "country": "NG",
+        "sub_network": "0"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          3.3893,
+          7.1125
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "load_id": "40",
+        "load_mw": 106.06499995762563,
+        "country": "NG",
+        "sub_network": "0"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          7.6804,
+          5.153
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "load_id": "41",
+        "load_mw": 130.54089046152438,
+        "country": "NG",
+        "sub_network": "0"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          9.3488,
+          11.6899
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "load_id": "42",
+        "load_mw": 13.84051912906878,
+        "country": "NG",
+        "sub_network": "0"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          8.4761,
+          11.9288
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "load_id": "44",
+        "load_mw": 16.428736598982884,
+        "country": "NG",
+        "sub_network": "0"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          8.5225,
+          11.9801
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "load_id": "45",
+        "load_mw": 61.87192273763301,
+        "country": "NG",
+        "sub_network": "0"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          6.7011,
+          12.1585
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "load_id": "46",
+        "load_mw": 32.55933043620055,
+        "country": "NG",
+        "sub_network": "0"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          4.5783,
+          7.8006
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "load_id": "48",
+        "load_mw": 62.023258813678154,
+        "country": "NG",
+        "sub_network": "0"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          4.8158,
+          9.1632
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "load_id": "49",
+        "load_mw": 20.428885713101405,
+        "country": "NG",
+        "sub_network": "0"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          3.3179,
+          6.6966
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "load_id": "51",
+        "load_mw": 13.868279655159995,
+        "country": "NG",
+        "sub_network": "0"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          3.378,
+          6.4745
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "load_id": "53",
+        "load_mw": 81.96442492033064,
+        "country": "NG",
+        "sub_network": "0"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          5.643,
+          5.9248
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "load_id": "54",
+        "load_mw": 99.17657539103413,
+        "country": "NG",
+        "sub_network": "0"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          8.6044,
+          12.0154
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "load_id": "55",
+        "load_mw": 112.45050542330355,
+        "country": "NG",
+        "sub_network": "0"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          11.3787,
+          8.9676
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "load_id": "56",
+        "load_mw": 27.508760453211124,
+        "country": "NG",
+        "sub_network": "0"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          6.8305,
+          9.9726
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "load_id": "58",
+        "load_mw": 41.823958826636066,
+        "country": "NG",
+        "sub_network": "0"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          3.5712,
+          6.4716
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "load_id": "60",
+        "load_mw": 37.751576440205724,
+        "country": "NG",
+        "sub_network": "0"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          6.6291,
+          7.8234
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "load_id": "61",
+        "load_mw": 58.49726028765058,
+        "country": "NG",
+        "sub_network": "0"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          8.456,
+          11.8736
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "load_id": "62",
+        "load_mw": 5.519342300075741,
+        "country": "NG",
+        "sub_network": "0"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          6.3212,
+          7.6174
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "load_id": "63",
+        "load_mw": 46.73854833224672,
+        "country": "NG",
+        "sub_network": "0"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          7.7119,
+          11.1268
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "load_id": "64",
+        "load_mw": 49.4442605250197,
+        "country": "NG",
+        "sub_network": "0"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          12.0337,
+          11.7233
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "load_id": "66",
+        "load_mw": 40.32584204419462,
+        "country": "NG",
+        "sub_network": "0"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          6.1971,
+          6.7343
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "load_id": "67",
+        "load_mw": 37.52133337267441,
+        "country": "NG",
+        "sub_network": "0"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          7.3226,
+          5.0603
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "load_id": "69",
+        "load_mw": 15.014637450718226,
+        "country": "NG",
+        "sub_network": "0"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          6.542,
+          9.5869
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "load_id": "70",
+        "load_mw": 35.602278098231075,
+        "country": "NG",
+        "sub_network": "0"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          6.0185,
+          9.1477
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "load_id": "71",
+        "load_mw": 60.219838548274936,
+        "country": "NG",
+        "sub_network": "0"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          10.1667,
+          11.6856
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "load_id": "72",
+        "load_mw": 105.27147131828947,
+        "country": "NG",
+        "sub_network": "0"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          4.197,
+          12.4371
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "load_id": "74",
+        "load_mw": 67.69079089393603,
+        "country": "NG",
+        "sub_network": "0"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          8.2748,
+          5.1916
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "load_id": "75",
+        "load_mw": 37.32782132945966,
+        "country": "NG",
+        "sub_network": "0"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          8.3362,
+          5.0611
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "load_id": "77",
+        "load_mw": 41.39370754829298,
+        "country": "NG",
+        "sub_network": "0"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          3.8556,
+          7.3741
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "load_id": "79",
+        "load_mw": 24.368098441240317,
+        "country": "NG",
+        "sub_network": "0"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          5.6391,
+          6.2974
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "load_id": "81",
+        "load_mw": 60.22895067312448,
+        "country": "NG",
+        "sub_network": "2"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          7.5691,
+          4.5637
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "load_id": "82",
+        "load_mw": 8.69185659290184,
+        "country": "NG",
+        "sub_network": "0"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          3.3129,
+          6.8831
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "load_id": "83",
+        "load_mw": 76.52304296903965,
+        "country": "NG",
+        "sub_network": "0"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          8.5696,
+          7.6269
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "load_id": "85",
+        "load_mw": 11.128460854225596,
+        "country": "NG",
+        "sub_network": "0"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          7.4904,
+          9.0013
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "load_id": "86",
+        "load_mw": 59.259354852543154,
+        "country": "NG",
+        "sub_network": "0"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          7.6189,
+          12.9639
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "load_id": "88",
+        "load_mw": 70.0000346651187,
+        "country": "NG",
+        "sub_network": "0"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          6.2174,
+          7.5495
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "load_id": "89",
+        "load_mw": 35.666564080064234,
+        "country": "NG",
+        "sub_network": "0"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          6.3678,
+          7.3154
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "load_id": "90",
+        "load_mw": 70.80536368800993,
+        "country": "NG",
+        "sub_network": "0"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          7.072,
+          8.9774
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "load_id": "92",
+        "load_mw": 12.41032035037745,
+        "country": "NG",
+        "sub_network": "0"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          7.4212,
+          9.0167
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "load_id": "94",
+        "load_mw": 62.10057497985255,
+        "country": "NG",
+        "sub_network": "0"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          8.3004,
+          13.026
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "load_id": "95",
+        "load_mw": 48.14945007892702,
+        "country": "NG",
+        "sub_network": "0"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          4.7083,
+          6.7363
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "load_id": "96",
+        "load_mw": 88.7172804531243,
+        "country": "NG",
+        "sub_network": "2"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          7.9227,
+          4.6519
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "load_id": "97",
+        "load_mw": 97.254977743489,
+        "country": "NG",
+        "sub_network": "0"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          5.2071,
+          13.0283
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "load_id": "98",
+        "load_mw": 21.14626435420485,
+        "country": "NG",
+        "sub_network": "0"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          6.1787,
+          10.08
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "load_id": "99",
+        "load_mw": 14.689119237569448,
+        "country": "NG",
+        "sub_network": "0"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          5.797,
+          5.5593
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "load_id": "101",
+        "load_mw": 96.95575206618638,
+        "country": "NG",
+        "sub_network": "0"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          4.7532,
+          10.811
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "load_id": "102",
+        "load_mw": 295.465065385999,
+        "country": "NG",
+        "sub_network": "3"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          3.6096,
+          7.9665
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "load_id": "103",
+        "load_mw": 60.19211890774104,
+        "country": "NG",
+        "sub_network": "0"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          4.8393,
+          7.0564
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "load_id": "104",
+        "load_mw": 102.1114472141265,
+        "country": "NG",
+        "sub_network": "0"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          7.326,
+          11.5283
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "load_id": "105",
+        "load_mw": 4.9968188337384385,
+        "country": "NG",
+        "sub_network": "0"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          5.6823,
+          6.4177
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "load_id": "107",
+        "load_mw": 93.63439894918697,
+        "country": "NG",
+        "sub_network": "0"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          6.5746,
+          5.7119
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "load_id": "108",
+        "load_mw": 40.34871603097927,
+        "country": "NG",
+        "sub_network": "0"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          3.3962,
+          6.5225
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "load_id": "109",
+        "load_mw": 14.988478658444324,
+        "country": "NG",
+        "sub_network": "0"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          13.0822,
+          11.7404
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "load_id": "111",
+        "load_mw": 39.62104846840758,
+        "country": "NG",
+        "sub_network": "0"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          7.2378,
+          4.8424
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "load_id": "113",
+        "load_mw": 47.00630755468459,
+        "country": "NG",
+        "sub_network": "0"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          6.0323,
+          12.6252
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "load_id": "114",
+        "load_mw": 39.76174100623208,
+        "country": "NG",
+        "sub_network": "0"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          5.4612,
+          10.3797
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "load_id": "115",
+        "load_mw": 276.4945868831526,
+        "country": "NG",
+        "sub_network": "0"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          3.6141,
+          6.566
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "load_id": "117",
+        "load_mw": 61.33455620125393,
+        "country": "NG",
+        "sub_network": "0"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          6.8188,
+          6.1227
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "load_id": "119",
+        "load_mw": 55.49989420184078,
+        "country": "NG",
+        "sub_network": "0"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          4.5442,
+          9.8471
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "load_id": "120",
+        "load_mw": 38.666296561533954,
+        "country": "NG",
+        "sub_network": "4"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          4.1552,
+          7.628
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "load_id": "121",
+        "load_mw": 114.47262310373084,
+        "country": "NG",
+        "sub_network": "0"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          5.0955,
+          8.1521
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "load_id": "122",
+        "load_mw": 58.250248815345685,
+        "country": "NG",
+        "sub_network": "0"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          8.3402,
+          9.5888
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "load_id": "123",
+        "load_mw": 37.789276056610056,
+        "country": "NG",
+        "sub_network": "0"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          7.1511,
+          4.763
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "load_id": "125",
+        "load_mw": 58.7706871705277,
+        "country": "NG",
+        "sub_network": "0"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          6.6673,
+          6.1829
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "load_id": "127",
+        "load_mw": 138.80870308340508,
+        "country": "NG",
+        "sub_network": "0"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          8.1902,
+          11.4796
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "load_id": "262",
+        "load_mw": 33.845640351205006,
+        "country": "NG",
+        "sub_network": "0"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          12.0339,
+          9.476
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "load_id": "264",
+        "load_mw": 23.383027746924515,
+        "country": "NG",
+        "sub_network": "0"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          5.9359,
+          6.5718
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "load_id": "265",
+        "load_mw": 16.901440181930134,
+        "country": "NG",
+        "sub_network": "0"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          6.1549,
+          6.7026
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "load_id": "266",
+        "load_mw": 13.085043618775304,
+        "country": "NG",
+        "sub_network": "0"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          12.2396,
+          9.3052
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "load_id": "268",
+        "load_mw": 16.684782491461615,
+        "country": "NG",
+        "sub_network": "0"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          5.5902,
+          6.4946
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "load_id": "270",
+        "load_mw": 31.842511685092713,
+        "country": "NG",
+        "sub_network": "0"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          3.529,
+          6.7696
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "load_id": "272",
+        "load_mw": 106.01229292176866,
+        "country": "NG",
+        "sub_network": "0"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          5.784,
+          5.4851
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "load_id": "273",
+        "load_mw": 55.30008408964987,
+        "country": "NG",
+        "sub_network": "0"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          5.9091,
+          5.5486
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "load_id": "275",
+        "load_mw": 40.471879821146665,
+        "country": "NG",
+        "sub_network": "0"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          7.5452,
+          6.4383
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "load_id": "277",
+        "load_mw": 151.13674397210357,
+        "country": "NG",
+        "sub_network": "0"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          8.4877,
+          7.2894
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "load_id": "279",
+        "load_mw": 27.625420969257487,
+        "country": "NG",
+        "sub_network": "0"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          7.445,
+          6.4842
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "load_id": "280",
+        "load_mw": 115.70053765623499,
+        "country": "NG",
+        "sub_network": "0"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          7.3593,
+          5.8034
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "load_id": "281",
+        "load_mw": 23.56898075758954,
+        "country": "NG",
+        "sub_network": "0"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          5.3105,
+          9.3399
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "load_id": "282",
+        "load_mw": 36.50386044551527,
+        "country": "NG",
+        "sub_network": "0"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          6.4809,
+          7.8824
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "load_id": "283",
+        "load_mw": 3.400173409145889,
+        "country": "NG",
+        "sub_network": "0"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          6.3849,
+          7.5168
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "load_id": "284",
+        "load_mw": 27.443720257157754,
+        "country": "NG",
+        "sub_network": "0"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          7.4958,
+          5.6629
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "load_id": "285",
+        "load_mw": 29.83338304658448,
+        "country": "NG",
+        "sub_network": "0"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          7.4846,
+          5.5853
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "load_id": "286",
+        "load_mw": 11.011658098211608,
+        "country": "NG",
+        "sub_network": "0"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          7.2215,
+          9.1689
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "load_id": "288",
+        "load_mw": 13.118205879549901,
+        "country": "NG",
+        "sub_network": "0"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          7.3165,
+          9.1529
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "load_id": "289",
+        "load_mw": 38.07811065977522,
+        "country": "NG",
+        "sub_network": "0"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          12.1855,
+          10.6327
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "load_id": "290",
+        "load_mw": 6.91923500510073,
+        "country": "NG",
+        "sub_network": "0"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          8.8787,
+          9.8451
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "load_id": "291",
+        "load_mw": 8.006394540588623,
+        "country": "NG",
+        "sub_network": "0"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          4.025,
+          7.553
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "load_id": "292",
+        "load_mw": 39.655924177948535,
+        "country": "NG",
+        "sub_network": "0"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          4.4505,
+          7.7667
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "load_id": "293",
+        "load_mw": 32.524171761288166,
+        "country": "NG",
+        "sub_network": "0"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          3.3359,
+          7.1135
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "load_id": "295",
+        "load_mw": 13.25162747567253,
+        "country": "NG",
+        "sub_network": "0"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          3.8724,
+          7.4335
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "load_id": "296",
+        "load_mw": 18.121212631802162,
+        "country": "NG",
+        "sub_network": "0"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          3.5253,
+          6.6787
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "load_id": "297",
+        "load_mw": 32.569705202304995,
+        "country": "NG",
+        "sub_network": "0"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          3.2097,
+          6.8385
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "load_id": "299",
+        "load_mw": 30.380992116953333,
+        "country": "NG",
+        "sub_network": "0"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          12.7836,
+          11.1793
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "load_id": "300",
+        "load_mw": 6.02590059978295,
+        "country": "NG",
+        "sub_network": "8"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          8.874,
+          9.481
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "load_id": "301",
+        "load_mw": 5.886595711988754,
+        "country": "NG",
+        "sub_network": "8"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          8.7282,
+          9.405
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "load_id": "302",
+        "load_mw": 5.569247034335709,
+        "country": "NG",
+        "sub_network": "8"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          8.8947,
+          9.5448
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "load_id": "303",
+        "load_mw": 5.689894554291992,
+        "country": "NG",
+        "sub_network": "8"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          8.8644,
+          9.7829
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "load_id": "304",
+        "load_mw": 175.41367356919739,
+        "country": "NG",
+        "sub_network": "0"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          6.671,
+          5.0644
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "load_id": "305",
+        "load_mw": 28.938419658638086,
+        "country": "NG",
+        "sub_network": "0"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          7.0004,
+          4.8901
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "load_id": "306",
+        "load_mw": 82.74195300146748,
+        "country": "NG",
+        "sub_network": "0"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          6.9032,
+          4.899
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "load_id": "307",
+        "load_mw": 15.669200284970895,
+        "country": "NG",
+        "sub_network": "0"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          7.0963,
+          4.852
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "load_id": "308",
+        "load_mw": 60.06127834970332,
+        "country": "NG",
+        "sub_network": "0"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          7.4983,
+          5.7361
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "load_id": "309",
+        "load_mw": 71.49388626578863,
+        "country": "NG",
+        "sub_network": "0"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          7.3286,
+          5.2715
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "load_id": "310",
+        "load_mw": 20.129650466387837,
+        "country": "NG",
+        "sub_network": "9"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          11.3581,
+          10.9469
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "load_id": "311",
+        "load_mw": 30.821639374652626,
+        "country": "NG",
+        "sub_network": "0"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          7.8636,
+          8.8056
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "load_id": "312",
+        "load_mw": 14.817215178390205,
+        "country": "NG",
+        "sub_network": "9"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          11.2266,
+          11.483
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "load_id": "313",
+        "load_mw": 30.41320819336858,
+        "country": "NG",
+        "sub_network": "0"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          7.8457,
+          12.5504
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "load_id": "315",
+        "load_mw": 78.48130974413188,
+        "country": "NG",
+        "sub_network": "0"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          8.5571,
+          7.7431
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "load_id": "316",
+        "load_mw": 50.26048027634598,
+        "country": "NG",
+        "sub_network": "0"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          7.7936,
+          6.5418
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "load_id": "317",
+        "load_mw": 20.065122233070028,
+        "country": "NG",
+        "sub_network": "0"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          7.4817,
+          9.1131
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "load_id": "319",
+        "load_mw": 34.754011584713155,
+        "country": "NG",
+        "sub_network": "0"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          8.3964,
+          8.8995
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "load_id": "320",
+        "load_mw": 42.983857461649855,
+        "country": "NG",
+        "sub_network": "0"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          6.0175,
+          12.5798
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "load_id": "321",
+        "load_mw": 140.0169747779634,
+        "country": "NG",
+        "sub_network": "0"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          5.0146,
+          7.407
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "load_id": "322",
+        "load_mw": 47.61595720119134,
+        "country": "NG",
+        "sub_network": "0"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          4.724,
+          7.6893
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "load_id": "323",
+        "load_mw": 66.2144175998652,
+        "country": "NG",
+        "sub_network": "0"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          4.5045,
+          7.4973
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "load_id": "324",
+        "load_mw": 148.12427474244535,
+        "country": "NG",
+        "sub_network": "0"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          8.085,
+          6.3448
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "load_id": "325",
+        "load_mw": 30.098971907297166,
+        "country": "NG",
+        "sub_network": "0"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          3.551,
+          6.629
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "load_id": "326",
+        "load_mw": 123.86326757419435,
+        "country": "NG",
+        "sub_network": "0"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          4.6538,
+          6.7204
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "load_id": "327",
+        "load_mw": 47.29574674862631,
+        "country": "NG",
+        "sub_network": "0"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          6.2168,
+          6.2399
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "load_id": "328",
+        "load_mw": 81.17205223048984,
+        "country": "NG",
+        "sub_network": "0"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          5.3789,
+          6.7149
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "load_id": "329",
+        "load_mw": 61.40128098980186,
+        "country": "NG",
+        "sub_network": "0"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          3.2638,
+          7.0618
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "load_id": "331",
+        "load_mw": 37.7842094340267,
+        "country": "NG",
+        "sub_network": "4"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          4.0385,
+          7.4525
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "load_id": "332",
+        "load_mw": 11.079405559839278,
+        "country": "NG",
+        "sub_network": "0"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          4.7049,
+          9.7037
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "load_id": "333",
+        "load_mw": 40.46638588483845,
+        "country": "NG",
+        "sub_network": "0"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          7.718,
+          12.6995
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "load_id": "334",
+        "load_mw": 148.90378170932198,
+        "country": "NG",
+        "sub_network": "0"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          6.9449,
+          6.1852
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "load_id": "335",
+        "load_mw": 7.629551495874185,
+        "country": "NG",
+        "sub_network": "0"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          7.4582,
+          10.621
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "load_id": "336",
+        "load_mw": 122.9588115202988,
+        "country": "NG",
+        "sub_network": "10"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          3.0579,
+          6.4861
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "load_id": "337",
+        "load_mw": 11.288076828637521,
+        "country": "NG",
+        "sub_network": "10"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          3.3879,
+          6.4117
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "load_id": "338",
+        "load_mw": 31.77274886842443,
+        "country": "NG",
+        "sub_network": "10"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          3.2113,
+          6.4603
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "load_id": "339",
+        "load_mw": 22.08969321004503,
+        "country": "NG",
+        "sub_network": "10"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          3.29,
+          6.4563
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "load_id": "340",
+        "load_mw": 73.30484478088182,
+        "country": "NG",
+        "sub_network": "0"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          7.9785,
+          12.4502
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "load_id": "473",
+        "load_mw": 113.39446180237837,
+        "country": "NG",
+        "sub_network": "0"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          10.0248,
+          12.4721
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "load_id": "474",
+        "load_mw": 115.00328611513109,
+        "country": "NG",
+        "sub_network": "0"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          7.421,
+          6.6084
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "load_id": "475",
+        "load_mw": 35.99861898421095,
+        "country": "NG",
+        "sub_network": "0"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          7.5031,
+          10.6599
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "load_id": "476",
+        "load_mw": 47.25258573805179,
+        "country": "NG",
+        "sub_network": "0"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          7.4541,
+          5.5138
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "load_id": "477",
+        "load_mw": 8.115123935160703,
+        "country": "NG",
+        "sub_network": "0"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          11.4775,
+          10.9328
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "load_id": "478",
+        "load_mw": 15.21745553719402,
+        "country": "NG",
+        "sub_network": "0"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          12.8572,
+          11.2973
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "load_id": "479",
+        "load_mw": 103.54555848603368,
+        "country": "NG",
+        "sub_network": "0"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          13.1397,
+          11.8561
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "load_id": "480",
+        "load_mw": 7.684982266079249,
+        "country": "NG",
+        "sub_network": "0"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          3.961,
+          7.516
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "load_id": "481",
+        "load_mw": 27.264428308528675,
+        "country": "NG",
+        "sub_network": "0"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          7.3252,
+          5.1445
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "load_id": "483",
+        "load_mw": 9.9589628820026,
+        "country": "NG",
+        "sub_network": "8"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          8.6813,
+          9.3882
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "load_id": "484",
+        "load_mw": 99.849571215744,
+        "country": "NG",
+        "sub_network": "0"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          9.4244,
+          9.3447
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "load_id": "485",
+        "load_mw": 10.019465473146672,
+        "country": "NG",
+        "sub_network": "9"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          11.4267,
+          10.872
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "load_id": "486",
+        "load_mw": 37.16335594675102,
+        "country": "NG",
+        "sub_network": "9"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          11.0722,
+          11.7026
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "load_id": "487",
+        "load_mw": 5.36306562112419,
+        "country": "NG",
+        "sub_network": "0"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          7.5342,
+          9.0497
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "load_id": "488",
+        "load_mw": 66.7222602847819,
+        "country": "NG",
+        "sub_network": "0"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          6.5805,
+          10.7011
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "load_id": "489",
+        "load_mw": 8.928191766075312,
+        "country": "NG",
+        "sub_network": "0"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          4.6202,
+          7.7407
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "load_id": "490",
+        "load_mw": 112.22764260094884,
+        "country": "NG",
+        "sub_network": "0"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          6.6641,
+          5.3893
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "load_id": "491",
+        "load_mw": 15.378623408118594,
+        "country": "NG",
+        "sub_network": "0"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          5.8448,
+          6.3018
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "load_id": "492",
+        "load_mw": 17.415541740016327,
+        "country": "NG",
+        "sub_network": "4"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          4.4198,
+          7.7267
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "load_id": "493",
+        "load_mw": 40.34556890517771,
+        "country": "NG",
+        "sub_network": "0"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          7.9927,
+          6.4096
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "load_id": "13",
+        "load_mw": 6.699235980529725,
+        "country": "SL",
+        "sub_network": "0"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -11.765,
+          9.0338
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "load_id": "15",
+        "load_mw": 21.480976763631467,
+        "country": "SL",
+        "sub_network": "0"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -12.2359,
+          9.514
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "load_id": "16",
+        "load_mw": 30.18720354074823,
+        "country": "SL",
+        "sub_network": "0"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -11.7583,
+          9.3967
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "load_id": "17",
+        "load_mw": 63.61358723781554,
+        "country": "SL",
+        "sub_network": "0"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -11.0782,
+          8.5964
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "load_id": "254",
+        "load_mw": 88.17429005253418,
+        "country": "SL",
+        "sub_network": "7"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -13.2492,
+          8.4899
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "load_id": "255",
+        "load_mw": 8.66918344871512,
+        "country": "SL",
+        "sub_network": "7"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -12.049,
+          8.8827
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "load_id": "256",
+        "load_mw": 10.679831396406934,
+        "country": "SL",
+        "sub_network": "7"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -12.2248,
+          8.8266
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "load_id": "258",
+        "load_mw": 83.56981444696277,
+        "country": "SL",
+        "sub_network": "0"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -11.1803,
+          7.82
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "load_id": "470",
+        "load_mw": 9.343631517025699,
+        "country": "SL",
+        "sub_network": "7"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -11.723,
+          9.0699
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "load_id": "471",
+        "load_mw": 39.58224561563032,
+        "country": "SL",
+        "sub_network": "7"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -12.2339,
+          8.7136
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "load_id": "131",
+        "load_mw": 54.619893946693544,
+        "country": "SN",
+        "sub_network": "0"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -17.272,
+          14.7261
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "load_id": "133",
+        "load_mw": 22.28451724052934,
+        "country": "SN",
+        "sub_network": "0"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -17.349,
+          14.7563
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "load_id": "134",
+        "load_mw": 20.139449302421855,
+        "country": "SN",
+        "sub_network": "0"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -16.9502,
+          14.4705
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "load_id": "135",
+        "load_mw": 18.648241505369278,
+        "country": "SN",
+        "sub_network": "0"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -16.2283,
+          15.8581
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "load_id": "136",
+        "load_mw": 22.944144454042167,
+        "country": "SN",
+        "sub_network": "0"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -17.4374,
+          14.7213
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "load_id": "137",
+        "load_mw": 36.36494003178528,
+        "country": "SN",
+        "sub_network": "0"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -16.6199,
+          15.1462
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "load_id": "138",
+        "load_mw": 22.227483096553254,
+        "country": "SN",
+        "sub_network": "0"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -17.1015,
+          14.6586
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "load_id": "139",
+        "load_mw": 16.028238904625685,
+        "country": "SN",
+        "sub_network": "0"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -12.4703,
+          14.8912
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "load_id": "141",
+        "load_mw": 37.7803221037989,
+        "country": "SN",
+        "sub_network": "0"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -16.4163,
+          14.3663
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "load_id": "242",
+        "load_mw": 44.55933184135902,
+        "country": "SN",
+        "sub_network": "0"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -13.7297,
+          13.775
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "load_id": "341",
+        "load_mw": 19.374877728202414,
+        "country": "SN",
+        "sub_network": "0"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -15.4657,
+          12.6557
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "load_id": "343",
+        "load_mw": 33.93159302850881,
+        "country": "SN",
+        "sub_network": "0"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -15.4664,
+          16.5112
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "load_id": "344",
+        "load_mw": 71.0763116753661,
+        "country": "SN",
+        "sub_network": "0"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -15.9362,
+          14.7931
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "load_id": "345",
+        "load_mw": 10.952197431813241,
+        "country": "SN",
+        "sub_network": "0"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -16.8652,
+          15.0046
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "load_id": "347",
+        "load_mw": 6.891863433187951,
+        "country": "SN",
+        "sub_network": "0"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -16.8468,
+          15.0973
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "load_id": "348",
+        "load_mw": 14.96476455389921,
+        "country": "SN",
+        "sub_network": "0"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -16.9419,
+          14.7803
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "load_id": "349",
+        "load_mw": 30.179178786025535,
+        "country": "SN",
+        "sub_network": "0"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -13.3147,
+          15.6131
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "load_id": "350",
+        "load_mw": 36.44420974129881,
+        "country": "SN",
+        "sub_network": "0"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -16.0316,
+          14.1676
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "load_id": "351",
+        "load_mw": 24.72825577528754,
+        "country": "SN",
+        "sub_network": "0"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -14.9357,
+          12.8632
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "load_id": "494",
+        "load_mw": 25.491829094497938,
+        "country": "SN",
+        "sub_network": "0"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -17.0645,
+          14.7627
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "load_id": "495",
+        "load_mw": 33.76925488574476,
+        "country": "SN",
+        "sub_network": "0"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -16.2227,
+          12.5578
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "load_id": "496",
+        "load_mw": 52.59910143898947,
+        "country": "SN",
+        "sub_network": "0"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -15.7481,
+          14.0892
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "load_id": "200",
+        "load_mw": 2.112360994281924,
+        "country": "TG",
+        "sub_network": "0"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          1.1908,
+          6.1671
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "load_id": "217",
+        "load_mw": 30.37118355450235,
+        "country": "TG",
+        "sub_network": "0"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          1.2231,
+          9.5247
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "load_id": "218",
+        "load_mw": 4.549015959283411,
+        "country": "TG",
+        "sub_network": "0"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          1.3026,
+          6.1609
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "load_id": "219",
+        "load_mw": 43.738689079890584,
+        "country": "TG",
+        "sub_network": "0"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          1.1882,
+          6.3929
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "load_id": "221",
+        "load_mw": 8.735218829802305,
+        "country": "TG",
+        "sub_network": "0"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          1.1479,
+          6.277
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "load_id": "223",
+        "load_mw": 28.561699845413127,
+        "country": "TG",
+        "sub_network": "6"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          1.1384,
+          9.0334
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "load_id": "225",
+        "load_mw": 38.19905437595542,
+        "country": "TG",
+        "sub_network": "0"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          1.544,
+          6.5018
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "load_id": "227",
+        "load_mw": 17.17886939370848,
+        "country": "TG",
+        "sub_network": "0"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          1.4356,
+          7.4214
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "load_id": "429",
+        "load_mw": 31.05738452040266,
+        "country": "TG",
+        "sub_network": "0"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          0.1899,
+          10.8915
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "load_id": "460",
+        "load_mw": 38.57928576765266,
+        "country": "TG",
+        "sub_network": "0"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          1.1467,
+          7.5201
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "load_id": "461",
+        "load_mw": 9.917237679107094,
+        "country": "TG",
+        "sub_network": "0"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          1.3011,
+          6.3466
+        ]
+      }
+    }
+  ]
+}

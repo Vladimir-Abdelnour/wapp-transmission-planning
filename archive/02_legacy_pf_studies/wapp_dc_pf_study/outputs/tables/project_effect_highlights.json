@@ -1,0 +1,162 @@
+[
+  {
+    "generation_dataset": "gem",
+    "load_dataset": "masterplan",
+    "transmission_scenario": "all_upgrades",
+    "effects": [
+      "reduces congestion (>85%)"
+    ]
+  },
+  {
+    "generation_dataset": "gem",
+    "load_dataset": "masterplan",
+    "transmission_scenario": "ci_ghana",
+    "effects": [
+      "no clear improvement on tracked metrics vs baseline"
+    ]
+  },
+  {
+    "generation_dataset": "gem",
+    "load_dataset": "masterplan",
+    "transmission_scenario": "clsg",
+    "effects": [
+      "no clear improvement on tracked metrics vs baseline"
+    ]
+  },
+  {
+    "generation_dataset": "gem",
+    "load_dataset": "masterplan",
+    "transmission_scenario": "ghana_togo_benin",
+    "effects": [
+      "no clear improvement on tracked metrics vs baseline"
+    ]
+  },
+  {
+    "generation_dataset": "gem",
+    "load_dataset": "masterplan",
+    "transmission_scenario": "nigeria_niger_benin_togo_burkina",
+    "effects": [
+      "reduces congestion (>85%)"
+    ]
+  },
+  {
+    "generation_dataset": "gem",
+    "load_dataset": "pypsa",
+    "transmission_scenario": "all_upgrades",
+    "effects": [
+      "no clear improvement on tracked metrics vs baseline"
+    ]
+  },
+  {
+    "generation_dataset": "gem",
+    "load_dataset": "pypsa",
+    "transmission_scenario": "ci_ghana",
+    "effects": [
+      "reduces congestion (>85%)"
+    ]
+  },
+  {
+    "generation_dataset": "gem",
+    "load_dataset": "pypsa",
+    "transmission_scenario": "clsg",
+    "effects": [
+      "no clear improvement on tracked metrics vs baseline"
+    ]
+  },
+  {
+    "generation_dataset": "gem",
+    "load_dataset": "pypsa",
+    "transmission_scenario": "ghana_togo_benin",
+    "effects": [
+      "reduces congestion (>85%)"
+    ]
+  },
+  {
+    "generation_dataset": "gem",
+    "load_dataset": "pypsa",
+    "transmission_scenario": "nigeria_niger_benin_togo_burkina",
+    "effects": [
+      "increases overload (>100%) share"
+    ]
+  },
+  {
+    "generation_dataset": "pypsa",
+    "load_dataset": "masterplan",
+    "transmission_scenario": "all_upgrades",
+    "effects": [
+      "reduces congestion (>85%)"
+    ]
+  },
+  {
+    "generation_dataset": "pypsa",
+    "load_dataset": "masterplan",
+    "transmission_scenario": "ci_ghana",
+    "effects": [
+      "no clear improvement on tracked metrics vs baseline"
+    ]
+  },
+  {
+    "generation_dataset": "pypsa",
+    "load_dataset": "masterplan",
+    "transmission_scenario": "clsg",
+    "effects": [
+      "no clear improvement on tracked metrics vs baseline"
+    ]
+  },
+  {
+    "generation_dataset": "pypsa",
+    "load_dataset": "masterplan",
+    "transmission_scenario": "ghana_togo_benin",
+    "effects": [
+      "no clear improvement on tracked metrics vs baseline"
+    ]
+  },
+  {
+    "generation_dataset": "pypsa",
+    "load_dataset": "masterplan",
+    "transmission_scenario": "nigeria_niger_benin_togo_burkina",
+    "effects": [
+      "reduces congestion (>85%)"
+    ]
+  },
+  {
+    "generation_dataset": "pypsa",
+    "load_dataset": "pypsa",
+    "transmission_scenario": "all_upgrades",
+    "effects": [
+      "increases overload (>100%) share"
+    ]
+  },
+  {
+    "generation_dataset": "pypsa",
+    "load_dataset": "pypsa",
+    "transmission_scenario": "ci_ghana",
+    "effects": [
+      "no clear improvement on tracked metrics vs baseline"
+    ]
+  },
+  {
+    "generation_dataset": "pypsa",
+    "load_dataset": "pypsa",
+    "transmission_scenario": "clsg",
+    "effects": [
+      "no clear improvement on tracked metrics vs baseline"
+    ]
+  },
+  {
+    "generation_dataset": "pypsa",
+    "load_dataset": "pypsa",
+    "transmission_scenario": "ghana_togo_benin",
+    "effects": [
+      "increases overload (>100%) share"
+    ]
+  },
+  {
+    "generation_dataset": "pypsa",
+    "load_dataset": "pypsa",
+    "transmission_scenario": "nigeria_niger_benin_togo_burkina",
+    "effects": [
+      "no clear improvement on tracked metrics vs baseline"
+    ]
+  }
+]

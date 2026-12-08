@@ -1,0 +1,6 @@
+scenario,label,analysis_boundary,delta_sn0_line_loading_mean,delta_sn0_n_lines_gt_85pct,delta_sn0_n_lines_gt_100pct,delta_sn0_line_loading_max,delta_ws_shedding_mw,delta_sn0_shedding_mw
+ci_ghana,CI–Ghana,sn0,-0.0007513102581491182,0,-1,1.1546319456101628e-14,0.0,0.0
+ghana_togo_benin,Ghana–Togo–Benin,sn0,-0.001703202665314485,0,0,9.769962616701378e-15,0.0,0.0
+nigeria_niger_benin_togo_burkina,North Core (NG–NE–BJ/TG–BF),sn0,-0.014203228501857013,-8,-9,0.09019215810288639,0.0,0.0
+clsg,CLSG,sn0,-0.0015727210076648124,1,0,8.881784197001252e-15,0.0,0.0
+all_upgrades,All upgrades,sn0,-0.01966528149518587,-7,-8,0.09297225888714467,0.0,0.0

@@ -1,0 +1,9 @@
+component,carrier,marginal_cost_eur_per_mwh,n_units,p_nom_mw
+Generator,load_shedding,0.0,425,15827.521996643685
+Generator,onwind,0.0,5,218.0
+Generator,solar,0.0,60,1204.8
+Generator,biomass,50.0,1,32.0
+Generator,gas,50.0,98,16247.4
+Generator,oil,50.0,12,923.4
+Generator,other,50.0,12,897.5
+StorageUnit,hydro,0.0,20,6313.5668789808915

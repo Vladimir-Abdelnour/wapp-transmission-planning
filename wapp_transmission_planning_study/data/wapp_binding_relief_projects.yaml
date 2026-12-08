@@ -1,0 +1,75 @@
+# Binding-cut relief scenarios. Not PIDA. Second circuits on branches whose
+# WAPP-peak min-shed thermal duals are nonzero in
+# outputs/dcopf_topology_corrected/wapp_peak_load/csv/wapp_peak__baseline__limiting_branches.csv
+#
+# Intervention is the same reconductor used for GTB/CLSG: parallel_factor 2
+# (s_nom × 2, r and x ÷ 2).
+
+projects:
+
+  ng_north_132:
+    name: "Second 132 kV circuit on the northern Nigerian cut (lines 183 and 120)"
+    pida_project: "Model-identified binding-cut relief (not a PIDA project)"
+    represents: second_circuit_reinforcement
+    type: reconductor
+    parallel_factor: 2.0
+    lines:
+      - "183"   # NG 132 kV, buses 42–313, dual 1.72
+      - "120"   # NG 132 kV, buses 61–42, dual 1.00
+
+  ng_east_132:
+    name: "Second 132 kV circuit on the eastern Nigerian cut (lines 192 and 113)"
+    pida_project: "Model-identified binding-cut relief (not a PIDA project)"
+    represents: second_circuit_reinforcement
+    type: reconductor
+    parallel_factor: 2.0
+    lines:
+      - "192"   # NG 132 kV, buses 275–316
+      - "113"   # NG 132 kV, buses 275–279
+
+  ng_south_132:
+    name: "Second 132 kV circuit on the southern Nigerian cut (line 193)"
+    pida_project: "Model-identified binding-cut relief (not a PIDA project)"
+    represents: second_circuit_reinforcement
+    type: reconductor
+    parallel_factor: 2.0
+    lines:
+      - "193"   # NG 132 kV, buses 309–481
+
+  ng_kebbi_132:
+    name: "Second 132 kV circuit on the Birnin Kebbi cut (line 199)"
+    pida_project: "Model-identified binding-cut relief (not a PIDA project)"
+    represents: second_circuit_reinforcement
+    type: reconductor
+    parallel_factor: 2.0
+    lines:
+      - "199"   # NG 132 kV, buses 72–97
+
+  ci_90kv_333:
+    name: "Second 90 kV circuit on the Côte d'Ivoire cut (line 333)"
+    pida_project: "Model-identified binding-cut relief (not a PIDA project)"
+    represents: second_circuit_reinforcement
+    type: reconductor
+    parallel_factor: 2.0
+    lines:
+      - "333"   # CI 90 kV, buses 363–382
+
+  surveyed_binding:
+    name: "Second circuits on all seven OSM binding branches (excludes synthetic ties)"
+    pida_project: "Model-identified binding-cut relief (not a PIDA project)"
+    represents: second_circuit_reinforcement
+    type: composite
+    includes:
+      - ng_north_132
+      - ng_east_132
+      - ng_south_132
+      - ng_kebbi_132
+      - ci_90kv_333
+
+  all_binding_relief:
+    name: "Second circuits on OSM binding branches; synthetic ties are doubled after topology repair"
+    pida_project: "Model-identified binding-cut relief (not a PIDA project)"
+    represents: second_circuit_reinforcement
+    type: composite
+    includes:
+      - surveyed_binding

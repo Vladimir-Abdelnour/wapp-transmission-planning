@@ -1,0 +1,7 @@
+case_id,metric_source,hydro_treatment,total_slack_mw,slack_share_pct,largest_slack_gen,largest_slack_mw,unmet_demand_mw,line_loading_mean,n_lines_gt_85pct,n_lines_gt_100pct,convergence_status
+gen_gem__load_masterplan__tx_baseline,dc,dispatch_generators,1260.4800506080148,8.269781200682422,gem_4_Aksombo_hydroelectric_plant (459.035 MW),459.0347490781343,775.4234103367737,0.313493870629197,45,29,True
+gen_gem__load_masterplan__tx_ci_ghana,dc,dispatch_generators,1260.4800506080148,8.269781200682422,gem_4_Aksombo_hydroelectric_plant (459.035 MW),459.0347490781343,775.4234103367737,0.31320669920234917,46,29,True
+gen_gem__load_masterplan__tx_ghana_togo_benin,dc,dispatch_generators,1260.4800506080148,8.269781200682422,gem_4_Aksombo_hydroelectric_plant (459.035 MW),459.0347490781343,775.4234103367737,0.31231536262329884,45,29,True
+gen_gem__load_masterplan__tx_nigeria_niger_benin_togo_burkina,dc,dispatch_generators,1260.4800506080148,8.269781200682422,gem_4_Aksombo_hydroelectric_plant (459.035 MW),459.0347490781343,775.4234103367737,0.2974183026798845,34,27,True
+gen_gem__load_masterplan__tx_clsg,dc,dispatch_generators,1260.4800506080148,8.269781200682422,gem_4_Aksombo_hydroelectric_plant (459.035 MW),459.0347490781343,775.4234103367737,0.3100980901299703,46,30,True
+gen_gem__load_masterplan__tx_all_upgrades,dc,dispatch_generators,1260.480050608014,8.269781200682417,gem_4_Aksombo_hydroelectric_plant (459.035 MW),459.0347490781334,775.4234103367737,0.29192076671941497,33,27,True

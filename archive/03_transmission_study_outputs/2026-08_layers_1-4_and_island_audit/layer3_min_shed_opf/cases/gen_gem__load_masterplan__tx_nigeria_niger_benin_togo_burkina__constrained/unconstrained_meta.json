@@ -1,0 +1,19 @@
+{
+  "LS_sn0": 0.0,
+  "method": "min_shed_dc_opf",
+  "converged": true,
+  "n_iter": null,
+  "error": null,
+  "warnings": [
+    "Dropped non-port bus* columns: bus0_lat, bus0_lon, bus1_lat, bus1_lon, bus_0_coors, bus_1_coors, voltage_bus0, voltage_bus1",
+    "Cleared generators_t.p_set before min-shed OPF.",
+    "Min-shed DC OPF solved (HiGHS) with s_max_pu=10000.0. Objective is \u03a3 load shedding, not VOLL economic dispatch."
+  ],
+  "opf_s_max_pu": 10000.0,
+  "solver": "highs",
+  "solver_status": "ok",
+  "solver_condition": "optimal",
+  "primary_objective": "min_sum_load_shedding",
+  "tie_break": "none",
+  "voll_used": false
+}

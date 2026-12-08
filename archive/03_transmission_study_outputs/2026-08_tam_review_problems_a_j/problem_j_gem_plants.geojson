@@ -1,0 +1,4835 @@
+{
+  "type": "FeatureCollection",
+  "features": [
+    {
+      "type": "Feature",
+      "properties": {
+        "plant_index": 0,
+        "name": "Buyo hydroelectric plant",
+        "country": "CI",
+        "capacity_mw": 165.0,
+        "fuel": "conventional storage",
+        "assigned_bus": "502",
+        "distance_km": 2.4,
+        "sub_network": "0",
+        "flag_gt_50km": false,
+        "flag_satellite_sn": false,
+        "review_priority": "low"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -7.0449,
+          6.2424
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "plant_index": 1,
+        "name": "Kossou hydroelectric plant",
+        "country": "CI",
+        "capacity_mw": 174.0,
+        "fuel": "conventional storage",
+        "assigned_bus": "367",
+        "distance_km": 0.36,
+        "sub_network": "0",
+        "flag_gt_50km": false,
+        "flag_satellite_sn": false,
+        "review_priority": "low"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -5.4713,
+          7.0257
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "plant_index": 2,
+        "name": "Soubre hydroelectric plant",
+        "country": "CI",
+        "capacity_mw": 275.0,
+        "fuel": "conventional storage",
+        "assigned_bus": "148",
+        "distance_km": 4.33,
+        "sub_network": "0",
+        "flag_gt_50km": false,
+        "flag_satellite_sn": false,
+        "review_priority": "low"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -6.6559,
+          5.8025
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "plant_index": 3,
+        "name": "Taabo hydroelectric plant",
+        "country": "CI",
+        "capacity_mw": 210.0,
+        "fuel": "unknown",
+        "assigned_bus": "364",
+        "distance_km": 0.06,
+        "sub_network": "0",
+        "flag_gt_50km": false,
+        "flag_satellite_sn": false,
+        "review_priority": "low"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -5.0832,
+          6.2104
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "plant_index": 4,
+        "name": "Aksombo hydroelectric plant",
+        "country": "GH",
+        "capacity_mw": 1020.0,
+        "fuel": "conventional storage",
+        "assigned_bus": "187",
+        "distance_km": 0.61,
+        "sub_network": "0",
+        "flag_gt_50km": false,
+        "flag_satellite_sn": false,
+        "review_priority": "low"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          0.0557,
+          6.2999
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "plant_index": 5,
+        "name": "Bui hydroelectric plant",
+        "country": "GH",
+        "capacity_mw": 404.0,
+        "fuel": "conventional storage",
+        "assigned_bus": "421",
+        "distance_km": 0.43,
+        "sub_network": "0",
+        "flag_gt_50km": false,
+        "flag_satellite_sn": false,
+        "review_priority": "low"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -2.2356,
+          8.2792
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "plant_index": 6,
+        "name": "Kpong hydroelectric plant",
+        "country": "GH",
+        "capacity_mw": 160.0,
+        "fuel": "conventional and run-of-river",
+        "assigned_bus": "517",
+        "distance_km": 0.27,
+        "sub_network": "0",
+        "flag_gt_50km": false,
+        "flag_satellite_sn": false,
+        "review_priority": "low"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          0.1238,
+          6.1187
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "plant_index": 7,
+        "name": "Garafiri hydroelectric plant",
+        "country": "GN",
+        "capacity_mw": 80.0,
+        "fuel": "conventional storage",
+        "assigned_bus": "178",
+        "distance_km": 0.57,
+        "sub_network": "0",
+        "flag_gt_50km": false,
+        "flag_satellite_sn": false,
+        "review_priority": "low"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -12.6626,
+          10.5298
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "plant_index": 8,
+        "name": "Kaleta hydroelectric plant",
+        "country": "GN",
+        "capacity_mw": 240.0,
+        "fuel": "conventional storage",
+        "assigned_bus": "414",
+        "distance_km": 0.67,
+        "sub_network": "0",
+        "flag_gt_50km": false,
+        "flag_satellite_sn": false,
+        "review_priority": "low"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -13.2743,
+          10.459
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "plant_index": 9,
+        "name": "Souapiti hydroelectric plant",
+        "country": "GN",
+        "capacity_mw": 450.0,
+        "fuel": "conventional storage",
+        "assigned_bus": "414",
+        "distance_km": 3.93,
+        "sub_network": "0",
+        "flag_gt_50km": false,
+        "flag_satellite_sn": false,
+        "review_priority": "low"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -13.253,
+          10.424
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "plant_index": 10,
+        "name": "Mount Coffee hydroelectric plant",
+        "country": "LR",
+        "capacity_mw": 88.0,
+        "fuel": "run-of-river",
+        "assigned_bus": "19",
+        "distance_km": 1.51,
+        "sub_network": "0",
+        "flag_gt_50km": false,
+        "flag_satellite_sn": false,
+        "review_priority": "low"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -10.6503,
+          6.5064
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "plant_index": 11,
+        "name": "Gouina hydroelectric plant",
+        "country": "ML",
+        "capacity_mw": 140.0,
+        "fuel": "conventional storage",
+        "assigned_bus": "7",
+        "distance_km": 50.49,
+        "sub_network": "0",
+        "flag_gt_50km": true,
+        "flag_satellite_sn": false,
+        "review_priority": "high"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -11.099,
+          14.013
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "plant_index": 12,
+        "name": "Manantali hydroelectric plant",
+        "country": "ML",
+        "capacity_mw": 200.0,
+        "fuel": "conventional storage",
+        "assigned_bus": "232",
+        "distance_km": 0.48,
+        "sub_network": "0",
+        "flag_gt_50km": false,
+        "flag_satellite_sn": false,
+        "review_priority": "low"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -10.4292,
+          13.1955
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "plant_index": 13,
+        "name": "Jebba hydroelectric plant",
+        "country": "NG",
+        "capacity_mw": 578.0,
+        "fuel": "conventional storage",
+        "assigned_bus": "48",
+        "distance_km": 3.8,
+        "sub_network": "0",
+        "flag_gt_50km": false,
+        "flag_satellite_sn": false,
+        "review_priority": "low"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          4.7896,
+          9.1409
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "plant_index": 14,
+        "name": "Kainji hydroelectric plant",
+        "country": "NG",
+        "capacity_mw": 760.0,
+        "fuel": "conventional storage",
+        "assigned_bus": "27",
+        "distance_km": 0.24,
+        "sub_network": "0",
+        "flag_gt_50km": false,
+        "flag_satellite_sn": false,
+        "review_priority": "low"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          4.6121,
+          9.8637
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "plant_index": 15,
+        "name": "Shiroro hydroelectric plant",
+        "country": "NG",
+        "capacity_mw": 600.0,
+        "fuel": "conventional storage",
+        "assigned_bus": "57",
+        "distance_km": 0.36,
+        "sub_network": "0",
+        "flag_gt_50km": false,
+        "flag_satellite_sn": false,
+        "review_priority": "low"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          6.8344,
+          9.9751
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "plant_index": 16,
+        "name": "Zungeru hydroelectric plant",
+        "country": "NG",
+        "capacity_mw": 700.0,
+        "fuel": "conventional storage",
+        "assigned_bus": "98",
+        "distance_km": 23.67,
+        "sub_network": "0",
+        "flag_gt_50km": false,
+        "flag_satellite_sn": false,
+        "review_priority": "low"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          6.295,
+          9.9006
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "plant_index": 17,
+        "name": "Makeni Bioethanol Plant power station",
+        "country": "SL",
+        "capacity_mw": 32.0,
+        "fuel": "bioenergy: agricultural waste (solids)",
+        "assigned_bus": "471",
+        "distance_km": 0.26,
+        "sub_network": "7",
+        "flag_gt_50km": false,
+        "flag_satellite_sn": true,
+        "review_priority": "high"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -12.2359,
+          8.7123
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "plant_index": 18,
+        "name": "Maria Gleta power station I",
+        "country": "BJ",
+        "capacity_mw": 127.4,
+        "fuel": "fossil gas: natural gas, fossil liquids: heavy fuel oil",
+        "assigned_bus": "4",
+        "distance_km": 0.77,
+        "sub_network": "0",
+        "flag_gt_50km": false,
+        "flag_satellite_sn": false,
+        "review_priority": "low"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          2.306546,
+          6.431224
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "plant_index": 20,
+        "name": "Komsilga power plant",
+        "country": "BF",
+        "capacity_mw": 54.0,
+        "fuel": "fossil liquids: heavy fuel oil, fossil liquids: diesel",
+        "assigned_bus": "247",
+        "distance_km": 1.43,
+        "sub_network": "0",
+        "flag_gt_50km": false,
+        "flag_satellite_sn": false,
+        "review_priority": "low"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -1.575717,
+          12.251145
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "plant_index": 21,
+        "name": "Kossodo power plant",
+        "country": "BF",
+        "capacity_mw": 54.9,
+        "fuel": "fossil liquids: diesel",
+        "assigned_bus": "243",
+        "distance_km": 9.93,
+        "sub_network": "0",
+        "flag_gt_50km": false,
+        "flag_satellite_sn": false,
+        "review_priority": "low"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -1.486981,
+          12.433618
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "plant_index": 22,
+        "name": "Agrekko Vridi power station",
+        "country": "CI",
+        "capacity_mw": 100.0,
+        "fuel": "fossil liquids: heavy fuel oil",
+        "assigned_bus": "153",
+        "distance_km": 1.72,
+        "sub_network": "0",
+        "flag_gt_50km": false,
+        "flag_satellite_sn": false,
+        "review_priority": "low"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -4.006844,
+          5.258592
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "plant_index": 23,
+        "name": "Agrekko Vridi power station",
+        "country": "CI",
+        "capacity_mw": 100.0,
+        "fuel": "fossil liquids: heavy fuel oil",
+        "assigned_bus": "153",
+        "distance_km": 1.72,
+        "sub_network": "0",
+        "flag_gt_50km": false,
+        "flag_satellite_sn": false,
+        "review_priority": "low"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -4.006844,
+          5.258592
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "plant_index": 24,
+        "name": "Azito power plant",
+        "country": "CI",
+        "capacity_mw": 253.0,
+        "fuel": "fossil gas: natural gas, fossil liquids: fuel oil",
+        "assigned_bus": "144",
+        "distance_km": 5.8,
+        "sub_network": "0",
+        "flag_gt_50km": false,
+        "flag_satellite_sn": false,
+        "review_priority": "low"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -4.0763,
+          5.30155
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "plant_index": 25,
+        "name": "Azito power plant",
+        "country": "CI",
+        "capacity_mw": 460.0,
+        "fuel": "fossil gas: natural gas, fossil liquids: fuel oil",
+        "assigned_bus": "144",
+        "distance_km": 5.8,
+        "sub_network": "0",
+        "flag_gt_50km": false,
+        "flag_satellite_sn": false,
+        "review_priority": "low"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -4.0763,
+          5.30155
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "plant_index": 26,
+        "name": "Ciprel power station",
+        "country": "CI",
+        "capacity_mw": 111.0,
+        "fuel": "fossil gas: natural gas, fossil liquids: fuel oil",
+        "assigned_bus": "153",
+        "distance_km": 2.9,
+        "sub_network": "0",
+        "flag_gt_50km": false,
+        "flag_satellite_sn": false,
+        "review_priority": "low"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -4.019808,
+          5.264294
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "plant_index": 27,
+        "name": "Ciprel power station",
+        "country": "CI",
+        "capacity_mw": 255.0,
+        "fuel": "fossil gas: natural gas, fossil liquids: fuel oil",
+        "assigned_bus": "153",
+        "distance_km": 2.9,
+        "sub_network": "0",
+        "flag_gt_50km": false,
+        "flag_satellite_sn": false,
+        "review_priority": "low"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -4.019808,
+          5.264294
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "plant_index": 28,
+        "name": "Aksa Ghana HFO power plant",
+        "country": "GH",
+        "capacity_mw": 370.0,
+        "fuel": "fossil liquids: heavy fuel oil, fossil gas: natural gas",
+        "assigned_bus": "190",
+        "distance_km": 0.85,
+        "sub_network": "0",
+        "flag_gt_50km": false,
+        "flag_satellite_sn": false,
+        "review_priority": "low"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          0.021523,
+          5.692748
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "plant_index": 29,
+        "name": "Amandi power station",
+        "country": "GH",
+        "capacity_mw": 203.0,
+        "fuel": "fossil gas: natural gas, fossil liquids: fuel oil, fossil liquids: diesel",
+        "assigned_bus": "205",
+        "distance_km": 0.85,
+        "sub_network": "0",
+        "flag_gt_50km": false,
+        "flag_satellite_sn": false,
+        "review_priority": "low"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -1.667387,
+          4.968201
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "plant_index": 30,
+        "name": "Bridge power station",
+        "country": "GH",
+        "capacity_mw": 194.0,
+        "fuel": "fossil gas: natural gas, fossil liquids: liquefied petroleum gas",
+        "assigned_bus": "189",
+        "distance_km": 1.05,
+        "sub_network": "0",
+        "flag_gt_50km": false,
+        "flag_satellite_sn": false,
+        "review_priority": "low"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          0.019369,
+          5.677739
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "plant_index": 31,
+        "name": "Karpowership (Ghana) Osman Khan power station",
+        "country": "GH",
+        "capacity_mw": 450.0,
+        "fuel": "fossil gas: natural gas, fossil gas: LNG, fossil liquids: fuel oil",
+        "assigned_bus": "431",
+        "distance_km": 3.72,
+        "sub_network": "0",
+        "flag_gt_50km": false,
+        "flag_satellite_sn": false,
+        "review_priority": "low"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -1.696663,
+          4.93844
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "plant_index": 32,
+        "name": "Kpone IPP (KIPP) power station",
+        "country": "GH",
+        "capacity_mw": 350.0,
+        "fuel": "fossil gas: natural gas, fossil liquids: fuel oil",
+        "assigned_bus": "190",
+        "distance_km": 2.83,
+        "sub_network": "0",
+        "flag_gt_50km": false,
+        "flag_satellite_sn": false,
+        "review_priority": "low"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          0.041086,
+          5.681203
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "plant_index": 33,
+        "name": "Kpone Thermal power plant",
+        "country": "GH",
+        "capacity_mw": 110.0,
+        "fuel": "fossil gas: natural gas, fossil liquids: fuel oil",
+        "assigned_bus": "190",
+        "distance_km": 5.33,
+        "sub_network": "0",
+        "flag_gt_50km": false,
+        "flag_satellite_sn": false,
+        "review_priority": "low"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          0.009259,
+          5.734624
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "plant_index": 34,
+        "name": "Kpone Thermal power plant",
+        "country": "GH",
+        "capacity_mw": 110.0,
+        "fuel": "fossil gas: natural gas, fossil liquids: fuel oil",
+        "assigned_bus": "190",
+        "distance_km": 5.33,
+        "sub_network": "0",
+        "flag_gt_50km": false,
+        "flag_satellite_sn": false,
+        "review_priority": "low"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          0.009259,
+          5.734624
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "plant_index": 35,
+        "name": "Sunon Asogli power station",
+        "country": "GH",
+        "capacity_mw": 200.0,
+        "fuel": "fossil gas: natural gas",
+        "assigned_bus": "190",
+        "distance_km": 3.5,
+        "sub_network": "0",
+        "flag_gt_50km": false,
+        "flag_satellite_sn": false,
+        "review_priority": "low"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          0.047054,
+          5.6803
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "plant_index": 36,
+        "name": "Sunon Asogli power station",
+        "country": "GH",
+        "capacity_mw": 360.0,
+        "fuel": "fossil gas: natural gas",
+        "assigned_bus": "190",
+        "distance_km": 3.5,
+        "sub_network": "0",
+        "flag_gt_50km": false,
+        "flag_satellite_sn": false,
+        "review_priority": "low"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          0.047054,
+          5.6803
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "plant_index": 37,
+        "name": "Takoradi (TAPCO) 1 Thermal power plant",
+        "country": "GH",
+        "capacity_mw": 330.0,
+        "fuel": "fossil gas: natural gas, fossil liquids: fuel oil",
+        "assigned_bus": "206",
+        "distance_km": 0.23,
+        "sub_network": "0",
+        "flag_gt_50km": false,
+        "flag_satellite_sn": false,
+        "review_priority": "low"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -1.658276,
+          4.971862
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "plant_index": 38,
+        "name": "Takoradi (TAPCO) 3 Thermal power plant",
+        "country": "GH",
+        "capacity_mw": 132.0,
+        "fuel": "fossil gas: natural gas, fossil liquids: fuel oil",
+        "assigned_bus": "206",
+        "distance_km": 0.27,
+        "sub_network": "0",
+        "flag_gt_50km": false,
+        "flag_satellite_sn": false,
+        "review_priority": "low"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -1.657951,
+          4.974647
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "plant_index": 39,
+        "name": "Takoradi (TICO) Thermal power plant",
+        "country": "GH",
+        "capacity_mw": 320.0,
+        "fuel": "fossil gas: natural gas, fossil liquids: fuel oil",
+        "assigned_bus": "205",
+        "distance_km": 0.14,
+        "sub_network": "0",
+        "flag_gt_50km": false,
+        "flag_satellite_sn": false,
+        "review_priority": "low"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -1.659773,
+          4.971632
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "plant_index": 40,
+        "name": "Tema CENIT Thermal power plant (TCTPP)",
+        "country": "GH",
+        "capacity_mw": 110.0,
+        "fuel": "fossil gas: natural gas, fossil liquids: fuel oil",
+        "assigned_bus": "189",
+        "distance_km": 1.35,
+        "sub_network": "0",
+        "flag_gt_50km": false,
+        "flag_satellite_sn": false,
+        "review_priority": "low"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          0.012238,
+          5.674457
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "plant_index": 41,
+        "name": "Tema Thermal Power Complex",
+        "country": "GH",
+        "capacity_mw": 110.0,
+        "fuel": "fossil gas: natural gas, fossil liquids: fuel oil",
+        "assigned_bus": "189",
+        "distance_km": 1.45,
+        "sub_network": "0",
+        "flag_gt_50km": false,
+        "flag_satellite_sn": false,
+        "review_priority": "low"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          0.010585,
+          5.673994
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "plant_index": 42,
+        "name": "Tema Thermal Power Complex",
+        "country": "GH",
+        "capacity_mw": 80.0,
+        "fuel": "fossil gas: natural gas, fossil liquids: fuel oil",
+        "assigned_bus": "189",
+        "distance_km": 1.45,
+        "sub_network": "0",
+        "flag_gt_50km": false,
+        "flag_satellite_sn": false,
+        "review_priority": "low"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          0.010585,
+          5.673994
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "plant_index": 43,
+        "name": "Kip\u00e9 power plant",
+        "country": "GN",
+        "capacity_mw": 54.0,
+        "fuel": "fossil liquids: heavy fuel oil",
+        "assigned_bus": "413",
+        "distance_km": 3.89,
+        "sub_network": "0",
+        "flag_gt_50km": false,
+        "flag_satellite_sn": false,
+        "review_priority": "low"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -13.63675,
+          9.60254
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "plant_index": 44,
+        "name": "T\u00e8-Power power plant",
+        "country": "GN",
+        "capacity_mw": 50.0,
+        "fuel": "fossil liquids: heavy fuel oil",
+        "assigned_bus": "515",
+        "distance_km": 6.85,
+        "sub_network": "0",
+        "flag_gt_50km": false,
+        "flag_satellite_sn": false,
+        "review_priority": "low"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -13.661755,
+          9.570217
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "plant_index": 45,
+        "name": "Fekola Mine power station",
+        "country": "ML",
+        "capacity_mw": 64.0,
+        "fuel": "fossil liquids: heavy fuel oil, fossil liquids: diesel",
+        "assigned_bus": "232",
+        "distance_km": 125.87,
+        "sub_network": "0",
+        "flag_gt_50km": true,
+        "flag_satellite_sn": false,
+        "review_priority": "high"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -11.373382,
+          12.537556
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "plant_index": 46,
+        "name": "Kayes power station",
+        "country": "ML",
+        "capacity_mw": 90.0,
+        "fuel": "fossil liquids: diesel",
+        "assigned_bus": "7",
+        "distance_km": 0.23,
+        "sub_network": "0",
+        "flag_gt_50km": false,
+        "flag_satellite_sn": false,
+        "review_priority": "low"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -11.379417,
+          14.379174
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "plant_index": 47,
+        "name": "Sirakoro power station",
+        "country": "ML",
+        "capacity_mw": 100.0,
+        "fuel": "fossil liquids: heavy fuel oil",
+        "assigned_bus": "235",
+        "distance_km": 1.14,
+        "sub_network": "0",
+        "flag_gt_50km": false,
+        "flag_satellite_sn": false,
+        "review_priority": "low"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -7.894287,
+          12.583066
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "plant_index": 48,
+        "name": "Gorou Banda power plant",
+        "country": "NE",
+        "capacity_mw": 100.0,
+        "fuel": "fossil liquids: diesel",
+        "assigned_bus": "410",
+        "distance_km": 0.65,
+        "sub_network": "0",
+        "flag_gt_50km": false,
+        "flag_satellite_sn": false,
+        "review_priority": "low"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          2.11993,
+          13.43103
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "plant_index": 49,
+        "name": "Niamey Issoufou power station",
+        "country": "NE",
+        "capacity_mw": 89.0,
+        "fuel": "fossil liquids: heavy fuel oil",
+        "assigned_bus": "170",
+        "distance_km": 3.4,
+        "sub_network": "0",
+        "flag_gt_50km": false,
+        "flag_satellite_sn": false,
+        "review_priority": "low"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          2.09108,
+          13.524696
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "plant_index": 50,
+        "name": "Afam (FIPL) power station",
+        "country": "NG",
+        "capacity_mw": 180.0,
+        "fuel": "fossil gas: natural gas",
+        "assigned_bus": "111",
+        "distance_km": 1.5,
+        "sub_network": "0",
+        "flag_gt_50km": false,
+        "flag_satellite_sn": false,
+        "review_priority": "low"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          7.226529,
+          4.834987
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "plant_index": 51,
+        "name": "Afam (FIPL) power station",
+        "country": "NG",
+        "capacity_mw": 180.0,
+        "fuel": "fossil gas: natural gas",
+        "assigned_bus": "111",
+        "distance_km": 1.5,
+        "sub_network": "0",
+        "flag_gt_50km": false,
+        "flag_satellite_sn": false,
+        "review_priority": "low"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          7.226529,
+          4.834987
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "plant_index": 52,
+        "name": "Afam IV power station",
+        "country": "NG",
+        "capacity_mw": 75.0,
+        "fuel": "fossil gas: natural gas",
+        "assigned_bus": "112",
+        "distance_km": 1.88,
+        "sub_network": "0",
+        "flag_gt_50km": false,
+        "flag_satellite_sn": false,
+        "review_priority": "low"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          7.2535,
+          4.851761
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "plant_index": 53,
+        "name": "Afam IV power station",
+        "country": "NG",
+        "capacity_mw": 75.0,
+        "fuel": "fossil gas: natural gas",
+        "assigned_bus": "112",
+        "distance_km": 1.88,
+        "sub_network": "0",
+        "flag_gt_50km": false,
+        "flag_satellite_sn": false,
+        "review_priority": "low"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          7.2535,
+          4.851761
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "plant_index": 54,
+        "name": "Afam IV power station",
+        "country": "NG",
+        "capacity_mw": 75.0,
+        "fuel": "fossil gas: natural gas",
+        "assigned_bus": "112",
+        "distance_km": 1.88,
+        "sub_network": "0",
+        "flag_gt_50km": false,
+        "flag_satellite_sn": false,
+        "review_priority": "low"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          7.2535,
+          4.851761
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "plant_index": 55,
+        "name": "Afam IV power station",
+        "country": "NG",
+        "capacity_mw": 75.0,
+        "fuel": "fossil gas: natural gas",
+        "assigned_bus": "112",
+        "distance_km": 1.88,
+        "sub_network": "0",
+        "flag_gt_50km": false,
+        "flag_satellite_sn": false,
+        "review_priority": "low"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          7.2535,
+          4.851761
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "plant_index": 56,
+        "name": "Afam IV power station",
+        "country": "NG",
+        "capacity_mw": 75.0,
+        "fuel": "fossil gas: natural gas",
+        "assigned_bus": "112",
+        "distance_km": 1.88,
+        "sub_network": "0",
+        "flag_gt_50km": false,
+        "flag_satellite_sn": false,
+        "review_priority": "low"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          7.2535,
+          4.851761
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "plant_index": 57,
+        "name": "Afam IV power station",
+        "country": "NG",
+        "capacity_mw": 75.0,
+        "fuel": "fossil gas: natural gas",
+        "assigned_bus": "112",
+        "distance_km": 1.88,
+        "sub_network": "0",
+        "flag_gt_50km": false,
+        "flag_satellite_sn": false,
+        "review_priority": "low"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          7.2535,
+          4.851761
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "plant_index": 58,
+        "name": "Afam V power station",
+        "country": "NG",
+        "capacity_mw": 138.0,
+        "fuel": "fossil gas: natural gas",
+        "assigned_bus": "112",
+        "distance_km": 1.88,
+        "sub_network": "0",
+        "flag_gt_50km": false,
+        "flag_satellite_sn": false,
+        "review_priority": "low"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          7.2535,
+          4.851761
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "plant_index": 59,
+        "name": "Afam V power station",
+        "country": "NG",
+        "capacity_mw": 138.0,
+        "fuel": "fossil gas: natural gas",
+        "assigned_bus": "112",
+        "distance_km": 1.88,
+        "sub_network": "0",
+        "flag_gt_50km": false,
+        "flag_satellite_sn": false,
+        "review_priority": "low"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          7.2535,
+          4.851761
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "plant_index": 60,
+        "name": "Afam VI power station",
+        "country": "NG",
+        "capacity_mw": 650.0,
+        "fuel": "fossil gas: natural gas",
+        "assigned_bus": "112",
+        "distance_km": 2.12,
+        "sub_network": "0",
+        "flag_gt_50km": false,
+        "flag_satellite_sn": false,
+        "review_priority": "low"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          7.256933,
+          4.849527
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "plant_index": 61,
+        "name": "Alaoji power station",
+        "country": "NG",
+        "capacity_mw": 124.0,
+        "fuel": "fossil gas: natural gas",
+        "assigned_bus": "68",
+        "distance_km": 0.64,
+        "sub_network": "0",
+        "flag_gt_50km": false,
+        "flag_satellite_sn": false,
+        "review_priority": "low"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          7.32181,
+          5.066768
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "plant_index": 62,
+        "name": "Alaoji power station",
+        "country": "NG",
+        "capacity_mw": 124.0,
+        "fuel": "fossil gas: natural gas",
+        "assigned_bus": "68",
+        "distance_km": 0.64,
+        "sub_network": "0",
+        "flag_gt_50km": false,
+        "flag_satellite_sn": false,
+        "review_priority": "low"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          7.32181,
+          5.066768
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "plant_index": 63,
+        "name": "Alaoji power station",
+        "country": "NG",
+        "capacity_mw": 124.0,
+        "fuel": "fossil gas: natural gas",
+        "assigned_bus": "68",
+        "distance_km": 0.64,
+        "sub_network": "0",
+        "flag_gt_50km": false,
+        "flag_satellite_sn": false,
+        "review_priority": "low"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          7.32181,
+          5.066768
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "plant_index": 64,
+        "name": "Alaoji power station",
+        "country": "NG",
+        "capacity_mw": 124.0,
+        "fuel": "fossil gas: natural gas",
+        "assigned_bus": "68",
+        "distance_km": 0.64,
+        "sub_network": "0",
+        "flag_gt_50km": false,
+        "flag_satellite_sn": false,
+        "review_priority": "low"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          7.32181,
+          5.066768
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "plant_index": 65,
+        "name": "ALSCON Smelter power plant",
+        "country": "NG",
+        "capacity_mw": 90.0,
+        "fuel": "fossil gas: natural gas",
+        "assigned_bus": "81",
+        "distance_km": 0.74,
+        "sub_network": "2",
+        "flag_gt_50km": false,
+        "flag_satellite_sn": true,
+        "review_priority": "high"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          7.573493,
+          4.568734
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "plant_index": 66,
+        "name": "ALSCON Smelter power plant",
+        "country": "NG",
+        "capacity_mw": 90.0,
+        "fuel": "fossil gas: natural gas",
+        "assigned_bus": "81",
+        "distance_km": 0.74,
+        "sub_network": "2",
+        "flag_gt_50km": false,
+        "flag_satellite_sn": true,
+        "review_priority": "high"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          7.573493,
+          4.568734
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "plant_index": 67,
+        "name": "Asco power station",
+        "country": "NG",
+        "capacity_mw": 55.0,
+        "fuel": "fossil gas: natural gas",
+        "assigned_bus": "29",
+        "distance_km": 11.35,
+        "sub_network": "0",
+        "flag_gt_50km": false,
+        "flag_satellite_sn": false,
+        "review_priority": "low"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          6.56099,
+          7.522562
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "plant_index": 68,
+        "name": "Asco power station",
+        "country": "NG",
+        "capacity_mw": 55.0,
+        "fuel": "fossil gas: natural gas",
+        "assigned_bus": "29",
+        "distance_km": 11.35,
+        "sub_network": "0",
+        "flag_gt_50km": false,
+        "flag_satellite_sn": false,
+        "review_priority": "low"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          6.56099,
+          7.522562
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "plant_index": 69,
+        "name": "Azura-Edo IPP power station",
+        "country": "NG",
+        "capacity_mw": 154.0,
+        "fuel": "fossil gas: natural gas",
+        "assigned_bus": "105",
+        "distance_km": 0.89,
+        "sub_network": "0",
+        "flag_gt_50km": false,
+        "flag_satellite_sn": false,
+        "review_priority": "low"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          5.68062,
+          6.409881
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "plant_index": 70,
+        "name": "Azura-Edo IPP power station",
+        "country": "NG",
+        "capacity_mw": 154.0,
+        "fuel": "fossil gas: natural gas",
+        "assigned_bus": "105",
+        "distance_km": 0.89,
+        "sub_network": "0",
+        "flag_gt_50km": false,
+        "flag_satellite_sn": false,
+        "review_priority": "low"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          5.68062,
+          6.409881
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "plant_index": 71,
+        "name": "Azura-Edo IPP power station",
+        "country": "NG",
+        "capacity_mw": 154.0,
+        "fuel": "fossil gas: natural gas",
+        "assigned_bus": "105",
+        "distance_km": 0.89,
+        "sub_network": "0",
+        "flag_gt_50km": false,
+        "flag_satellite_sn": false,
+        "review_priority": "low"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          5.68062,
+          6.409881
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "plant_index": 72,
+        "name": "Bonny Island LNG power plant",
+        "country": "NG",
+        "capacity_mw": 90.0,
+        "fuel": "fossil gas: LNG",
+        "assigned_bus": "123",
+        "distance_km": 38.34,
+        "sub_network": "0",
+        "flag_gt_50km": false,
+        "flag_satellite_sn": false,
+        "review_priority": "medium"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          7.16157,
+          4.41836
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "plant_index": 73,
+        "name": "Bonny Island LNG power plant",
+        "country": "NG",
+        "capacity_mw": 90.0,
+        "fuel": "fossil gas: LNG",
+        "assigned_bus": "123",
+        "distance_km": 38.34,
+        "sub_network": "0",
+        "flag_gt_50km": false,
+        "flag_satellite_sn": false,
+        "review_priority": "medium"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          7.16157,
+          4.41836
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "plant_index": 74,
+        "name": "Calabar power station",
+        "country": "NG",
+        "capacity_mw": 113.0,
+        "fuel": "fossil gas: natural gas",
+        "assigned_bus": "74",
+        "distance_km": 0.33,
+        "sub_network": "0",
+        "flag_gt_50km": false,
+        "flag_satellite_sn": false,
+        "review_priority": "low"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          8.272566,
+          5.1897
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "plant_index": 75,
+        "name": "Calabar power station",
+        "country": "NG",
+        "capacity_mw": 113.0,
+        "fuel": "fossil gas: natural gas",
+        "assigned_bus": "74",
+        "distance_km": 0.33,
+        "sub_network": "0",
+        "flag_gt_50km": false,
+        "flag_satellite_sn": false,
+        "review_priority": "low"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          8.272566,
+          5.1897
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "plant_index": 76,
+        "name": "Calabar power station",
+        "country": "NG",
+        "capacity_mw": 113.0,
+        "fuel": "fossil gas: natural gas",
+        "assigned_bus": "74",
+        "distance_km": 0.33,
+        "sub_network": "0",
+        "flag_gt_50km": false,
+        "flag_satellite_sn": false,
+        "review_priority": "low"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          8.272566,
+          5.1897
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "plant_index": 77,
+        "name": "Calabar power station",
+        "country": "NG",
+        "capacity_mw": 113.0,
+        "fuel": "fossil gas: natural gas",
+        "assigned_bus": "74",
+        "distance_km": 0.33,
+        "sub_network": "0",
+        "flag_gt_50km": false,
+        "flag_satellite_sn": false,
+        "review_priority": "low"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          8.272566,
+          5.1897
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "plant_index": 78,
+        "name": "Calabar power station",
+        "country": "NG",
+        "capacity_mw": 113.0,
+        "fuel": "fossil gas: natural gas",
+        "assigned_bus": "74",
+        "distance_km": 0.33,
+        "sub_network": "0",
+        "flag_gt_50km": false,
+        "flag_satellite_sn": false,
+        "review_priority": "low"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          8.272566,
+          5.1897
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "plant_index": 79,
+        "name": "Egbin power station",
+        "country": "NG",
+        "capacity_mw": 220.0,
+        "fuel": "fossil gas: natural gas",
+        "assigned_bus": "115",
+        "distance_km": 0.28,
+        "sub_network": "0",
+        "flag_gt_50km": false,
+        "flag_satellite_sn": false,
+        "review_priority": "low"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          3.615082,
+          6.563713
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "plant_index": 80,
+        "name": "Egbin power station",
+        "country": "NG",
+        "capacity_mw": 220.0,
+        "fuel": "fossil gas: natural gas",
+        "assigned_bus": "115",
+        "distance_km": 0.28,
+        "sub_network": "0",
+        "flag_gt_50km": false,
+        "flag_satellite_sn": false,
+        "review_priority": "low"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          3.615082,
+          6.563713
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "plant_index": 81,
+        "name": "Egbin power station",
+        "country": "NG",
+        "capacity_mw": 220.0,
+        "fuel": "fossil gas: natural gas",
+        "assigned_bus": "115",
+        "distance_km": 0.28,
+        "sub_network": "0",
+        "flag_gt_50km": false,
+        "flag_satellite_sn": false,
+        "review_priority": "low"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          3.615082,
+          6.563713
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "plant_index": 82,
+        "name": "Egbin power station",
+        "country": "NG",
+        "capacity_mw": 220.0,
+        "fuel": "fossil gas: natural gas",
+        "assigned_bus": "115",
+        "distance_km": 0.28,
+        "sub_network": "0",
+        "flag_gt_50km": false,
+        "flag_satellite_sn": false,
+        "review_priority": "low"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          3.615082,
+          6.563713
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "plant_index": 83,
+        "name": "Egbin power station",
+        "country": "NG",
+        "capacity_mw": 220.0,
+        "fuel": "fossil gas: natural gas",
+        "assigned_bus": "115",
+        "distance_km": 0.28,
+        "sub_network": "0",
+        "flag_gt_50km": false,
+        "flag_satellite_sn": false,
+        "review_priority": "low"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          3.615082,
+          6.563713
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "plant_index": 84,
+        "name": "Egbin power station",
+        "country": "NG",
+        "capacity_mw": 220.0,
+        "fuel": "fossil gas: natural gas",
+        "assigned_bus": "115",
+        "distance_km": 0.28,
+        "sub_network": "0",
+        "flag_gt_50km": false,
+        "flag_satellite_sn": false,
+        "review_priority": "low"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          3.615082,
+          6.563713
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "plant_index": 85,
+        "name": "Gbarain Gas Plant power station",
+        "country": "NG",
+        "capacity_mw": 126.0,
+        "fuel": "fossil gas: natural gas",
+        "assigned_bus": "304",
+        "distance_km": 41.09,
+        "sub_network": "0",
+        "flag_gt_50km": false,
+        "flag_satellite_sn": false,
+        "review_priority": "medium"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          6.301568,
+          5.031067
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "plant_index": 86,
+        "name": "Gbarain Gas Plant power station",
+        "country": "NG",
+        "capacity_mw": 126.0,
+        "fuel": "fossil gas: natural gas",
+        "assigned_bus": "304",
+        "distance_km": 41.09,
+        "sub_network": "0",
+        "flag_gt_50km": false,
+        "flag_satellite_sn": false,
+        "review_priority": "medium"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          6.301568,
+          5.031067
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "plant_index": 87,
+        "name": "Geregu I power station",
+        "country": "NG",
+        "capacity_mw": 145.0,
+        "fuel": "fossil gas: natural gas",
+        "assigned_bus": "29",
+        "distance_km": 1.69,
+        "sub_network": "0",
+        "flag_gt_50km": false,
+        "flag_satellite_sn": false,
+        "review_priority": "low"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          6.659126,
+          7.469675
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "plant_index": 88,
+        "name": "Geregu I power station",
+        "country": "NG",
+        "capacity_mw": 145.0,
+        "fuel": "fossil gas: natural gas",
+        "assigned_bus": "29",
+        "distance_km": 1.69,
+        "sub_network": "0",
+        "flag_gt_50km": false,
+        "flag_satellite_sn": false,
+        "review_priority": "low"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          6.659126,
+          7.469675
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "plant_index": 89,
+        "name": "Geregu I power station",
+        "country": "NG",
+        "capacity_mw": 145.0,
+        "fuel": "fossil gas: natural gas",
+        "assigned_bus": "29",
+        "distance_km": 1.69,
+        "sub_network": "0",
+        "flag_gt_50km": false,
+        "flag_satellite_sn": false,
+        "review_priority": "low"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          6.659126,
+          7.469675
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "plant_index": 90,
+        "name": "Geregu II power station",
+        "country": "NG",
+        "capacity_mw": 169.0,
+        "fuel": "fossil gas: natural gas",
+        "assigned_bus": "29",
+        "distance_km": 1.51,
+        "sub_network": "0",
+        "flag_gt_50km": false,
+        "flag_satellite_sn": false,
+        "review_priority": "low"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          6.66025,
+          7.471578
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "plant_index": 91,
+        "name": "Geregu II power station",
+        "country": "NG",
+        "capacity_mw": 169.0,
+        "fuel": "fossil gas: natural gas",
+        "assigned_bus": "29",
+        "distance_km": 1.51,
+        "sub_network": "0",
+        "flag_gt_50km": false,
+        "flag_satellite_sn": false,
+        "review_priority": "low"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          6.66025,
+          7.471578
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "plant_index": 92,
+        "name": "Geregu II power station",
+        "country": "NG",
+        "capacity_mw": 169.0,
+        "fuel": "fossil gas: natural gas",
+        "assigned_bus": "29",
+        "distance_km": 1.51,
+        "sub_network": "0",
+        "flag_gt_50km": false,
+        "flag_satellite_sn": false,
+        "review_priority": "low"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          6.66025,
+          7.471578
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "plant_index": 93,
+        "name": "Ibom power station",
+        "country": "NG",
+        "capacity_mw": 63.0,
+        "fuel": "fossil gas: natural gas",
+        "assigned_bus": "81",
+        "distance_km": 0.21,
+        "sub_network": "2",
+        "flag_gt_50km": false,
+        "flag_satellite_sn": true,
+        "review_priority": "high"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          7.567409,
+          4.564635
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "plant_index": 94,
+        "name": "Ibom power station",
+        "country": "NG",
+        "capacity_mw": 63.0,
+        "fuel": "fossil gas: natural gas",
+        "assigned_bus": "81",
+        "distance_km": 0.21,
+        "sub_network": "2",
+        "flag_gt_50km": false,
+        "flag_satellite_sn": true,
+        "review_priority": "high"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          7.567409,
+          4.564635
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "plant_index": 95,
+        "name": "Ibom power station",
+        "country": "NG",
+        "capacity_mw": 63.0,
+        "fuel": "fossil gas: natural gas",
+        "assigned_bus": "81",
+        "distance_km": 0.21,
+        "sub_network": "2",
+        "flag_gt_50km": false,
+        "flag_satellite_sn": true,
+        "review_priority": "high"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          7.567409,
+          4.564635
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "plant_index": 96,
+        "name": "Ihovbor power station",
+        "country": "NG",
+        "capacity_mw": 113.0,
+        "fuel": "fossil gas: natural gas",
+        "assigned_bus": "105",
+        "distance_km": 1.22,
+        "sub_network": "0",
+        "flag_gt_50km": false,
+        "flag_satellite_sn": false,
+        "review_priority": "low"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          5.682859,
+          6.406782
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "plant_index": 97,
+        "name": "Ihovbor power station",
+        "country": "NG",
+        "capacity_mw": 113.0,
+        "fuel": "fossil gas: natural gas",
+        "assigned_bus": "105",
+        "distance_km": 1.22,
+        "sub_network": "0",
+        "flag_gt_50km": false,
+        "flag_satellite_sn": false,
+        "review_priority": "low"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          5.682859,
+          6.406782
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "plant_index": 98,
+        "name": "Ihovbor power station",
+        "country": "NG",
+        "capacity_mw": 113.0,
+        "fuel": "fossil gas: natural gas",
+        "assigned_bus": "105",
+        "distance_km": 1.22,
+        "sub_network": "0",
+        "flag_gt_50km": false,
+        "flag_satellite_sn": false,
+        "review_priority": "low"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          5.682859,
+          6.406782
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "plant_index": 99,
+        "name": "Ihovbor power station",
+        "country": "NG",
+        "capacity_mw": 113.0,
+        "fuel": "fossil gas: natural gas",
+        "assigned_bus": "105",
+        "distance_km": 1.22,
+        "sub_network": "0",
+        "flag_gt_50km": false,
+        "flag_satellite_sn": false,
+        "review_priority": "low"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          5.682859,
+          6.406782
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "plant_index": 100,
+        "name": "Lekki Refinery power station",
+        "country": "NG",
+        "capacity_mw": 570.0,
+        "fuel": "fossil gas: natural gas",
+        "assigned_bus": "59",
+        "distance_km": 1.47,
+        "sub_network": "0",
+        "flag_gt_50km": false,
+        "flag_satellite_sn": false,
+        "review_priority": "low"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          3.5852,
+          6.4698
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "plant_index": 101,
+        "name": "Maiduguri power plant",
+        "country": "NG",
+        "capacity_mw": 50.0,
+        "fuel": "fossil gas: natural gas, fossil liquids: diesel",
+        "assigned_bus": "479",
+        "distance_km": 2.8,
+        "sub_network": "0",
+        "flag_gt_50km": false,
+        "flag_satellite_sn": false,
+        "review_priority": "low"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          13.15,
+          11.833
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "plant_index": 102,
+        "name": "Oando Kwale power station",
+        "country": "NG",
+        "capacity_mw": 480.0,
+        "fuel": "fossil gas: natural gas",
+        "assigned_bus": "107",
+        "distance_km": 0.29,
+        "sub_network": "0",
+        "flag_gt_50km": false,
+        "flag_satellite_sn": false,
+        "review_priority": "low"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          6.575917,
+          5.709692
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "plant_index": 103,
+        "name": "Olorunsogo II power station",
+        "country": "NG",
+        "capacity_mw": 377.0,
+        "fuel": "fossil gas: natural gas",
+        "assigned_bus": "82",
+        "distance_km": 0.45,
+        "sub_network": "0",
+        "flag_gt_50km": false,
+        "flag_satellite_sn": false,
+        "review_priority": "low"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          3.316268,
+          6.885316
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "plant_index": 104,
+        "name": "Olorunsogo II power station",
+        "country": "NG",
+        "capacity_mw": 377.0,
+        "fuel": "fossil gas: natural gas",
+        "assigned_bus": "82",
+        "distance_km": 0.45,
+        "sub_network": "0",
+        "flag_gt_50km": false,
+        "flag_satellite_sn": false,
+        "review_priority": "low"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          3.316268,
+          6.885316
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "plant_index": 105,
+        "name": "Omoku-II power station",
+        "country": "NG",
+        "capacity_mw": 113.0,
+        "fuel": "fossil gas: natural gas",
+        "assigned_bus": "490",
+        "distance_km": 0.49,
+        "sub_network": "0",
+        "flag_gt_50km": false,
+        "flag_satellite_sn": false,
+        "review_priority": "low"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          6.664967,
+          5.385019
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "plant_index": 106,
+        "name": "Omoku-II power station",
+        "country": "NG",
+        "capacity_mw": 113.0,
+        "fuel": "fossil gas: natural gas",
+        "assigned_bus": "490",
+        "distance_km": 0.49,
+        "sub_network": "0",
+        "flag_gt_50km": false,
+        "flag_satellite_sn": false,
+        "review_priority": "low"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          6.664967,
+          5.385019
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "plant_index": 107,
+        "name": "Omotosho II power station",
+        "country": "NG",
+        "capacity_mw": 128.0,
+        "fuel": "fossil gas: natural gas",
+        "assigned_bus": "95",
+        "distance_km": 0.52,
+        "sub_network": "0",
+        "flag_gt_50km": false,
+        "flag_satellite_sn": false,
+        "review_priority": "low"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          4.710922,
+          6.732447
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "plant_index": 108,
+        "name": "Omotosho II power station",
+        "country": "NG",
+        "capacity_mw": 128.0,
+        "fuel": "fossil gas: natural gas",
+        "assigned_bus": "95",
+        "distance_km": 0.52,
+        "sub_network": "0",
+        "flag_gt_50km": false,
+        "flag_satellite_sn": false,
+        "review_priority": "low"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          4.710922,
+          6.732447
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "plant_index": 109,
+        "name": "Omotosho II power station",
+        "country": "NG",
+        "capacity_mw": 128.0,
+        "fuel": "fossil gas: natural gas",
+        "assigned_bus": "95",
+        "distance_km": 0.52,
+        "sub_network": "0",
+        "flag_gt_50km": false,
+        "flag_satellite_sn": false,
+        "review_priority": "low"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          4.710922,
+          6.732447
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "plant_index": 110,
+        "name": "Omotosho II power station",
+        "country": "NG",
+        "capacity_mw": 128.0,
+        "fuel": "fossil gas: natural gas",
+        "assigned_bus": "95",
+        "distance_km": 0.52,
+        "sub_network": "0",
+        "flag_gt_50km": false,
+        "flag_satellite_sn": false,
+        "review_priority": "low"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          4.710922,
+          6.732447
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "plant_index": 111,
+        "name": "Sapele II power station",
+        "country": "NG",
+        "capacity_mw": 113.0,
+        "fuel": "fossil gas: natural gas",
+        "assigned_bus": "53",
+        "distance_km": 0.27,
+        "sub_network": "0",
+        "flag_gt_50km": false,
+        "flag_satellite_sn": false,
+        "review_priority": "low"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          5.644983,
+          5.926139
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "plant_index": 112,
+        "name": "Sapele II power station",
+        "country": "NG",
+        "capacity_mw": 113.0,
+        "fuel": "fossil gas: natural gas",
+        "assigned_bus": "53",
+        "distance_km": 0.27,
+        "sub_network": "0",
+        "flag_gt_50km": false,
+        "flag_satellite_sn": false,
+        "review_priority": "low"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          5.644983,
+          5.926139
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "plant_index": 113,
+        "name": "Sapele II power station",
+        "country": "NG",
+        "capacity_mw": 113.0,
+        "fuel": "fossil gas: natural gas",
+        "assigned_bus": "53",
+        "distance_km": 0.27,
+        "sub_network": "0",
+        "flag_gt_50km": false,
+        "flag_satellite_sn": false,
+        "review_priority": "low"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          5.644983,
+          5.926139
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "plant_index": 114,
+        "name": "Sapele II power station",
+        "country": "NG",
+        "capacity_mw": 113.0,
+        "fuel": "fossil gas: natural gas",
+        "assigned_bus": "53",
+        "distance_km": 0.27,
+        "sub_network": "0",
+        "flag_gt_50km": false,
+        "flag_satellite_sn": false,
+        "review_priority": "low"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          5.644983,
+          5.926139
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "plant_index": 115,
+        "name": "Sapele power station",
+        "country": "NG",
+        "capacity_mw": 120.0,
+        "fuel": "fossil gas: natural gas",
+        "assigned_bus": "53",
+        "distance_km": 0.27,
+        "sub_network": "0",
+        "flag_gt_50km": false,
+        "flag_satellite_sn": false,
+        "review_priority": "low"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          5.644983,
+          5.926139
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "plant_index": 116,
+        "name": "Sapele power station",
+        "country": "NG",
+        "capacity_mw": 120.0,
+        "fuel": "fossil gas: natural gas",
+        "assigned_bus": "53",
+        "distance_km": 0.27,
+        "sub_network": "0",
+        "flag_gt_50km": false,
+        "flag_satellite_sn": false,
+        "review_priority": "low"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          5.644983,
+          5.926139
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "plant_index": 117,
+        "name": "Sapele power station",
+        "country": "NG",
+        "capacity_mw": 120.0,
+        "fuel": "fossil gas: natural gas",
+        "assigned_bus": "53",
+        "distance_km": 0.27,
+        "sub_network": "0",
+        "flag_gt_50km": false,
+        "flag_satellite_sn": false,
+        "review_priority": "low"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          5.644983,
+          5.926139
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "plant_index": 118,
+        "name": "Sapele power station",
+        "country": "NG",
+        "capacity_mw": 120.0,
+        "fuel": "fossil gas: natural gas",
+        "assigned_bus": "53",
+        "distance_km": 0.27,
+        "sub_network": "0",
+        "flag_gt_50km": false,
+        "flag_satellite_sn": false,
+        "review_priority": "low"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          5.644983,
+          5.926139
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "plant_index": 119,
+        "name": "Ughelli power station",
+        "country": "NG",
+        "capacity_mw": 100.0,
+        "fuel": "fossil gas: natural gas",
+        "assigned_bus": "273",
+        "distance_km": 1.11,
+        "sub_network": "0",
+        "flag_gt_50km": false,
+        "flag_satellite_sn": false,
+        "review_priority": "low"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          5.915909,
+          5.541314
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "plant_index": 120,
+        "name": "Ughelli power station",
+        "country": "NG",
+        "capacity_mw": 100.0,
+        "fuel": "fossil gas: natural gas",
+        "assigned_bus": "273",
+        "distance_km": 1.11,
+        "sub_network": "0",
+        "flag_gt_50km": false,
+        "flag_satellite_sn": false,
+        "review_priority": "low"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          5.915909,
+          5.541314
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "plant_index": 121,
+        "name": "Ughelli power station",
+        "country": "NG",
+        "capacity_mw": 100.0,
+        "fuel": "fossil gas: natural gas",
+        "assigned_bus": "273",
+        "distance_km": 1.11,
+        "sub_network": "0",
+        "flag_gt_50km": false,
+        "flag_satellite_sn": false,
+        "review_priority": "low"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          5.915909,
+          5.541314
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "plant_index": 122,
+        "name": "Ughelli power station",
+        "country": "NG",
+        "capacity_mw": 100.0,
+        "fuel": "fossil gas: natural gas",
+        "assigned_bus": "273",
+        "distance_km": 1.11,
+        "sub_network": "0",
+        "flag_gt_50km": false,
+        "flag_satellite_sn": false,
+        "review_priority": "low"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          5.915909,
+          5.541314
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "plant_index": 123,
+        "name": "Ughelli power station",
+        "country": "NG",
+        "capacity_mw": 100.0,
+        "fuel": "fossil gas: natural gas",
+        "assigned_bus": "273",
+        "distance_km": 1.11,
+        "sub_network": "0",
+        "flag_gt_50km": false,
+        "flag_satellite_sn": false,
+        "review_priority": "low"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          5.915909,
+          5.541314
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "plant_index": 124,
+        "name": "Ughelli power station",
+        "country": "NG",
+        "capacity_mw": 100.0,
+        "fuel": "fossil gas: natural gas",
+        "assigned_bus": "273",
+        "distance_km": 1.11,
+        "sub_network": "0",
+        "flag_gt_50km": false,
+        "flag_satellite_sn": false,
+        "review_priority": "low"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          5.915909,
+          5.541314
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "plant_index": 125,
+        "name": "Bel-Air C6 power station",
+        "country": "SN",
+        "capacity_mw": 90.0,
+        "fuel": "fossil gas: LNG, fossil liquids: heavy fuel oil",
+        "assigned_bus": "136",
+        "distance_km": 3.45,
+        "sub_network": "0",
+        "flag_gt_50km": false,
+        "flag_satellite_sn": false,
+        "review_priority": "low"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -17.434005,
+          14.690486
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "plant_index": 126,
+        "name": "Cap des Biches (engine) power station",
+        "country": "SN",
+        "capacity_mw": 86.0,
+        "fuel": "fossil gas: natural gas, fossil liquids: fuel oil",
+        "assigned_bus": "131",
+        "distance_km": 2.81,
+        "sub_network": "0",
+        "flag_gt_50km": false,
+        "flag_satellite_sn": false,
+        "review_priority": "low"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -17.297044,
+          14.718988
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "plant_index": 127,
+        "name": "Karpowership (Senegal) Aysegul Sultan power station",
+        "country": "SN",
+        "capacity_mw": 235.0,
+        "fuel": "fossil gas: LNG, fossil liquids: fuel oil",
+        "assigned_bus": "136",
+        "distance_km": 3.6,
+        "sub_network": "0",
+        "flag_gt_50km": false,
+        "flag_satellite_sn": false,
+        "review_priority": "low"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -17.432331,
+          14.689333
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "plant_index": 128,
+        "name": "Kounoune power station",
+        "country": "SN",
+        "capacity_mw": 67.5,
+        "fuel": "fossil liquids: diesel",
+        "assigned_bus": "132",
+        "distance_km": 1.92,
+        "sub_network": "0",
+        "flag_gt_50km": false,
+        "flag_satellite_sn": false,
+        "review_priority": "low"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -17.26635,
+          14.743768
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "plant_index": 129,
+        "name": "Malicounda power station",
+        "country": "SN",
+        "capacity_mw": 120.0,
+        "fuel": "fossil gas: natural gas, fossil liquids: fuel oil",
+        "assigned_bus": "134",
+        "distance_km": 0.22,
+        "sub_network": "0",
+        "flag_gt_50km": false,
+        "flag_satellite_sn": false,
+        "review_priority": "low"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -16.950748,
+          14.472403
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "plant_index": 130,
+        "name": "Tob\u00e8ne power station",
+        "country": "SN",
+        "capacity_mw": 115.0,
+        "fuel": "fossil gas: natural gas, fossil liquids: fuel oil",
+        "assigned_bus": "346",
+        "distance_km": 0.33,
+        "sub_network": "0",
+        "flag_gt_50km": false,
+        "flag_satellite_sn": false,
+        "review_priority": "low"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -16.861741,
+          15.007438
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "plant_index": 131,
+        "name": "Do\u011fan Bey PowerShip power station",
+        "country": "SL",
+        "capacity_mw": 162.0,
+        "fuel": "fossil liquids: diesel, fossil liquids: heavy fuel oil, fossil gas: natural gas",
+        "assigned_bus": "254",
+        "distance_km": 4.92,
+        "sub_network": "7",
+        "flag_gt_50km": false,
+        "flag_satellite_sn": true,
+        "review_priority": "high"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -13.204526,
+          8.491229
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "plant_index": 132,
+        "name": "K\u00e9k\u00e9li Efficient power plant",
+        "country": "TG",
+        "capacity_mw": 65.0,
+        "fuel": "fossil gas: natural gas, fossil liquids: diesel",
+        "assigned_bus": "218",
+        "distance_km": 0.7,
+        "sub_network": "0",
+        "flag_gt_50km": false,
+        "flag_satellite_sn": false,
+        "review_priority": "low"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          1.306281,
+          6.155768
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "plant_index": 133,
+        "name": "Lom\u00e9 Contour power station",
+        "country": "TG",
+        "capacity_mw": 100.0,
+        "fuel": "fossil gas: natural gas, fossil liquids: heavy fuel oil, fossil liquids: diesel",
+        "assigned_bus": "218",
+        "distance_km": 0.45,
+        "sub_network": "0",
+        "flag_gt_50km": false,
+        "flag_satellite_sn": false,
+        "review_priority": "low"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          1.302176,
+          6.15684
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "plant_index": 134,
+        "name": "Badaguichiri Cement Plant power station",
+        "country": "NE",
+        "capacity_mw": 30.0,
+        "fuel": "unknown",
+        "assigned_bus": "165",
+        "distance_km": 61.52,
+        "sub_network": "5",
+        "flag_gt_50km": true,
+        "flag_satellite_sn": true,
+        "review_priority": "high"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          5.408871,
+          14.505942
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "plant_index": 135,
+        "name": "Gboko Cement power station",
+        "country": "NG",
+        "capacity_mw": 38.5,
+        "fuel": "unknown",
+        "assigned_bus": "84",
+        "distance_km": 50.59,
+        "sub_network": "0",
+        "flag_gt_50km": true,
+        "flag_satellite_sn": false,
+        "review_priority": "high"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          8.974,
+          7.411
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "plant_index": 136,
+        "name": "Ibese Cement power station",
+        "country": "NG",
+        "capacity_mw": 37.0,
+        "fuel": "unknown",
+        "assigned_bus": "329",
+        "distance_km": 24.67,
+        "sub_network": "0",
+        "flag_gt_50km": false,
+        "flag_satellite_sn": false,
+        "review_priority": "low"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          3.048,
+          7.004
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "plant_index": 137,
+        "name": "Ibese Cement power station",
+        "country": "NG",
+        "capacity_mw": 37.0,
+        "fuel": "unknown",
+        "assigned_bus": "329",
+        "distance_km": 24.67,
+        "sub_network": "0",
+        "flag_gt_50km": false,
+        "flag_satellite_sn": false,
+        "review_priority": "low"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          3.048,
+          7.004
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "plant_index": 138,
+        "name": "Ibese Cement power station",
+        "country": "NG",
+        "capacity_mw": 37.0,
+        "fuel": "unknown",
+        "assigned_bus": "329",
+        "distance_km": 24.67,
+        "sub_network": "0",
+        "flag_gt_50km": false,
+        "flag_satellite_sn": false,
+        "review_priority": "low"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          3.048,
+          7.004
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "plant_index": 139,
+        "name": "Obajana Cement power station",
+        "country": "NG",
+        "capacity_mw": 45.0,
+        "fuel": "unknown",
+        "assigned_bus": "282",
+        "distance_km": 8.01,
+        "sub_network": "0",
+        "flag_gt_50km": false,
+        "flag_satellite_sn": false,
+        "review_priority": "low"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          6.423,
+          7.926
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "plant_index": 140,
+        "name": "Obajana Cement power station",
+        "country": "NG",
+        "capacity_mw": 45.0,
+        "fuel": "unknown",
+        "assigned_bus": "282",
+        "distance_km": 8.01,
+        "sub_network": "0",
+        "flag_gt_50km": false,
+        "flag_satellite_sn": false,
+        "review_priority": "low"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          6.423,
+          7.926
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "plant_index": 141,
+        "name": "Obajana Cement power station",
+        "country": "NG",
+        "capacity_mw": 45.0,
+        "fuel": "unknown",
+        "assigned_bus": "282",
+        "distance_km": 8.01,
+        "sub_network": "0",
+        "flag_gt_50km": false,
+        "flag_satellite_sn": false,
+        "review_priority": "low"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          6.423,
+          7.926
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "plant_index": 142,
+        "name": "Gallen Cement power station",
+        "country": "SN",
+        "capacity_mw": 30.0,
+        "fuel": "unknown",
+        "assigned_bus": "494",
+        "distance_km": 4.58,
+        "sub_network": "0",
+        "flag_gt_50km": false,
+        "flag_satellite_sn": false,
+        "review_priority": "low"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -17.039687,
+          14.796229
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "plant_index": 143,
+        "name": "Sendou power station",
+        "country": "SN",
+        "capacity_mw": 125.0,
+        "fuel": "unknown",
+        "assigned_bus": "132",
+        "distance_km": 7.59,
+        "sub_network": "0",
+        "flag_gt_50km": false,
+        "flag_satellite_sn": false,
+        "review_priority": "low"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -17.213926,
+          14.686988
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "plant_index": 144,
+        "name": "L\u00e9ona wind farm",
+        "country": "SN",
+        "capacity_mw": 50.0,
+        "fuel": "Onshore",
+        "assigned_bus": "135",
+        "distance_km": 12.16,
+        "sub_network": "0",
+        "flag_gt_50km": false,
+        "flag_satellite_sn": false,
+        "review_priority": "low"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -16.3399,
+          15.8371
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "plant_index": 145,
+        "name": "Taiba N\u2019Diaye wind farm",
+        "country": "SN",
+        "capacity_mw": 55.0,
+        "fuel": "Onshore",
+        "assigned_bus": "346",
+        "distance_km": 0.72,
+        "sub_network": "0",
+        "flag_gt_50km": false,
+        "flag_satellite_sn": false,
+        "review_priority": "low"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -16.8594,
+          15.0101
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "plant_index": 146,
+        "name": "Taiba N\u2019Diaye wind farm",
+        "country": "SN",
+        "capacity_mw": 55.0,
+        "fuel": "Onshore",
+        "assigned_bus": "346",
+        "distance_km": 0.72,
+        "sub_network": "0",
+        "flag_gt_50km": false,
+        "flag_satellite_sn": false,
+        "review_priority": "low"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -16.8594,
+          15.0101
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "plant_index": 147,
+        "name": "Taiba N\u2019Diaye wind farm",
+        "country": "SN",
+        "capacity_mw": 48.0,
+        "fuel": "Onshore",
+        "assigned_bus": "346",
+        "distance_km": 0.72,
+        "sub_network": "0",
+        "flag_gt_50km": false,
+        "flag_satellite_sn": false,
+        "review_priority": "low"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -16.8594,
+          15.0101
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "plant_index": 148,
+        "name": "Katsina wind farm",
+        "country": "NG",
+        "capacity_mw": 10.0,
+        "fuel": "Onshore",
+        "assigned_bus": "86",
+        "distance_km": 15.02,
+        "sub_network": "0",
+        "flag_gt_50km": false,
+        "flag_satellite_sn": false,
+        "review_priority": "low"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          7.6639,
+          12.8361
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "plant_index": 149,
+        "name": "Illoulofin Solar",
+        "country": "BJ",
+        "capacity_mw": 25.0,
+        "fuel": "PV",
+        "assigned_bus": "229",
+        "distance_km": 4.92,
+        "sub_network": "0",
+        "flag_gt_50km": false,
+        "flag_satellite_sn": false,
+        "review_priority": "low"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          2.6409,
+          7.1003
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "plant_index": 150,
+        "name": "Kodeni solar farm",
+        "country": "BF",
+        "capacity_mw": 38.0,
+        "fuel": "PV",
+        "assigned_bus": "244",
+        "distance_km": 48.76,
+        "sub_network": "0",
+        "flag_gt_50km": false,
+        "flag_satellite_sn": false,
+        "review_priority": "medium"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -4.194,
+          10.701
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "plant_index": 151,
+        "name": "Nagr\u00e9ongo solar farm",
+        "country": "BF",
+        "capacity_mw": 30.0,
+        "fuel": "PV",
+        "assigned_bus": "11",
+        "distance_km": 31.09,
+        "sub_network": "0",
+        "flag_gt_50km": false,
+        "flag_satellite_sn": false,
+        "review_priority": "medium"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -1.2448,
+          12.4853
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "plant_index": 152,
+        "name": "P\u00e2 Solar Mouhon solar farm",
+        "country": "BF",
+        "capacity_mw": 30.0,
+        "fuel": "PV",
+        "assigned_bus": "250",
+        "distance_km": 25.55,
+        "sub_network": "0",
+        "flag_gt_50km": false,
+        "flag_satellite_sn": false,
+        "review_priority": "medium"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -3.0541,
+          11.6581
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "plant_index": 153,
+        "name": "Zagtouli solar farm",
+        "country": "BF",
+        "capacity_mw": 37.0,
+        "fuel": "PV",
+        "assigned_bus": "9",
+        "distance_km": 0.45,
+        "sub_network": "0",
+        "flag_gt_50km": false,
+        "flag_satellite_sn": false,
+        "review_priority": "low"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -1.6367,
+          12.3079
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "plant_index": 154,
+        "name": "Zano solar farm",
+        "country": "BF",
+        "capacity_mw": 24.0,
+        "fuel": "PV",
+        "assigned_bus": "245",
+        "distance_km": 0.29,
+        "sub_network": "0",
+        "flag_gt_50km": false,
+        "flag_satellite_sn": false,
+        "review_priority": "low"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -0.3702,
+          11.7022
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "plant_index": 155,
+        "name": "Zina solar farm",
+        "country": "BF",
+        "capacity_mw": 26.6,
+        "fuel": "PV",
+        "assigned_bus": "469",
+        "distance_km": 24.66,
+        "sub_network": "0",
+        "flag_gt_50km": false,
+        "flag_satellite_sn": false,
+        "review_priority": "low"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -3.6333,
+          12.0644
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "plant_index": 156,
+        "name": "Boundiali solar farm",
+        "country": "CI",
+        "capacity_mw": 38.0,
+        "fuel": "PV",
+        "assigned_bus": "149",
+        "distance_km": 5.15,
+        "sub_network": "0",
+        "flag_gt_50km": false,
+        "flag_satellite_sn": false,
+        "review_priority": "low"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -6.4787,
+          9.5182
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "plant_index": 157,
+        "name": "Blue Power Energy solar farm",
+        "country": "GH",
+        "capacity_mw": 100.0,
+        "fuel": "PV",
+        "assigned_bus": "196",
+        "distance_km": 2.57,
+        "sub_network": "0",
+        "flag_gt_50km": false,
+        "flag_satellite_sn": false,
+        "review_priority": "low"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -0.8487,
+          10.7854
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "plant_index": 158,
+        "name": "Bui Floating solar farm",
+        "country": "GH",
+        "capacity_mw": 50.0,
+        "fuel": "PV",
+        "assigned_bus": "421",
+        "distance_km": 0.51,
+        "sub_network": "0",
+        "flag_gt_50km": false,
+        "flag_satellite_sn": false,
+        "review_priority": "low"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -2.2363,
+          8.2794
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "plant_index": 159,
+        "name": "Bui solar farm",
+        "country": "GH",
+        "capacity_mw": 50.0,
+        "fuel": "PV",
+        "assigned_bus": "421",
+        "distance_km": 0.51,
+        "sub_network": "0",
+        "flag_gt_50km": false,
+        "flag_satellite_sn": false,
+        "review_priority": "low"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -2.2368,
+          8.2784
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "plant_index": 160,
+        "name": "Bxc Solar Power Station",
+        "country": "GH",
+        "capacity_mw": 20.0,
+        "fuel": "PV",
+        "assigned_bus": "204",
+        "distance_km": 3.64,
+        "sub_network": "0",
+        "flag_gt_50km": false,
+        "flag_satellite_sn": false,
+        "review_priority": "low"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -0.6933,
+          5.3728
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "plant_index": 161,
+        "name": "Dagbon solar farm",
+        "country": "GH",
+        "capacity_mw": 50.0,
+        "fuel": "PV",
+        "assigned_bus": "424",
+        "distance_km": 8.38,
+        "sub_network": "0",
+        "flag_gt_50km": false,
+        "flag_satellite_sn": false,
+        "review_priority": "low"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -0.9743,
+          9.3982
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "plant_index": 162,
+        "name": "Gomoa Onyadze solar farm",
+        "country": "GH",
+        "capacity_mw": 20.0,
+        "fuel": "PV",
+        "assigned_bus": "447",
+        "distance_km": 5.14,
+        "sub_network": "0",
+        "flag_gt_50km": false,
+        "flag_satellite_sn": false,
+        "review_priority": "low"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -0.7024,
+          5.3413
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "plant_index": 163,
+        "name": "Akuo Kita solar farm",
+        "country": "ML",
+        "capacity_mw": 50.0,
+        "fuel": "PV",
+        "assigned_bus": "233",
+        "distance_km": 0.66,
+        "sub_network": "0",
+        "flag_gt_50km": false,
+        "flag_satellite_sn": false,
+        "review_priority": "low"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -9.5178,
+          13.0287
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "plant_index": 164,
+        "name": "Fekola Gold Mine solar farm",
+        "country": "ML",
+        "capacity_mw": 30.0,
+        "fuel": "PV",
+        "assigned_bus": "232",
+        "distance_km": 105.22,
+        "sub_network": "0",
+        "flag_gt_50km": true,
+        "flag_satellite_sn": false,
+        "review_priority": "high"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -11.395,
+          13.078
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "plant_index": 165,
+        "name": "Loulo-Gounkoto complex solar farm",
+        "country": "ML",
+        "capacity_mw": 20.0,
+        "fuel": "PV",
+        "assigned_bus": "232",
+        "distance_km": 93.01,
+        "sub_network": "0",
+        "flag_gt_50km": true,
+        "flag_satellite_sn": false,
+        "review_priority": "high"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -11.1987,
+          12.8244
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "plant_index": 166,
+        "name": "Loulo-Gounkoto complex solar farm",
+        "country": "ML",
+        "capacity_mw": 40.0,
+        "fuel": "PV",
+        "assigned_bus": "232",
+        "distance_km": 93.01,
+        "sub_network": "0",
+        "flag_gt_50km": true,
+        "flag_satellite_sn": false,
+        "review_priority": "high"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -11.1987,
+          12.8244
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "plant_index": 167,
+        "name": "Gorou Banda solar farm",
+        "country": "NE",
+        "capacity_mw": 30.0,
+        "fuel": "PV",
+        "assigned_bus": "410",
+        "distance_km": 1.92,
+        "sub_network": "0",
+        "flag_gt_50km": false,
+        "flag_satellite_sn": false,
+        "review_priority": "low"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          2.133,
+          13.428
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "plant_index": 168,
+        "name": "Snake Island Integrated Free Zone solar farm",
+        "country": "NG",
+        "capacity_mw": 20.0,
+        "fuel": "PV",
+        "assigned_bus": "339",
+        "distance_km": 6.04,
+        "sub_network": "10",
+        "flag_gt_50km": false,
+        "flag_satellite_sn": true,
+        "review_priority": "high"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          3.3344,
+          6.4246
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "plant_index": 169,
+        "name": "Bokhol solar farm",
+        "country": "SN",
+        "capacity_mw": 20.0,
+        "fuel": "PV",
+        "assigned_bus": "343",
+        "distance_km": 0.73,
+        "sub_network": "0",
+        "flag_gt_50km": false,
+        "flag_satellite_sn": false,
+        "review_priority": "low"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -15.4692,
+          16.5172
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "plant_index": 170,
+        "name": "Diass solar farm",
+        "country": "SN",
+        "capacity_mw": 23.0,
+        "fuel": "PV",
+        "assigned_bus": "138",
+        "distance_km": 0.75,
+        "sub_network": "0",
+        "flag_gt_50km": false,
+        "flag_satellite_sn": false,
+        "review_priority": "low"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -17.103,
+          14.652
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "plant_index": 171,
+        "name": "Kahone Solaire Sa solar farm",
+        "country": "SN",
+        "capacity_mw": 35.0,
+        "fuel": "PV",
+        "assigned_bus": "350",
+        "distance_km": 0.73,
+        "sub_network": "0",
+        "flag_gt_50km": false,
+        "flag_satellite_sn": false,
+        "review_priority": "low"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -16.025,
+          14.169
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "plant_index": 172,
+        "name": "Kahone solar farm",
+        "country": "SN",
+        "capacity_mw": 25.0,
+        "fuel": "PV",
+        "assigned_bus": "350",
+        "distance_km": 1.26,
+        "sub_network": "0",
+        "flag_gt_50km": false,
+        "flag_satellite_sn": false,
+        "review_priority": "low"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -16.027,
+          14.178
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "plant_index": 173,
+        "name": "Ka\u00e9l solar farm",
+        "country": "SN",
+        "capacity_mw": 35.0,
+        "fuel": "PV",
+        "assigned_bus": "344",
+        "distance_km": 9.64,
+        "sub_network": "0",
+        "flag_gt_50km": false,
+        "flag_satellite_sn": false,
+        "review_priority": "low"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -15.905,
+          14.7118
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "plant_index": 174,
+        "name": "Malicounda solar farm",
+        "country": "SN",
+        "capacity_mw": 22.0,
+        "fuel": "PV",
+        "assigned_bus": "134",
+        "distance_km": 1.63,
+        "sub_network": "0",
+        "flag_gt_50km": false,
+        "flag_satellite_sn": false,
+        "review_priority": "low"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -16.9354,
+          14.4736
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "plant_index": 175,
+        "name": "Sakal solar farm",
+        "country": "SN",
+        "capacity_mw": 20.0,
+        "fuel": "PV",
+        "assigned_bus": "135",
+        "distance_km": 30.71,
+        "sub_network": "0",
+        "flag_gt_50km": false,
+        "flag_satellite_sn": false,
+        "review_priority": "medium"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -16.131,
+          15.5983
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "plant_index": 176,
+        "name": "Santhiou M\u00e9kh\u00e9 solar farm",
+        "country": "SN",
+        "capacity_mw": 30.0,
+        "fuel": "PV",
+        "assigned_bus": "137",
+        "distance_km": 6.22,
+        "sub_network": "0",
+        "flag_gt_50km": false,
+        "flag_satellite_sn": false,
+        "review_priority": "low"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -16.6761,
+          15.1326
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "plant_index": 177,
+        "name": "Ten Merina solar farm",
+        "country": "SN",
+        "capacity_mw": 30.0,
+        "fuel": "PV",
+        "assigned_bus": "137",
+        "distance_km": 6.28,
+        "sub_network": "0",
+        "flag_gt_50km": false,
+        "flag_satellite_sn": false,
+        "review_priority": "low"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -16.676,
+          15.1301
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "plant_index": 178,
+        "name": "Sheikh Mohamed Bin Zayed solar farm",
+        "country": "TG",
+        "capacity_mw": 30.0,
+        "fuel": "PV",
+        "assigned_bus": "223",
+        "distance_km": 81.9,
+        "sub_network": "6",
+        "flag_gt_50km": true,
+        "flag_satellite_sn": true,
+        "review_priority": "high"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          1.0103,
+          8.3078
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "plant_index": 179,
+        "name": "Sheikh Mohamed Bin Zayed solar farm",
+        "country": "TG",
+        "capacity_mw": 20.0,
+        "fuel": "PV",
+        "assigned_bus": "223",
+        "distance_km": 81.9,
+        "sub_network": "6",
+        "flag_gt_50km": true,
+        "flag_satellite_sn": true,
+        "review_priority": "high"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          1.0103,
+          8.3078
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "plant_index": 181,
+        "name": "Zagtouli solar farm",
+        "country": "BF",
+        "capacity_mw": 13.0,
+        "fuel": "PV",
+        "assigned_bus": "9",
+        "distance_km": 0.45,
+        "sub_network": "0",
+        "flag_gt_50km": false,
+        "flag_satellite_sn": false,
+        "review_priority": "low"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -1.6367,
+          12.3079
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "plant_index": 182,
+        "name": "Savanes solar project",
+        "country": "CI",
+        "capacity_mw": 19.7,
+        "fuel": "Assumed PV",
+        "assigned_bus": "149",
+        "distance_km": 0.81,
+        "sub_network": "0",
+        "flag_gt_50km": false,
+        "flag_satellite_sn": false,
+        "review_priority": "low"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -6.5061,
+          9.5583
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "plant_index": 183,
+        "name": "Banda District solar project",
+        "country": "GH",
+        "capacity_mw": 1.7,
+        "fuel": "Assumed PV",
+        "assigned_bus": "421",
+        "distance_km": 2.61,
+        "sub_network": "0",
+        "flag_gt_50km": false,
+        "flag_satellite_sn": false,
+        "review_priority": "low"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -2.2532,
+          8.2653
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "plant_index": 184,
+        "name": "Bui Hydro Dam solar farm",
+        "country": "GH",
+        "capacity_mw": 5.0,
+        "fuel": "PV",
+        "assigned_bus": "203",
+        "distance_km": 3.07,
+        "sub_network": "0",
+        "flag_gt_50km": false,
+        "flag_satellite_sn": false,
+        "review_priority": "low"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -0.176,
+          5.6221
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "plant_index": 185,
+        "name": "Ejisu Municipal District solar project",
+        "country": "GH",
+        "capacity_mw": 1.7,
+        "fuel": "Assumed PV",
+        "assigned_bus": "214",
+        "distance_km": 10.87,
+        "sub_network": "0",
+        "flag_gt_50km": false,
+        "flag_satellite_sn": false,
+        "review_priority": "low"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -1.4599,
+          6.6146
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "plant_index": 186,
+        "name": "Kaleo solar project",
+        "country": "GH",
+        "capacity_mw": 13.0,
+        "fuel": "Assumed PV",
+        "assigned_bus": "524",
+        "distance_km": 0.29,
+        "sub_network": "0",
+        "flag_gt_50km": false,
+        "flag_satellite_sn": false,
+        "review_priority": "low"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -2.5335,
+          10.1729
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "plant_index": 187,
+        "name": "Kaleo solar project",
+        "country": "GH",
+        "capacity_mw": 15.0,
+        "fuel": "PV",
+        "assigned_bus": "524",
+        "distance_km": 0.29,
+        "sub_network": "0",
+        "flag_gt_50km": false,
+        "flag_satellite_sn": false,
+        "review_priority": "low"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -2.5335,
+          10.1729
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "plant_index": 188,
+        "name": "Kassena-Nankana Municipal District solar project",
+        "country": "GH",
+        "capacity_mw": 2.8,
+        "fuel": "Assumed PV",
+        "assigned_bus": "253",
+        "distance_km": 4.97,
+        "sub_network": "0",
+        "flag_gt_50km": false,
+        "flag_satellite_sn": false,
+        "review_priority": "low"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -1.0554,
+          10.9234
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "plant_index": 189,
+        "name": "Lawra solar project",
+        "country": "GH",
+        "capacity_mw": 6.5,
+        "fuel": "Assumed PV",
+        "assigned_bus": "458",
+        "distance_km": 30.9,
+        "sub_network": "0",
+        "flag_gt_50km": false,
+        "flag_satellite_sn": false,
+        "review_priority": "medium"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -2.8841,
+          10.6461
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "plant_index": 190,
+        "name": "Nadowli-Kaleo District solar project",
+        "country": "GH",
+        "capacity_mw": 5.8,
+        "fuel": "Assumed PV",
+        "assigned_bus": "524",
+        "distance_km": 1.07,
+        "sub_network": "0",
+        "flag_gt_50km": false,
+        "flag_satellite_sn": false,
+        "review_priority": "low"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -2.5342,
+          10.18
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "plant_index": 191,
+        "name": "Tema Freezone rooftop solar",
+        "country": "GH",
+        "capacity_mw": 16.8,
+        "fuel": "PV",
+        "assigned_bus": "190",
+        "distance_km": 1.45,
+        "sub_network": "0",
+        "flag_gt_50km": false,
+        "flag_satellite_sn": false,
+        "review_priority": "low"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          0.0133,
+          5.6999
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "plant_index": 192,
+        "name": "Helios Solar solar farm",
+        "country": "GW",
+        "capacity_mw": 10.0,
+        "fuel": "PV",
+        "assigned_bus": "129",
+        "distance_km": 13.49,
+        "sub_network": "0",
+        "flag_gt_50km": false,
+        "flag_satellite_sn": false,
+        "review_priority": "low"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -15.6656,
+          11.8331
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "plant_index": 194,
+        "name": "K\u00e9ni\u00e9ba solar project",
+        "country": "ML",
+        "capacity_mw": 1.1,
+        "fuel": "Assumed PV",
+        "assigned_bus": "232",
+        "distance_km": 93.93,
+        "sub_network": "0",
+        "flag_gt_50km": true,
+        "flag_satellite_sn": false,
+        "review_priority": "high"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -11.2303,
+          12.8713
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "plant_index": 197,
+        "name": "Dogondoutchi solar project",
+        "country": "NE",
+        "capacity_mw": 2.0,
+        "fuel": "Assumed PV",
+        "assigned_bus": "172",
+        "distance_km": 101.17,
+        "sub_network": "0",
+        "flag_gt_50km": true,
+        "flag_satellite_sn": false,
+        "review_priority": "high"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          4.0966,
+          13.2408
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "plant_index": 198,
+        "name": "K\u00e9ita solar project",
+        "country": "NE",
+        "capacity_mw": 2.5,
+        "fuel": "Assumed PV",
+        "assigned_bus": "165",
+        "distance_km": 124.11,
+        "sub_network": "5",
+        "flag_gt_50km": true,
+        "flag_satellite_sn": true,
+        "review_priority": "high"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          5.7637,
+          15.0545
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "plant_index": 199,
+        "name": "Malbaza solar project",
+        "country": "NE",
+        "capacity_mw": 6.0,
+        "fuel": "Assumed PV",
+        "assigned_bus": "164",
+        "distance_km": 1.28,
+        "sub_network": "5",
+        "flag_gt_50km": false,
+        "flag_satellite_sn": true,
+        "review_priority": "high"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          5.5106,
+          13.9551
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "plant_index": 200,
+        "name": "Bayero University (ECOWAS) solar farm",
+        "country": "NG",
+        "capacity_mw": 7.9,
+        "fuel": "PV",
+        "assigned_bus": "43",
+        "distance_km": 7.8,
+        "sub_network": "0",
+        "flag_gt_50km": false,
+        "flag_satellite_sn": false,
+        "review_priority": "low"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          8.4309,
+          11.9834
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "plant_index": 201,
+        "name": "Bayero University Kano solar project",
+        "country": "NG",
+        "capacity_mw": 3.5,
+        "fuel": "Assumed PV",
+        "assigned_bus": "42",
+        "distance_km": 7.29,
+        "sub_network": "0",
+        "flag_gt_50km": false,
+        "flag_satellite_sn": false,
+        "review_priority": "low"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          8.4258,
+          11.9721
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "plant_index": 202,
+        "name": "Dundaye Wamako solar project",
+        "country": "NG",
+        "capacity_mw": 2.7,
+        "fuel": "Assumed PV",
+        "assigned_bus": "97",
+        "distance_km": 11.99,
+        "sub_network": "0",
+        "flag_gt_50km": false,
+        "flag_satellite_sn": false,
+        "review_priority": "low"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          5.2251,
+          13.1347
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "plant_index": 203,
+        "name": "Gurara solar project",
+        "country": "NG",
+        "capacity_mw": 8.6,
+        "fuel": "Assumed PV",
+        "assigned_bus": "287",
+        "distance_km": 14.1,
+        "sub_network": "0",
+        "flag_gt_50km": false,
+        "flag_satellite_sn": false,
+        "review_priority": "low"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          7.2239,
+          9.2967
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "plant_index": 204,
+        "name": "Kyarama Ringim solar project",
+        "country": "NG",
+        "capacity_mw": 1.9,
+        "fuel": "Assumed PV",
+        "assigned_bus": "54",
+        "distance_km": 39.0,
+        "sub_network": "0",
+        "flag_gt_50km": false,
+        "flag_satellite_sn": false,
+        "review_priority": "medium"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          8.9483,
+          12.115
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "plant_index": 205,
+        "name": "Markurdi solar project",
+        "country": "NG",
+        "capacity_mw": 4.0,
+        "fuel": "Assumed PV",
+        "assigned_bus": "315",
+        "distance_km": 8.16,
+        "sub_network": "0",
+        "flag_gt_50km": false,
+        "flag_satellite_sn": false,
+        "review_priority": "low"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          8.6183,
+          7.7844
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "plant_index": 206,
+        "name": "Dakar Region solar project I",
+        "country": "SN",
+        "capacity_mw": 1.5,
+        "fuel": "Assumed PV",
+        "assigned_bus": "132",
+        "distance_km": 8.46,
+        "sub_network": "0",
+        "flag_gt_50km": false,
+        "flag_satellite_sn": false,
+        "review_priority": "low"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -17.1942,
+          14.7436
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "plant_index": 207,
+        "name": "Dakar Region solar project II",
+        "country": "SN",
+        "capacity_mw": 6.5,
+        "fuel": "Assumed PV",
+        "assigned_bus": "132",
+        "distance_km": 9.17,
+        "sub_network": "0",
+        "flag_gt_50km": false,
+        "flag_satellite_sn": false,
+        "review_priority": "low"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -17.1971,
+          14.686
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "plant_index": 208,
+        "name": "Rufisque solar project",
+        "country": "SN",
+        "capacity_mw": 8.9,
+        "fuel": "Assumed PV",
+        "assigned_bus": "132",
+        "distance_km": 3.1,
+        "sub_network": "0",
+        "flag_gt_50km": false,
+        "flag_satellite_sn": false,
+        "review_priority": "low"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -17.2422,
+          14.7279
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "plant_index": 209,
+        "name": "Senegal solar project",
+        "country": "SN",
+        "capacity_mw": 3.4,
+        "fuel": "Assumed PV",
+        "assigned_bus": "343",
+        "distance_km": 50.9,
+        "sub_network": "0",
+        "flag_gt_50km": true,
+        "flag_satellite_sn": false,
+        "review_priority": "high"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -15.7894,
+          16.1743
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "plant_index": 210,
+        "name": "Bo-Kenema solar farm",
+        "country": "SL",
+        "capacity_mw": 5.0,
+        "fuel": "PV",
+        "assigned_bus": "471",
+        "distance_km": 75.76,
+        "sub_network": "7",
+        "flag_gt_50km": true,
+        "flag_satellite_sn": true,
+        "review_priority": "high"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -11.797,
+          8.1869
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "plant_index": 211,
+        "name": "Bonthe District solar project",
+        "country": "SL",
+        "capacity_mw": 8.8,
+        "fuel": "Assumed PV",
+        "assigned_bus": "254",
+        "distance_km": 134.02,
+        "sub_network": "7",
+        "flag_gt_50km": true,
+        "flag_satellite_sn": true,
+        "review_priority": "high"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -12.5215,
+          7.5238
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "plant_index": 212,
+        "name": "Newton SL solar project",
+        "country": "SL",
+        "capacity_mw": 6.0,
+        "fuel": "Assumed PV",
+        "assigned_bus": "254",
+        "distance_km": 33.34,
+        "sub_network": "7",
+        "flag_gt_50km": false,
+        "flag_satellite_sn": true,
+        "review_priority": "high"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -12.9962,
+          8.3248
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "plant_index": 213,
+        "name": "Port Loko District solar project",
+        "country": "SL",
+        "capacity_mw": 1.0,
+        "fuel": "Assumed PV",
+        "assigned_bus": "254",
+        "distance_km": 15.89,
+        "sub_network": "7",
+        "flag_gt_50km": false,
+        "flag_satellite_sn": true,
+        "review_priority": "high"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -13.1889,
+          8.6198
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "plant_index": 214,
+        "name": "Kara Kozah solar project",
+        "country": "TG",
+        "capacity_mw": 2.4,
+        "fuel": "Assumed PV",
+        "assigned_bus": "217",
+        "distance_km": 6.77,
+        "sub_network": "0",
+        "flag_gt_50km": false,
+        "flag_satellite_sn": false,
+        "review_priority": "low"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          1.2271,
+          9.4639
+        ]
+      }
+    }
+  ]
+}

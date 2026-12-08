@@ -1,0 +1,32 @@
+{
+  "method": "dc_opf",
+  "converged": true,
+  "n_iter": null,
+  "error": null,
+  "subnetwork_convergence": {
+    "0": true,
+    "1": true,
+    "2": true,
+    "3": true,
+    "4": true,
+    "5": true,
+    "6": true,
+    "7": true,
+    "8": true,
+    "9": true,
+    "10": true,
+    "11": true,
+    "12": true,
+    "13": true
+  },
+  "warnings": [
+    "Dropped non-port bus* columns before OPF: bus0_lat, bus0_lon, bus1_lat, bus1_lon, bus_0_coors, bus_1_coors, voltage_bus0, voltage_bus1",
+    "Cleared generators_t.p_set before OPF so dispatch is not pinned to the proportional PF injection.",
+    "DC OPF (n.optimize/highs) solved with s_max_pu=10000.0 on lines and transformers (limit = s_nom \u00b7 s_max_pu). Dispatch-only; p_nom/s_nom are not extendable."
+  ],
+  "lpf_diagnostic": null,
+  "opf_s_max_pu": 10000.0,
+  "solver": "highs",
+  "solver_status": "ok",
+  "solver_condition": "optimal"
+}

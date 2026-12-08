@@ -1,0 +1,4 @@
+change,rank,line_id,country,loading_baseline,loading_project,delta_loading,status
+alleviated,1,59,LR,1.0,0.5689644746973219,-0.4310355253026781,alleviated
+alleviated,2,420,LR,0.902111359712594,0.5496011873524634,-0.3525101723601306,alleviated
+alleviated,3,61,LR,0.9021113597125824,0.5496011873524564,-0.35251017236012594,alleviated

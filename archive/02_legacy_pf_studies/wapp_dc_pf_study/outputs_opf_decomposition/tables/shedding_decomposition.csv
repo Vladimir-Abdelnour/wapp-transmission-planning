@@ -1,0 +1,8 @@
+case_id,constraint_mode,transmission_scenario,transmission_label,opf_s_max_pu,unmet_demand_mw,line_loading_mean,n_lines_gt_85pct,n_lines_gt_100pct,convergence_status,island_floor_mw,congestion_penalty_vs_unconstrained_mw,restored_vs_constrained_baseline_mw
+gen_gem__load_masterplan__tx_baseline__unconstrained,unconstrained,baseline,Baseline (no project),10000.0,775.42341033634,0.45213302492103113,72,55,True,775.42341033634,,
+gen_gem__load_masterplan__tx_baseline__constrained,constrained,baseline,Baseline (no project),1.0,1554.2909400391127,0.27849123369683626,23,5,True,,778.8675297027727,0.0
+gen_gem__load_masterplan__tx_ci_ghana__constrained,constrained,ci_ghana,CI–Ghana,1.0,1554.2909400391127,0.28198206337995596,26,6,True,,778.8675297027727,0.0
+gen_gem__load_masterplan__tx_ghana_togo_benin__constrained,constrained,ghana_togo_benin,Ghana–Togo–Benin,1.0,1554.2909400391127,0.28171328740011636,23,6,True,,778.8675297027727,0.0
+gen_gem__load_masterplan__tx_nigeria_niger_benin_togo_burkina__constrained,constrained,nigeria_niger_benin_togo_burkina,North Core (NG–NE–BJ/TG–BF),1.0,1554.2909400391127,0.2743511900480163,25,5,True,,778.8675297027727,0.0
+gen_gem__load_masterplan__tx_clsg__constrained,constrained,clsg,CLSG,1.0,1554.2909400391127,0.27583981475957065,23,7,True,,778.8675297027727,0.0
+gen_gem__load_masterplan__tx_all_upgrades__constrained,constrained,all_upgrades,All upgrades,1.0,1554.2909400391127,0.2812078025782601,25,7,True,,778.8675297027727,0.0

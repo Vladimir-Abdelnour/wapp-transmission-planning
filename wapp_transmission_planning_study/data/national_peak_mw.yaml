@@ -1,0 +1,33 @@
+# National peak demand (MW) used to re-allocate PyPSA-Earth load (G-01).
+#
+# Source: ECOWAS / WAPP Revised Master Plan for Generation and Transmission
+# of Electrical Energy, Volume 1, Table 1 — 2018 potential peak load
+# (includes unserved demand and self-generation).
+# https://www.ecowapp.org/sites/default/files/volume_1.pdf
+#
+# Within each country, bus-level loads keep PyPSA-Earth's relative shares;
+# only the country totals are scaled to these values.
+
+year: 2018
+source: "WAPP/ECOWAS Revised Master Plan Vol.1 Table 1 (2018 potential peak)"
+unit: MW
+notes: >
+  Potential demand = served + unserved + self-generation as defined in the
+  Master Plan. Gambia (GM) is listed for completeness; it may be absent from
+  the PyPSA-Earth WAPP network extract.
+
+peak_mw:
+  BJ: 276    # Benin
+  BF: 318    # Burkina Faso
+  CI: 1420   # Côte d'Ivoire (Ivory Coast)
+  GM: 106    # Gambia
+  GH: 2225   # Ghana
+  GN: 421    # Guinea
+  GW: 78     # Guinea-Bissau
+  LR: 111    # Liberia
+  ML: 568    # Mali
+  NE: 304    # Niger
+  NG: 8250   # Nigeria
+  SN: 656    # Senegal
+  SL: 362    # Sierra Leone
+  TG: 253    # Togo

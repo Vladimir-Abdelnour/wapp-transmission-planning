@@ -1,0 +1,10 @@
+{
+  "proxy_projects": [
+    "ghana_togo_benin",
+    "clsg"
+  ],
+  "placeholder_transformers": "x=0.1 pu, s_nom=2000 MVA unsourced",
+  "gem_vs_paper": "GEM geographic assignment \u2260 paper Sadeghian 30,572 MW method",
+  "stochastic_notebook": "Athari/Sadeghian random x,r,s_nom_max from explorer notebook NOT used (deterministic study).",
+  "dc_power_flow": "Primary solver is DC linear power flow (PyPSA LPF). Voltages are flat at 1 pu; reactive power and Q losses are not modeled. Line/transformer loading and active-power flows are comparable across scenarios."
+}

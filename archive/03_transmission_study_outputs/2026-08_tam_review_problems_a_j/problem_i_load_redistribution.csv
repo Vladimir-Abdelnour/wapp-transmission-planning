@@ -1,0 +1,11 @@
+rule,from_bus,to_bus,to_load_id,mw_moved,neighbor_distance_km,neighbor_load_before_mw,keep_mw,excess_mw,method
+sn3_iseyin_cap_and_spread,102,480,480,19.718,63.31,7.685,,,
+sn3_iseyin_cap_and_spread,102,291,291,20.542,64.87,8.006,,,
+sn3_iseyin_cap_and_spread,102,295,295,34.0,65.96,13.252,,,
+sn3_iseyin_cap_and_spread,102,77,77,106.206,71.23,41.394,,,
+sn3_iseyin_cap_and_spread,102,292,292,101.747,95.25,39.656,,,
+sn3_iseyin_cap_and_spread,102,102,102,-282.213,0.0,295.465,13.252,282.213,median of 5 nearest NG backbone bus loads
+sn10_equal_split_bus336,336,336,336,-92.219,0.0,122.959,,,
+sn10_equal_split_bus336,336,337,337,30.74,37.39,,,,
+sn10_equal_split_bus336,336,338,338,30.74,17.19,,,,
+sn10_equal_split_bus336,336,339,339,30.74,25.86,,,,

@@ -1,0 +1,38 @@
+{
+  "retrieval_date": "2026-08-06",
+  "sources": [
+    {
+      "name": "master_plan_vol1",
+      "url": "https://www.ecowapp.org/sites/default/files/volume_1.pdf",
+      "sha256": "f4b88773adb20c3f1706e587f0d909ba1154e1808f20ff2f74f1e74e3ead2ba4"
+    },
+    {
+      "name": "gem_gipt",
+      "url": "https://github.com/myougotti/gem_per_country/raw/main/Global-Integrated-Power-February-2025-update-II.xlsx",
+      "sha256": "4a1ecf27f75838d127527d786ae0cea4627a59e51a8fcc6d57e132f942cfde8e"
+    },
+    {
+      "name": "num_parallel_osm_check",
+      "path": "model_inputs_bundle/num_parallel_osm_check.csv"
+    }
+  ],
+  "custom_powerplants": {
+    "n_units": 215,
+    "capacity_mw_total": 25793.3,
+    "by_country_mw": {
+      "BF": 379.4,
+      "BJ": 152.4,
+      "CI": 2160.7,
+      "GH": 5371.3,
+      "GN": 874.0,
+      "GW": 10.0,
+      "LR": 88.0,
+      "ML": 737.6,
+      "NE": 261.8,
+      "NG": 13989.1,
+      "SL": 214.8,
+      "SN": 1336.8,
+      "TG": 217.4
+    }
+  }
+}

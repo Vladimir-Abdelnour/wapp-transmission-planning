@@ -1,0 +1,14 @@
+interconnector_id,line_id,bus0,bus1,lat0,lon0,lat1,lon1,model_num_parallel_before,model_num_parallel_after,osm_circuits,osm_cables,osm_voltage,osm_way_id,osm_name,recommended_num_parallel,confidence,source_url,notes
+GH-TG,465,429,209,10.8915,0.1899,11.057,-0.2337,1.0,1.0,,,161000,302155695,,,low,https://overpass-api.de/api/interpreter,no osm circuits/cables tag
+GH-TG,,,,,,,,,,,3,161000,557271381,,1.0,high,https://overpass-api.de/api/interpreter,inferred from cables=3 as cables/3 (AC 3-phase)
+GH-TG,,,,,,,,,,,3,161000,672503070,,1.0,high,https://overpass-api.de/api/interpreter,inferred from cables=3 as cables/3 (AC 3-phase)
+GH-TG,,,,,,,,,,,3,330000,672635540,,1.0,high,https://overpass-api.de/api/interpreter,inferred from cables=3 as cables/3 (AC 3-phase)
+CI-GH,325,157,147,5.2883,-2.7509,5.3705,-3.9365,3.0,1.0,,3,225000,340024643,,1.0,high,https://overpass-api.de/api/interpreter,inferred from cables=3 as cables/3 (AC 3-phase)
+CI-BF,34,244,365,11.1195,-4.3275,9.6224,-5.1852,3.0,1.0,,3,225000,275997839,,1.0,high,https://overpass-api.de/api/interpreter,inferred from cables=3 as cables/3 (AC 3-phase)
+CI-ML,15,231,365,11.3044,-5.7356,9.6224,-5.1852,3.0,1.0,,3,225000,194922070,,1.0,high,https://overpass-api.de/api/interpreter,inferred from cables=3 as cables/3 (AC 3-phase)
+ML-SN,16,140,7,14.8922,-12.4693,14.3776,-11.3781,3.0,1.0,,3,225000,199113247,,1.0,high,https://overpass-api.de/api/interpreter,inferred from cables=3 as cables/3 (AC 3-phase)
+ML-SN,,,,,,,,,,2,,225000,1165379044,,2.0,high,https://overpass-api.de/api/interpreter,osm_circuits=2
+NG-NE,142,172,72,13.044,3.1844,12.4371,4.197,3.0,1.0,,3,132000,564410484,,1.0,high,https://overpass-api.de/api/interpreter,inferred from cables=3 as cables/3 (AC 3-phase)
+NG-NE,,,,,,,,,,,,132000,565169231,Katsina-Gazoua,,low,https://overpass-api.de/api/interpreter,no osm circuits/cables tag
+NG-BJ,1,28,2,6.6037,3.2467,6.7404,2.6489,3.0,1.0,,3,330000,224381271,Ikeja-Sakete,1.0,high,https://overpass-api.de/api/interpreter,inferred from cables=3 as cables/3 (AC 3-phase)
+GH-BF,43,252,9,10.8779,-1.061,12.3102,-1.6401,1.0,1.0,,6,225000,930744194,Bolgatanga - Ouagadougou,2.0,high,https://overpass-api.de/api/interpreter,inferred from cables=6 as cables/3 (AC 3-phase)

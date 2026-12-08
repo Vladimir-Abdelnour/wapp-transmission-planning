@@ -1,0 +1,42 @@
+[
+  {
+    "generation_dataset": "gem",
+    "load_dataset": "masterplan",
+    "transmission_scenario": "all_upgrades",
+    "effects": [
+      "increases overload (>100%) share"
+    ]
+  },
+  {
+    "generation_dataset": "gem",
+    "load_dataset": "masterplan",
+    "transmission_scenario": "ci_ghana",
+    "effects": [
+      "increases overload (>100%) share"
+    ]
+  },
+  {
+    "generation_dataset": "gem",
+    "load_dataset": "masterplan",
+    "transmission_scenario": "clsg",
+    "effects": [
+      "increases overload (>100%) share"
+    ]
+  },
+  {
+    "generation_dataset": "gem",
+    "load_dataset": "masterplan",
+    "transmission_scenario": "ghana_togo_benin",
+    "effects": [
+      "increases overload (>100%) share"
+    ]
+  },
+  {
+    "generation_dataset": "gem",
+    "load_dataset": "masterplan",
+    "transmission_scenario": "nigeria_niger_benin_togo_burkina",
+    "effects": [
+      "no clear improvement on tracked metrics vs baseline"
+    ]
+  }
+]
